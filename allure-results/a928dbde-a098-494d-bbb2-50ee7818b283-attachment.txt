@@ -1,0 +1,3 @@
+Type Alert is::alert
+Alert Text is::I am a JS Alert
+You successfully clicked an alert

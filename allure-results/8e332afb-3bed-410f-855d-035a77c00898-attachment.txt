@@ -1,0 +1,2 @@
+Alert type is::alert
+clicked: quit

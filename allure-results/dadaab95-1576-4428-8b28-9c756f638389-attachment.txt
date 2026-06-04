@@ -1,0 +1,20 @@
+no of links::218
+
+https://www.naukri.com
+Jobs
+https://www.naukri.com
+Popular categories
+null
+IT jobs
+https://www.naukri.com/it-jobs?src=gnbjobs_homepage_srch
+Sales jobs
+https://www.naukri.com/sales-jobs?src=gnbjobs_homepage_srch
+Marketing jobs
+https://www.naukri.com/marketing-jobs?src=gnbjobs_homepage_srch
+Data Science jobs
+https://www.naukri.com/data-science-jobs?src=gnbjobs_homepage_srch
+HR jobs
+https://www.naukri.com/hr-jobs?src=gnbjobs_homepage_srch
+Engineering jobs
+https://www.naukri.com/engineering-jobs?src=gnbjobs_homepage_srch
+Jobs in demand

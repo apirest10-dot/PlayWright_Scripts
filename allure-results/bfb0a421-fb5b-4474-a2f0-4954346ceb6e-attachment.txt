@@ -1,0 +1,409 @@
+no of links::218
+
+https://www.naukri.com
+Jobs
+https://www.naukri.com
+Popular categories
+null
+IT jobs
+https://www.naukri.com/it-jobs?src=gnbjobs_homepage_srch
+Sales jobs
+https://www.naukri.com/sales-jobs?src=gnbjobs_homepage_srch
+Marketing jobs
+https://www.naukri.com/marketing-jobs?src=gnbjobs_homepage_srch
+Data Science jobs
+https://www.naukri.com/data-science-jobs?src=gnbjobs_homepage_srch
+HR jobs
+https://www.naukri.com/hr-jobs?src=gnbjobs_homepage_srch
+Engineering jobs
+https://www.naukri.com/engineering-jobs?src=gnbjobs_homepage_srch
+Jobs in demand
+null
+Fresher jobs
+https://www.naukri.com/fresher-jobs?src=gnbjobs_homepage_srch
+MNC jobs
+https://www.naukri.com/mnc-jobs?src=gnbjobs_homepage_srch
+Remote jobs
+https://www.naukri.com/remote-jobs?src=gnbjobs_homepage_srch
+Work from home jobs
+https://www.naukri.com/work-from-home-jobs?src=gnbjobs_homepage_srch
+Walk-in jobs
+https://www.naukri.com/walkin-jobs?src=gnbjobs_homepage_srch
+Part-time jobs
+https://www.naukri.com/part-time-jobs?src=gnbjobs_homepage_srch
+Jobs by location
+null
+Jobs in Delhi
+https://www.naukri.com/jobs-in-delhi-ncr
+Jobs in Mumbai
+https://www.naukri.com/jobs-in-mumbai
+Jobs in Bangalore
+https://www.naukri.com/jobs-in-bangalore
+Jobs in Hyderabad
+https://www.naukri.com/jobs-in-hyderabad-secunderabad
+Jobs in Chennai
+https://www.naukri.com/jobs-in-chennai
+Jobs in Pune
+https://www.naukri.com/jobs-in-pune
+Companies
+https://www.naukri.com/companies-hiring-in-india?src=gnbCompanies_homepage_srch
+Explore categories
+null
+Unicorn
+https://www.naukri.com/unicorn-companies-in-india-cat102?title=Unicorns%20actively%20hiring&src=gnbCompanies_homepage_srch
+MNC
+https://www.naukri.com/mnc-companies-in-india-cat101?title=MNCs%20actively%20hiring&src=gnbCompanies_homepage_srch
+Startup
+https://www.naukri.com/startup-companies-in-india-cat103?title=Startups%20actively%20hiring&src=gnbCompanies_homepage_srch
+Product based
+https://www.naukri.com/product-companies-in-india-cat106?title=Product%20companies%20actively%20hiring&src=gnbCompanies_homepage_srch
+Internet
+https://www.naukri.com/internet-companies-in-india-cat105?title=Internet%20companies%20actively%20hiring&src=gnbCompanies_homepage_srch
+Explore collections
+null
+Top companies
+https://www.naukri.com/companies-hiring-in-india?src=gnbCompanies_homepage_srch
+IT companies
+https://www.naukri.com/it-companies-in-india-cat116?src=gnbCompanies_homepage_srch&title=IT%20Companies%20Hiring
+Fintech companies
+https://www.naukri.com/fintech-and-payments-companies-in-india-cat108?title=Fintech%20%26%20Payments%20companies%20actively%20hiring&src=gnbCompanies_homepage_srch
+Sponsored companies
+https://www.naukri.com/allcompanies?searchType=standardLogo&title=Sponsored+companies&branding=%257B%2522pagename%2522%253A%2522ni-desktop-standard-viewAll%2522%257D&pageNo=1&qcount=47&src=gnbCompanies_homepage_srch
+Featured companies
+https://www.naukri.com/allcompanies?searchType=premiumLogo&title=Featured+companies+actively+hiring&branding=%257B%2522pagename%2522%253A%2522ni-desktop-premium-viewAll%2522%257D&pageNo=1&qcount=47&src=gnbCompanies_homepage_srch
+Research companies
+by
+Ambitionbox
+null
+Interview questions
+https://www.ambitionbox.com/interviews?utm_source=naukri&utm_medium=desktop&utm_campaign=gnb
+Company salaries
+https://www.ambitionbox.com/salaries?utm_source=naukri&utm_medium=desktop&utm_campaign=gnb
+Company reviews
+https://www.ambitionbox.com/reviews?utm_source=naukri&utm_medium=desktop&utm_campaign=gnb
+Salary Calculator
+https://www.ambitionbox.com/salaries/take-home-salary-calculator?utm_campaign=gnb&utm_source=naukri&utm_medium=desktop
+Services
+https://resume.naukri.com/?fftid=100001
+Resume writing
+null
+Text resume
+https://resume.naukri.com/resume-writing-services?fftid=101001
+Visual resume
+https://resume.naukri.com/visual-resume-writing-services?fftid=101002
+Resume critique
+https://resume.naukri.com/resume-critique?fftid=101006
+Find Jobs
+null
+Jobs4u
+https://resume.naukri.com/job-alerts-on-mobile-mail?fftid=101011#jobmail
+Priority applicant
+https://resume.naukri.com/priority-job-application?fftid=101019
+Contact us
+https://resume.naukri.com/contact-us?fftid=101015
+Get recruiter's attention
+null
+Resume display
+https://resume.naukri.com/resume-display?fftid=101009
+Monthly subscriptions
+null
+Basic & premium plans
+https://resume.naukri.com/subscription-product?fftid=101025
+Free resume resources
+null
+Resume maker
+https://www.naukri.com/resume-maker?utmTerm=ResumePro_Gnb&utmContent=gnbServices
+Resume quality score
+https://resume.naukri.com/resume-quality-score?fftid=101003
+Resume samples
+https://resume.naukri.com/resume-samples?fftid=101004
+Job letter samples
+https://resume.naukri.com/job-letter-format
+Login
+https://login.naukri.com/nLogin/Login.php
+Register
+https://www.naukri.com/registration/createAccount?othersrcp=22636
+For employers
+null
+Buy online
+https://www.naukri.com/recruit/buy-resume-database-access-packages
+Naukri Talent Cloud
+https://www.naukritalentcloud.com?utmSource=jobseekerGNB
+Employer Login
+https://www.naukri.com/recruit/login
+Privacy Policy
+/privacypolicy
+Cookie Policy
+/privacypolicy#cookiePolicy
+Remote
+https://www.naukri.com/remote-jobs?src=discovery_trendingWdgt_homepage_srch
+MNC
+https://www.naukri.com/mnc-jobs?src=discovery_trendingWdgt_homepage_srch
+Engineering
+https://www.naukri.com/engineering-jobs?src=discovery_trendingWdgt_homepage_srch
+Project Mgmt
+https://www.naukri.com/project-management-jobs?src=discovery_trendingWdgt_homepage_srch
+Analytics
+https://www.naukri.com/analytics-jobs?src=discovery_trendingWdgt_homepage_srch
+Sales
+https://www.naukri.com/sales-jobs?src=discovery_trendingWdgt_homepage_srch
+Fortune 500
+https://www.naukri.com/jobs-in-india?qctopCompany=247&clusters=qctopCompany&src=discovery_trendingWdgt_homepage_srch
+Fresher
+https://www.naukri.com/fresher-jobs?src=discovery_trendingWdgt_homepage_srch
+Marketing
+https://www.naukri.com/marketing-jobs?src=discovery_trendingWdgt_homepage_srch
+Software & IT
+https://www.naukri.com/it-jobs?src=discovery_trendingWdgt_homepage_srch
+Data Science
+https://www.naukri.com/data-science-jobs?src=discovery_trendingWdgt_homepage_srch
+MNCs
+https://www.naukri.com/mnc-companies-in-india-cat101?title=MNCs+actively+hiring&src=discovery_orgExploreCompanies_homepage_srch
+Fintech
+https://www.naukri.com/fintech-and-payments-companies-in-india-cat108?title=Fintech+%26+Payments+companies+actively+hiring&src=discovery_orgExploreCompanies_homepage_srch
+FMCG & Retail
+https://www.naukri.com/fmcg-and-retail-companies-in-india-cat113?title=FMCG+%26+Retail+companies+actively+hiring&src=discovery_orgExploreCompanies_homepage_srch
+Startups
+https://www.naukri.com/startup-companies-in-india-cat103?title=Startups+actively+hiring&src=discovery_orgExploreCompanies_homepage_srch
+Edtech
+https://www.naukri.com/edtech-companies-in-india-cat107?title=Edtech+companies+actively+hiring&src=discovery_orgExploreCompanies_homepage_srch
+Healthcare
+https://www.naukri.com/healthcare-and-lifesciences-companies-in-india-cat111?title=Healthcare+%26+Lifesciences+companies+actively+hiring&src=discovery_orgExploreCompanies_homepage_srch
+Unicorns
+https://www.naukri.com/unicorn-companies-in-india-cat102?title=Unicorns+actively+hiring&src=discovery_orgExploreCompanies_homepage_srch
+B2C
+https://www.naukri.com/b2c-companies-in-india-cat104?title=B2C+companies+actively+hiring&src=discovery_orgExploreCompanies_homepage_srch
+Internet
+https://www.naukri.com/internet-companies-in-india-cat105?title=Internet+companies+actively+hiring&src=discovery_orgExploreCompanies_homepage_srch
+Manufacturing
+https://www.naukri.com/manufacturing-companies-in-india-cat112?title=Manufacturing+companies+actively+hiring&src=discovery_orgExploreCompanies_homepage_srch
+Fortune 500
+https://www.naukri.com/fortune-500-companies-in-india-cat115?title=Fortune+500+actively+hiring&src=discovery_orgExploreCompanies_homepage_srch
+Product
+https://www.naukri.com/product-companies-in-india-cat106?title=Product+companies+actively+hiring&src=discovery_orgExploreCompanies_homepage_srch
+Banking & Finance
+https://www.naukri.com/banking-and-finance-companies-in-india-cat110?title=Banking+%26+Financial+services+companies+actively+hiring&src=discovery_orgExploreCompanies_homepage_srch
+Hospitality
+https://www.naukri.com/travel-and-hotel-companies-in-india-cat114?title=Travel+%26+Hotel+companies+actively+hiring&src=discovery_orgExploreCompanies_homepage_srch
+Reliance Retail
+https://www.naukri.com/reliance-retail-overview-214440?src=premiumLogo
+View jobs
+https://www.naukri.com/reliance-retail-overview-214440?tab=jobs&src=premiumLogo
+Siemens
+https://www.naukri.com/siemens-overview-40604?src=premiumLogo
+View jobs
+https://www.naukri.com/siemens-overview-40604?tab=jobs&src=premiumLogo
+Nagarro
+https://www.naukri.com/nagarro-overview-9558?src=premiumLogo
+View jobs
+https://www.naukri.com/nagarro-overview-9558?tab=jobs&src=premiumLogo
+Persistent
+https://www.naukri.com/persistent-overview-3835862?src=premiumLogo
+View jobs
+https://www.naukri.com/persistent-overview-3835862?tab=jobs&src=premiumLogo
+Reliance Industries (RIL)
+https://www.naukri.com/reliance-industries-ril-overview-29798?src=premiumLogo
+View jobs
+https://www.naukri.com/reliance-industries-ril-overview-29798?tab=jobs&src=premiumLogo
+Avalara Technologies
+https://www.naukri.com/avalara-technologies-overview-4581917?src=premiumLogo
+View jobs
+https://www.naukri.com/avalara-technologies-overview-4581917?tab=jobs&src=premiumLogo
+LYRIC
+https://www.naukri.com/lyric-overview-3053304?src=premiumLogo
+View jobs
+https://www.naukri.com/lyric-overview-3053304?tab=jobs&src=premiumLogo
+Capgemini
+https://www.naukri.com/capgemini-overview-1288?src=premiumLogo
+View jobs
+https://www.naukri.com/capgemini-overview-1288?tab=jobs&src=premiumLogo
+Empower
+https://www.naukri.com/empower-overview-4675515?src=premiumLogo
+View jobs
+https://www.naukri.com/empower-overview-4675515?tab=jobs&src=premiumLogo
+Amgen Inc
+https://www.naukri.com/amgen-inc-overview-11114410?src=premiumLogo
+View jobs
+https://www.naukri.com/amgen-inc-overview-11114410?tab=jobs&src=premiumLogo
+Bread Financial
+https://www.naukri.com/bread-financial-overview-6254085?src=premiumLogo
+View jobs
+https://www.naukri.com/bread-financial-overview-6254085?tab=jobs&src=premiumLogo
+Cognizant
+https://www.naukri.com/cognizant-overview-4156?src=premiumLogo
+View jobs
+https://www.naukri.com/cognizant-overview-4156?tab=jobs&src=premiumLogo
+View all companies
+https://www.naukri.com/allcompanies?searchType=premiumLogo&title=Featured+companies+actively+hiring&branding=%257B%2522pagename%2522%253A%2522ni-desktop-premium-viewAll%2522%257D&pageNo=1&qcount=47
+Expert speak 
+/campus/webinars
+Contests 
+/campus/contests
+NCAT 
+/campus/ncat-aptitude-test
+Pathfinder 
+/campus/pathfinder
+Jobs & Internships 
+/campus/find-work
+Explore now
+https://www.naukri.com/campus
+Full Stack Developer
+https://www.naukri.com/full-stack-developer-jobs?src=popular_roles_homepage_srch
+Mobile / App Developer
+https://www.naukri.com/mobile-application-development-jobs?src=popular_roles_homepage_srch
+Front End Developer
+https://www.naukri.com/front-end-developer-jobs?src=popular_roles_homepage_srch
+DevOps Engineer
+https://www.naukri.com/devops-engineer-jobs?src=popular_roles_homepage_srch
+Engineering Manager
+https://www.naukri.com/engineering-manager-jobs?src=popular_roles_homepage_srch
+Technical Lead
+https://www.naukri.com/technical-lead-jobs?src=popular_roles_homepage_srch
+Automation Test Engineer
+https://www.naukri.com/automation-test-engineer-jobs?src=popular_roles_homepage_srch
+Cyber Security
+https://www.naukri.com/cyber-security-jobs?src=popular_roles_homepage_srch
+Technical Architect
+https://www.naukri.com/technical-architect-jobs?src=popular_roles_homepage_srch
+Business Analyst
+https://www.naukri.com/business-analyst-jobs?src=popular_roles_homepage_srch
+Data Scientist
+https://www.naukri.com/data-scientist-jobs?src=popular_roles_homepage_srch
+Program Manager - Technology / IT
+https://www.naukri.com/technical-program-manager-jobs?src=popular_roles_homepage_srch
+Product Manager
+https://www.naukri.com/product-manager-jobs?src=popular_roles_homepage_srch
+UI / UX Designer
+https://www.naukri.com/ui-ux-designer-jobs?src=popular_roles_homepage_srch
+Research Analyst
+https://www.naukri.com/research-analyst-jobs?src=popular_roles_homepage_srch
+Branch Manager
+https://www.naukri.com/branch-manager-jobs?src=popular_roles_homepage_srch
+Functional Consultant
+https://www.naukri.com/functional-consultant-jobs?src=popular_roles_homepage_srch
+Chartered Accountant (CA)
+https://www.naukri.com/chartered-accountant-jobs?src=popular_roles_homepage_srch
+DTCC
+https://www.naukri.com/dtcc-overview-383748?src=standardLogo
+Trident Group
+https://www.naukri.com/trident-group-overview-179270?src=standardLogo
+Brinton Pharmaceuticals
+https://www.naukri.com/brinton-pharmaceuticals-overview-4585017?src=standardLogo
+Jubilant Pharmova
+https://www.naukri.com/jubilant-pharmova-overview-5568396?src=standardLogo
+Hindustan Powerprojects
+https://www.naukri.com/hindustan-powerprojects-overview-1246016?src=standardLogo
+Wells Fargo
+https://www.naukri.com/wells-fargo-overview-5239022?src=standardLogo
+MHP
+https://www.naukri.com/mhp-overview-10626792?src=standardLogo
+Opentext
+https://www.naukri.com/opentext-overview-4656015?src=standardLogo
+Xoriant
+https://www.naukri.com/xoriant-overview-2436002?src=standardLogo
+NOVARTIS
+https://www.naukri.com/novartis-overview-4613591?src=standardLogo
+UKG
+https://www.naukri.com/ukg-overview-54066?src=standardLogo
+Subex
+https://www.naukri.com/subex-overview-447940?src=standardLogo
+Hexaware Technologies
+https://www.naukri.com/hexaware-technologies-overview-12466?src=standardLogo
+LEO TAPS AND FITTINGS
+https://www.naukri.com/leo-taps-and-fittings-overview-1507662?src=standardLogo
+KPI Partners
+https://www.naukri.com/kpi-partners-overview-386904?src=standardLogo
+Zopper
+https://www.naukri.com/zopper-overview-4630129?src=standardLogo
+Hitachi Digital
+https://www.naukri.com/hitachi-digital-overview-495308?src=standardLogo
+ENABL Engineering
+https://www.naukri.com/enabl-engineering-overview-11688188?src=standardLogo
+Cotiviti
+https://www.naukri.com/cotiviti-overview-4422258?src=standardLogo
+CSC
+https://www.naukri.com/csc-overview-7694537?src=standardLogo
+Tradeweb
+https://www.naukri.com/tradeweb-overview-6601437?src=standardLogo
+PubMatic
+https://www.naukri.com/pubmatic-overview-4658599?src=standardLogo
+Synchrony
+https://www.naukri.com/synchrony-overview-134834?src=standardLogo
+PROLIM
+https://www.naukri.com/prolim-overview-4620417?src=standardLogo
+View all companies
+https://www.naukri.com/allcompanies?searchType=standardLogo&title=Sponsored+companies&branding=%257B%2522pagename%2522%253A%2522ni-desktop-standard-viewAll%2522%257D&pageNo=1&qcount=47
+Byjus
+https://www.ambitionbox.com/interviews/byjus-interview-questions?utm_source=naukri&utm_medium=desktop&utm_campaign=nonlogged_homepage
+TCS
+https://www.ambitionbox.com/interviews/tcs-interview-questions?utm_source=naukri&utm_medium=desktop&utm_campaign=nonlogged_homepage
+Amazon
+https://www.ambitionbox.com/interviews/amazon-interview-questions?utm_source=naukri&utm_medium=desktop&utm_campaign=nonlogged_homepage
+Accenture
+https://www.ambitionbox.com/interviews/accenture-interview-questions?utm_source=naukri&utm_medium=desktop&utm_campaign=nonlogged_homepage
+Cognizant
+https://www.ambitionbox.com/interviews/cognizant-interview-questions?utm_source=naukri&utm_medium=desktop&utm_campaign=nonlogged_homepage
+Flipkart
+https://www.ambitionbox.com/interviews/flipkart-interview-questions?utm_source=naukri&utm_medium=desktop&utm_campaign=nonlogged_homepage
+View all companies
+https://www.ambitionbox.com/interviews?utm_source=naukri&utm_medium=desktop&utm_campaign=nonlogged_homepage
+Software Engineer  
+https://www.ambitionbox.com/profiles/software-engineer/interview-questions?utm_source=naukri&utm_medium=desktop&utm_campaign=nonlogged_homepage
+Business Analyst  
+https://www.ambitionbox.com/profiles/business-analyst/interview-questions?utm_source=naukri&utm_medium=desktop&utm_campaign=nonlogged_homepage
+Consultant  
+https://www.ambitionbox.com/profiles/consultant/interview-questions?utm_source=naukri&utm_medium=desktop&utm_campaign=nonlogged_homepage
+Financial Analyst  
+https://www.ambitionbox.com/profiles/financial-analyst/interview-questions?utm_source=naukri&utm_medium=desktop&utm_campaign=nonlogged_homepage
+Sales & Marketing  
+https://www.ambitionbox.com/profiles/sales-and-marketing/interview-questions?utm_source=naukri&utm_medium=desktop&utm_campaign=nonlogged_homepage
+Quality Engineer  
+https://www.ambitionbox.com/profiles/quality-engineer/interview-questions?utm_source=naukri&utm_medium=desktop&utm_campaign=nonlogged_homepage
+View all roles
+https://www.ambitionbox.com/interviews/profiles?utm_source=naukri&utm_medium=desktop&utm_campaign=nonlogged_homepage
+Resume writing
+https://resume.naukri.com/mid-level-experienced-professionals-resume-writing?fftid=LoggedOutHomePage
+Priority applicant
+https://resume.naukri.com/priority-job-application?fftid=LoggedoutHomePage
+Resume display
+https://resume.naukri.com/resume-display?fftid=LoggedOutHomePage
+Learn more
+https://resume.naukri.com/?fftid=LoggedOutHomePage
+
+https://play.google.com/store/apps/details?id=naukriApp.appModules.login&hl=en_IN&utm_source=desktop_homepage&utm_campaign=widget
+
+https://apps.apple.com/in/app/naukri-com-job-search/id482877505?utm_source=desktop_homepage&utm_campaign=widget
+
+https://www.naukri.com
+Connect with us
+null
+
+https://www.facebook.com/Naukri
+
+https://instagram.com/naukridotcom/
+
+https://twitter.com/naukri
+
+http://www.linkedin.com/company/naukri.com
+About us
+https://infoedge.in
+Careers
+https://careers.infoedge.com/
+Employer home
+https://www.naukri.com/recruit/login
+Sitemap
+https://www.naukri.com/sitemap/sitemap.php
+Credits
+https://www.naukri.com/credits
+Help center
+https://www.naukri.com/faq/job-seeker?utm_source=footer
+Summons/Notices
+https://w5.naukri.com/summons-notices-form/
+Grievances
+https://w5.naukri.com/grievances-form/
+Report issue
+https://w5.naukri.com/fdbck/main/feedback.php?app_id=15
+Privacy policy
+https://www.naukri.com/privacypolicy
+Terms & conditions
+https://www.naukri.com/termsconditions

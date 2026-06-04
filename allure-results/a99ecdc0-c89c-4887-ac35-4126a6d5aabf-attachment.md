@@ -1,0 +1,1550 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: LinkCount.spec.ts >> Counting links
+- Location: tests\LinkCount.spec.ts:8:5
+
+# Error details
+
+```
+Test timeout of 40000ms exceeded.
+```
+
+```
+Error: page.goto: Test timeout of 40000ms exceeded.
+Call log:
+  - navigating to "https://rediff.com/", waiting until "load"
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - link "logo" [ref=e6] [cursor=pointer]:
+      - /url: https://www.rediff.com
+      - img "logo" [ref=e7]
+    - generic [ref=e8]:
+      - link "Rediffmail" [ref=e9] [cursor=pointer]:
+        - /url: https://mail.rediff.com/cgi-bin/login.cgi
+      - link "Money" [ref=e10] [cursor=pointer]:
+        - /url: https://money.rediff.com/index.html
+      - link "Bill Payments New" [ref=e11] [cursor=pointer]:
+        - /url: https://pay.rediff.com/webapp?utm_source=rediff_home_icon&utm_medium=pc&utm_campaign=rediffpay&utm_content=rediffpay_rediff_home_icon_pc
+      - link "Business Email" [ref=e12] [cursor=pointer]:
+        - /url: https://businessemail.rediff.com/?sc_cid=inhome
+      - link "rediffGURUS" [ref=e13] [cursor=pointer]:
+        - /url: https://gurus.rediff.com/
+      - link "rediff-TV New" [ref=e14] [cursor=pointer]:
+        - /url: https://tv.rediff.com?utm_source=rediff_home_icon&utm_medium=pc&utm_campaign=redifftv&utm_content=redifftv_rediff_home_icon_pc
+    - generic [ref=e15]:
+      - paragraph
+      - paragraph [ref=e16]:
+        - link "Sign in" [ref=e17] [cursor=pointer]:
+          - /url: https://mail.rediff.com/cgi-bin/login.cgi
+        - link "Create Account" [ref=e18] [cursor=pointer]:
+          - /url: https://register.rediff.com/register/register.php?FormName=user_details
+  - iframe [ref=e20]:
+    - generic [ref=f2e3]:
+      - generic [ref=f2e4]:
+        - link "BSE 76,488.96" [ref=f2e5] [cursor=pointer]:
+          - /url: https://track.rediff.com/click?url=___https://money.rediff.com/bse___&position=blurb&label=bse&c_type=money&property=hp_in_pc
+        - text: +1,073.61
+      - generic [ref=f2e7]:
+        - link "NSE 24,031.70" [ref=f2e8] [cursor=pointer]:
+          - /url: https://track.rediff.com/click?url=___https://money.rediff.com/nse___&position=blurb&label=nse&c_type=money&property=hp_in_pc
+        - text: "+312.40"
+      - generic [ref=f2e11]:
+        - textbox "Enter company or MF" [ref=f2e12]
+        - button "Submit" [ref=f2e13] [cursor=pointer]
+  - generic [ref=e21]:
+    - generic [ref=e22]: Advertisement
+    - iframe [ref=e26]:
+      - generic [ref=f11e2]:
+        - link "Advertisement" [ref=f11e4] [cursor=pointer]:
+          - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjssB9Sz9-yG6NyAtjd6MuNclR5YmYDnFKPX7Gfs5hSb0Fec3HhmmoQFJaPPlImgGoL6lJGR2iuiRakZnCrM34u5XDd6-vi4SHBRL2LeIQ_K7rUDkXQvCU6wvSboCbEMtRolPzkTxZkO71zWKk5Kvt8c5uJ--X_woApM3BOvHhpDa3hlPx2iul2E9ClE_hFjsW00jLl5tCEt2pNQX3QA_c6cHmGR-k7W1Y1ly_Lqeh9NLFl1gku2bmIbeDreLr6yIC-U9LNtmf3yGapoB-3qiK7QcpLFnapYcYo51Hc34pfy2WHDA0_iApytV9ppbQWzojjlmD-WRp10UY0CT4AsBGVtd4X0Rlg4kQLxId_veYbCt-8CKWy76Xy30fWgghywXRtXOUOlJBwIyX1EXxf_fQyLw9N5zFp6hNi2zUs-g_SRDDqvziQJwYucZzhm3G4fNgEquMhusnRu5j4s2n6yhuVQBZBIG1TpGzVC4s3jv8L496C1gfdlYlRHafV7gf6N_9XEwBypn4rol7LeHDwl11_JkAMYQj0NEmV3TPq9vARiXkNCy7ZqJN8_oHkXsyICzkkahqQpZVVJZDl2ud9mLGUcnNBn-cstxaeohKhA-ECjbClL2D9cMdTYWZ3QKedVgoIM4qSnQI-XGrfWAneP81JgTbI800M0KgTBB698fiELmFDOfKPddMAk9Z4lEUqQjHNPPxCJkdH5W2ghkEYK722nI9pXoMeaTjPOyK-kQ9B5xnvAO09HhTx3TOap6Qk9Eb-wVXa3ozP0nFoR_w-oS419JnLuKNVuZz_cMeRaH3GaCKOj2_nezHComSzu2Rx7RsbjLjxgZbClKdc_VI8zvsgYhRhtbp5sn7SHEqe_EI0z6yIfRrZw3l0sRYby5N2_5qykUz6c3gH7K11LuHfSYOC1RKRxeM9Jc8eq-jxoKK4KYTs7YjkG3Gt1xNun-QWPk4xKb5l8BiB3EWJTbsh1h1fIzUWhUUxupEi_TzfZ4wmWu2fLIk7thOxO-2V5H9mS4cs7ZxEVfn0UHCsFbUVHpHbFraER_u9uzcwfAewPR798fovWwAJMPecCERKb3Qk9hYMqMT80YNQMvsctTRn5uapenELB7rXmFNlPaAjpuxnMvyXT5Z2jxqWFNfc628AArHRycC_pKQxm6te0dwKqMt39EZB1t5bWcw60CIyh-GnJUFlBZ9ub8A77se0qVh34ej2j2qMMhNvPWYNhazYnSDjMToGJ10kN_LXm1Q2K9UgExxglhe9O23GWU5KFtobUxfHmx7Qw06lSoqg-mhr4bir9PC9E-r_VcXYf400FdTWSgucVVrUW3753oRAsFEMbZ5bm4KWj2wPqK8GDvo-E5fjLzwAlxlxWIMzJA1_HWlNZo02sR9_FvyKljr3RdJM-1zaZfg2LUC-RhZHIWB1RsAaXqAklkGP6tSzYG6ofjXrd1udbNuVzTJJhEd6lRJUjjehGgvKytjgQq42f0QDmHjRLVsR3CdZp2woqsfQihi7n1m9XKflt91srDG_l3Efspoz9NtL4ijgFzz8mo7OoFTucAXkDf8MBmTALyZ4th5-DJk4r9dMxIcAMjDssdP2XJHe6nRGITL_3rUWP-bkxx14druXKuPTMiB2QMtReyQCPiKiDB3DApTE24RK-ndB7z0S4t05qE3pcmc6BF-BCD24wvJA48LIc5ZVuVe8GTtQienqzOCQ4wSiFhN7RZKhiaVC9njYg4dnjBYuyrx6bVQz53yZBuT90wUnYZ0O7grIkLuYP6KdIlnEYun2XqCioZu3GAbah6YGYCmSUwLH1drYMVV1yucw18E2Y3m7bUVXWzGTYkWCMEqLWQw2ehRpeAuws_Tz5Kl6V1ofH7VtXUjjs1xtxBuf_8k_O6URj3vAUXtpOEqPTiV-8tpV42Bg&sai=AMfl-YQw1I-xm8MXpcLMtneayuOC0B93QKmMpY30MjEJIVNQRwFiGxQJXaZqCNj15ardAVtEjNJX0rJhcTfvpJDvtXD7zLy1YcA-tHgzg8zSjZ7a3eNSouJ6rO30B4pM_G0opvrD--Q7mmo_g610zeiTZD3w1hL5P0uyrOYszY2QAzSCBrk1KgXKuw9G6iTpY6244PWyYTFbGqgjl_5Z7Q4cjcYPHXb8eOsalvNWbYYnrMfjXEYj_J7LqTIZhOjeKXpYVV6BrcD-ZuAXz5tys2aa73iUnuSeOwmmC59-duYkE3UkP4Fmhoa1_bl6Ho2Ys0gkBYDETV3ocqwwM20KEmUjQVkXBMK_io3pU4xMtL_CJGZqu5yIBRpAzoea886oyDWpsuXLtGoNAdrbC7zwynAktDCMCEXZo_7jtDqO_JmUvOXO0QJyWUhY8CB0Vs-cqO31daltROcGDpKyvg00HLUNeE10Wyy0P2O7ih1v5y7ISIa043XnHghdEyBGCSfulVzn5aykO56Kd8q3yL2_lEHhUbAi3wGgmmc6YSxcAABjJ4nPOFnxcv_HVTx2YBYnZav5b6LJFShDLJFNetJQ2yqCSy9EfqsmHBKF2UY7GBFyONbAOa6RUfCGOTYSybRq-BI3Dx26BRWjJWJUDSiZjv0auMen8lXGO-gGizXxO9EBU_S9egkSmCZ5doHARyNVwBZx-G36PKGBZ6A48JH5EntezIjGhpWcz6c20IfE9ca2XxKTzHM-9w8mkilJlIs80zfnCDmWSn-loP2055_fB47os4jEG-pYk45Ef2lnNS2lqs7qfFnN18FCQct9BdbaCgMHQqq8jPtSHxr_KgzzGO6XOsfZNBpSY9ooEJZM8kW8Xfrmm0dhf9yVHcMuk7c_96Bj1AF0GgULIptrjJkydv5dc1VgMMMrjifdgVKKOMCQlLEyrgLEJA&sig=Cg0ArKJSzEnIoKAGjzow&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.honerhomes.com/projects/richmont%3Futm_source%3Ddv360%26utm_medium%3Ddisplay%26utm_campaign%3Drichmont_prehike_may26%26utm_content%3D970x250
+          - img "Advertisement" [ref=f11e5]
+        - generic [ref=f11e6]:
+          - generic:
+            - img [ref=f11e10] [cursor=pointer]
+            - button [ref=f11e12] [cursor=pointer]:
+              - img [ref=f11e13]
+  - generic [ref=e27]:
+    - generic [ref=e28]:
+      - text: HOME
+      - link "MOBILE RECHARGE New" [ref=e30] [cursor=pointer]:
+        - /url: https://pay.rediff.com/webapp/recharge/25a140b3-52a9-42c4-a914-3e4bc088d547?utm_source=rediff_home_nav&utm_medium=pc&utm_campaign=rediffpay&utm_content=rediffpay_rediff_home_nav_pc
+      - link "NEWS" [ref=e32] [cursor=pointer]:
+        - /url: https://www.rediff.com/news
+      - link "BUSINESS" [ref=e34] [cursor=pointer]:
+        - /url: https://www.rediff.com/business
+      - link "MOVIES" [ref=e36] [cursor=pointer]:
+        - /url: https://www.rediff.com/movies
+      - link "IPL 2026" [ref=e38] [cursor=pointer]:
+        - /url: https://www.rediff.com/cricket/ipl-2026
+      - link "AI-WEBSITE BUILDER New" [ref=e40] [cursor=pointer]:
+        - /url: https://apps.rediff.com
+      - link "SPORTS" [ref=e42] [cursor=pointer]:
+        - /url: https://www.rediff.com/sports
+      - link "GET AHEAD" [ref=e44] [cursor=pointer]:
+        - /url: https://www.rediff.com/getahead
+    - iframe [ref=e48]:
+      - generic [active]:
+        - img [ref=f16e5]
+        - generic [ref=f16e7]:
+          - text: "Follow us on:"
+          - link [ref=f16e8] [cursor=pointer]:
+            - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsuuWYsY5kIZspZkGSp_zoLh8CCf92dXpcxB8S-i46Lm2SElO7j109LOIL3aTnB-1_VT3HqC3DRhyZdMh05Rd7vH5TZtEsOBDNxVvp3h-9DQg2pn_lH98iGgFbZvaNVtYMfQDkK1cEAjgoItFnCtoC5BK4ZzZ1gj5Yb5pOn2d9_ZiPECDpbfp6B4O-0Aq-jy4qq1gM38iTLTaQPO5_iDHFllPRdnDU7K1JSKeMgJisaCXXmMsz29AdGBV_fgP8oehcZVDri_B38JIFKIKFUywicqDg7cKLlyoxgmVKzkh8bkzT4UVeXXujI8Xa0kDLUNIZBvyr0eVzVoHnC4oqcc8jZfq8EmEkygSgqQ0jKi0hsVxCDMgkhfYs5Mz-E43BHgL6BzdFl_l-oVKMunUFgisJ7Y&sai=AMfl-YR_v-db1Xe7m8Vibds_y3ToWoXsuOseUvvxIN4YIuaGJKgj4P2dEipoI5DELZxy6wxSINsCtl9ZB1dJDRtA9fh1-N70i1hUzzO7vFhgX1XqHH3oa6q2VraaPyFfkHRI3roMtjfslSdEBOE3VtWYgTgO1DWLOkBO-5KC42j4vmOiDE5K2BmSMqTYnJPzEvFfMPTuIkadv7LE4bWgB3UIcBmoXF0zcbVrIXyJqbhmYlT4pb990GCoOSDF65ke_3A6n-3z81Mk44ATxb9ZOoQXryvfLvSv_8fKUnkhht-tspsk-_KLd4vHkwxnwY-cSk_78BKm9bMORXbZTcdBN_VJqeDdXvMPlEwbpvvkhajAJ9XuEv847Bx3bavuwZvjGFhqXrLSjVbhs717M06Z&sig=Cg0ArKJSzAj6_kY08EqZEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://x.com/RediffNews
+          - link [ref=f16e10] [cursor=pointer]:
+            - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsuuWYsY5kIZspZkGSp_zoLh8CCf92dXpcxB8S-i46Lm2SElO7j109LOIL3aTnB-1_VT3HqC3DRhyZdMh05Rd7vH5TZtEsOBDNxVvp3h-9DQg2pn_lH98iGgFbZvaNVtYMfQDkK1cEAjgoItFnCtoC5BK4ZzZ1gj5Yb5pOn2d9_ZiPECDpbfp6B4O-0Aq-jy4qq1gM38iTLTaQPO5_iDHFllPRdnDU7K1JSKeMgJisaCXXmMsz29AdGBV_fgP8oehcZVDri_B38JIFKIKFUywicqDg7cKLlyoxgmVKzkh8bkzT4UVeXXujI8Xa0kDLUNIZBvyr0eVzVoHnC4oqcc8jZfq8EmEkygSgqQ0jKi0hsVxCDMgkhfYs5Mz-E43BHgL6BzdFl_l-oVKMunUFgisJ7Y&sai=AMfl-YR_v-db1Xe7m8Vibds_y3ToWoXsuOseUvvxIN4YIuaGJKgj4P2dEipoI5DELZxy6wxSINsCtl9ZB1dJDRtA9fh1-N70i1hUzzO7vFhgX1XqHH3oa6q2VraaPyFfkHRI3roMtjfslSdEBOE3VtWYgTgO1DWLOkBO-5KC42j4vmOiDE5K2BmSMqTYnJPzEvFfMPTuIkadv7LE4bWgB3UIcBmoXF0zcbVrIXyJqbhmYlT4pb990GCoOSDF65ke_3A6n-3z81Mk44ATxb9ZOoQXryvfLvSv_8fKUnkhht-tspsk-_KLd4vHkwxnwY-cSk_78BKm9bMORXbZTcdBN_VJqeDdXvMPlEwbpvvkhajAJ9XuEv847Bx3bavuwZvjGFhqXrLSjVbhs717M06Z&sig=Cg0ArKJSzAj6_kY08EqZEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.instagram.com/rediffnews/
+          - link [ref=f16e12] [cursor=pointer]:
+            - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsuuWYsY5kIZspZkGSp_zoLh8CCf92dXpcxB8S-i46Lm2SElO7j109LOIL3aTnB-1_VT3HqC3DRhyZdMh05Rd7vH5TZtEsOBDNxVvp3h-9DQg2pn_lH98iGgFbZvaNVtYMfQDkK1cEAjgoItFnCtoC5BK4ZzZ1gj5Yb5pOn2d9_ZiPECDpbfp6B4O-0Aq-jy4qq1gM38iTLTaQPO5_iDHFllPRdnDU7K1JSKeMgJisaCXXmMsz29AdGBV_fgP8oehcZVDri_B38JIFKIKFUywicqDg7cKLlyoxgmVKzkh8bkzT4UVeXXujI8Xa0kDLUNIZBvyr0eVzVoHnC4oqcc8jZfq8EmEkygSgqQ0jKi0hsVxCDMgkhfYs5Mz-E43BHgL6BzdFl_l-oVKMunUFgisJ7Y&sai=AMfl-YR_v-db1Xe7m8Vibds_y3ToWoXsuOseUvvxIN4YIuaGJKgj4P2dEipoI5DELZxy6wxSINsCtl9ZB1dJDRtA9fh1-N70i1hUzzO7vFhgX1XqHH3oa6q2VraaPyFfkHRI3roMtjfslSdEBOE3VtWYgTgO1DWLOkBO-5KC42j4vmOiDE5K2BmSMqTYnJPzEvFfMPTuIkadv7LE4bWgB3UIcBmoXF0zcbVrIXyJqbhmYlT4pb990GCoOSDF65ke_3A6n-3z81Mk44ATxb9ZOoQXryvfLvSv_8fKUnkhht-tspsk-_KLd4vHkwxnwY-cSk_78BKm9bMORXbZTcdBN_VJqeDdXvMPlEwbpvvkhajAJ9XuEv847Bx3bavuwZvjGFhqXrLSjVbhs717M06Z&sig=Cg0ArKJSzAj6_kY08EqZEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.facebook.com/people/Rediff-News/61566156876578/
+          - link [ref=f16e14] [cursor=pointer]:
+            - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsuuWYsY5kIZspZkGSp_zoLh8CCf92dXpcxB8S-i46Lm2SElO7j109LOIL3aTnB-1_VT3HqC3DRhyZdMh05Rd7vH5TZtEsOBDNxVvp3h-9DQg2pn_lH98iGgFbZvaNVtYMfQDkK1cEAjgoItFnCtoC5BK4ZzZ1gj5Yb5pOn2d9_ZiPECDpbfp6B4O-0Aq-jy4qq1gM38iTLTaQPO5_iDHFllPRdnDU7K1JSKeMgJisaCXXmMsz29AdGBV_fgP8oehcZVDri_B38JIFKIKFUywicqDg7cKLlyoxgmVKzkh8bkzT4UVeXXujI8Xa0kDLUNIZBvyr0eVzVoHnC4oqcc8jZfq8EmEkygSgqQ0jKi0hsVxCDMgkhfYs5Mz-E43BHgL6BzdFl_l-oVKMunUFgisJ7Y&sai=AMfl-YR_v-db1Xe7m8Vibds_y3ToWoXsuOseUvvxIN4YIuaGJKgj4P2dEipoI5DELZxy6wxSINsCtl9ZB1dJDRtA9fh1-N70i1hUzzO7vFhgX1XqHH3oa6q2VraaPyFfkHRI3roMtjfslSdEBOE3VtWYgTgO1DWLOkBO-5KC42j4vmOiDE5K2BmSMqTYnJPzEvFfMPTuIkadv7LE4bWgB3UIcBmoXF0zcbVrIXyJqbhmYlT4pb990GCoOSDF65ke_3A6n-3z81Mk44ATxb9ZOoQXryvfLvSv_8fKUnkhht-tspsk-_KLd4vHkwxnwY-cSk_78BKm9bMORXbZTcdBN_VJqeDdXvMPlEwbpvvkhajAJ9XuEv847Bx3bavuwZvjGFhqXrLSjVbhs717M06Z&sig=Cg0ArKJSzAj6_kY08EqZEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://whatsapp.com/channel/0029Va5OV1pLtOjB8oWyne1F
+  - heading "TOP STORIES" [level=1] [ref=e51]
+  - generic [ref=e52]:
+    - generic [ref=e53]:
+      - link "Like Aishwarya's Beige Look In Cannes?" [ref=e55] [cursor=pointer]:
+        - /url: https://www.rediff.com/movies/report/like-aishwarya-rai-bachchan-beige-look-in-cannes-vote/20260525.htm
+        - img "Like Aishwarya's Beige Look In Cannes?" [ref=e56]
+      - heading "Like Aishwarya's Beige Look In Cannes?" [level=2] [ref=e59]:
+        - link "Like Aishwarya's Beige Look In Cannes?" [ref=e60] [cursor=pointer]:
+          - /url: https://www.rediff.com/movies/report/like-aishwarya-rai-bachchan-beige-look-in-cannes-vote/20260525.htm
+      - generic [ref=e61]:
+        - paragraph [ref=e62]: 1 min read
+        - paragraph [ref=e63]: 19 hours ago
+      - iframe [ref=e67]:
+        - iframe [ref=f15e1]:
+          - generic [ref=f30e2]:
+            - link "Advertisement" [ref=f30e4] [cursor=pointer]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsv6Nhgl0s3euuDpRVNBrZLmrMUcqwqBGsKqFfUVRnW62IEdE8a3nl-jVEdX-a5XUZQbWzZQxsW96bVlPLYr6z8FlafQWnxieWC-tf-z-4Hvx_-TmCY3yPQLoqFaFBCOxlFt22yJrzGpA-ZJuM8U-181kITAUCGo2x08ldUZxUVvC_8j91o4p4dZw5tacJrDcReALQQPklzQaia6YpwSlTIKlY_WBHxn19PSrtmuMizy3cQRqTsq_C6cCujVO_rEoGl33t-R5PsmEHByVwVebqBzyIDM7J0IbFvsESY3qsBnJO-gnxIa1yY3US8C0ekdK-R1xtA5UeCvCV_s3Nx-of21KgY42GWsF1BSd631fiwRzqXSZKj_qv-iib20GLKD3Oh3bKE2zZC7-CMgJewIk5WtMwfQWfALFHGWug82kiNK1Vw1jgB67ucLqgN6hrapbJdOzfe-ZtE2WdGsKfp-8Lxri-Hp1_zR0OI4FyzjivIpKv8TSZPHYavoyYMWiLE55MhxH1rHDVDovL7MLLi27SdK7W1zSuJTKH9tE0_qR4GNMXaOo8tcy0-KGy0wUuYOsAufEcqXXy5_5huz1AZTqkJQoVFH-pqJ2Gtdj61PKN0LRXgx3PiHyKVohu_awBWarBwiV0Ivz0DqcklIgB2PmvvIe0o_vQN-prU2G7gsSvQvRGPjAdFXReSu3ipqqcyLxZzef8w0pZUeifHlbh9stxPv7VKK7wzc3JautGJbcac-4094rjZmX-ZpbDGLKYexlYfsbbzP0pNXb8CJXZ7AP7j4rGL0cXJo_AlLQgsAUsQJ2gL9Q_9WOec5S2pEs7DHunyF4-r3DOTx0untoBbteM4TG0JnbwBryCstG4SMO6EuI7ct_x_BXIq-Ph0BLUKeb48NYfkVvoZ_h-d9sTA02-jcbFqh16zKNygHJuu4FmhTeIyxIrfai3S2638bNt2gla-5Fz1fgHJpXKcSvDg5DrTeVHwYRC4pRAX0EO7RCGRjo8CZgExpvF492vtK5xwUyqFUgcYbmYVY3I5eQ8IidDUvsrOJXfEPQG3uUsacL6qFx6ZrWXwch8CGjoRqkcvxV9Gd4QM7mcJ9FbBl0Odloo1nGW4dARoJ-4-DOj2pTbA-62hQ9u28BpOmou0HuAfQ9DfjfwEypex_A4nETD80cTyflee25VSIITvYjY6XFomf598ZbsnHj3bOnoV20ux6Ilc8J9aFauJGhIQywxQxZ0v7xUbu75ZmSE-0EmNEiSWLF7ZQD1mJRjVblV2lo-X4RaTtdxjFYacEFltcTKOcb6F9fhfGkgY0fQBQOBYSXDHvki32T0a0f9Gj3rS5Cl1GCPerVFlPfF7qYBSXagu1Pn5huzY2k7zrPNowBOXnL7xcLHhBzu52M9h2hf_IouCqH9v7ic1ENUBj71ax2FSqFaf2eRkkQJ_IlzcMomAEKHUJIflIQjIWtb83Hhni2aFuegTR0-j5rUfvPbzywSwPdccZTXIkDBQhX0FlDLnyXA5OdGy7ogGeksECNGxi_NhC_ggFp5TdQ2uEn5ZJrsawKTvF-api1DQBqAeY12hohB3_tDyznIt0cK42Bps6pYg9Oysc8maKcQ8JnFzwroYAl8LaBVzPXn72fNiVvs9olaP1PV7Zti0zMzUlwdU3b9rjR24TKgDQ_97tOYGK5e-bPzNdDgyk-CFMxcS0DjPYPDbDVimgHyYgtzxLMMYeL26aqoFveTMsHWmMQ6-UXBECPSu2aHgeY4k-nsU6S8vP6RdPTdOhLGVLjC7Z9jAJ0-DeMDyGvWaM9WcE7vmrV4x6A_fh-A1g0b7HQNVeDjNzUaOVaSHcGH5FKepNJNA8FB-FQpyKEmNA1WqkLS_9dLiFmkXgVFvG8vEXHVi8BqycltTFQF3w7EBKpJp4zE8Ub0HiYSU&sai=AMfl-YSTswr8yjwOVd72CyPGTkkotfjH0YyoA7tzaZ-QY8nex8HPmbWiXs_QPnxh9yLMQmgvc6Bw38Fs24QwdxFtGmeW0rgXWTzHciUHeMMTTqkVOvjyHjO7iy9SL1LvmhAPVKlXDQyhahK4Erj_ZASJNu0zOtDC4OVISgZMt0Dd_HTh21bW8UhG0whkeOy6TXOAuOCaR3eaGOVqCQ8aSqYF0WD7SsRIrtNk0MXMv7kCvYUyOY82wzYB6qnPxoeKI4cq6GZejJsyspOxno2ON7wY40Sz8gG67UMEGSqNEpvDrQ6mx5q4VTy7NCUd2yqSe03B_j-sCcOFPkVp222O0UHgnFgsWz4Hs0kwHtKQHe-_gCt8z8kfZ32gMJ2-JV1YBWNicKiyn7gTaPhIBbfRh_m6JxhPY2JE3IYFKXk7wFGYGU9Ks6twuo7CIiQYqWS6bTdXC4GPCvi33yZcMlN955JjaEMudEFnDgyL-wvIL3Kt7mWBa_TP2Lnw1mZCza6ZSCCQHlBLEQ1PY7ASL_OPmhvC2_IPbJcIq5ntrbBIC2juZl7OdtPypit62ziDSHiUI5Vqv62dXrurbQcb-JJFZPzF1Q3mOsJt7o7x3QFURXgkiSTzKqa1Gy6zbe3eN6ZEMgFg2Sycoxb1BRKzW9eCX8tpNLfDusWvHE4A1u5ADnTN90JimDoMDtDw_hm5zqckf5GHd2tiFsfjXJ61QyFUGko9lFnRU6o7Yv5_iDPHbcJYYGDmCkxEEhnrtacIKQ4rujO6rbaODp7_HL7egQGOZuWCTAQxQVSn4DWOJwCswwoZ69IcZPhmgRrbiJX5HrWE7oJeR5j2UEqEd3XuEFA_nYzLjF3s23h84CAgACqdsJfttDzc79bCgtCdm2QpNSqOxJJ7KcZS881IVU_is0l-wUosGwMHzv6VtvQS98J1hyPnMMBpmCS1vg&sig=Cg0ArKJSzJrfTkZK2M7x&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.honerhomes.com/projects/richmont%3Futm_source%3Ddv360%26utm_medium%3Ddisplay%26utm_campaign%3Drichmont_prehike_may26%26utm_content%3D320x100
+              - img "Advertisement" [ref=f30e5]
+            - generic [ref=f30e6]:
+              - generic:
+                - img [ref=f30e10] [cursor=pointer]
+                - button [ref=f30e12] [cursor=pointer]:
+                  - img [ref=f30e13]
+    - generic [ref=e68]:
+      - paragraph [ref=e69]: May 26, 2026 IST 08:12:52
+      - heading "LIVE! CNG prices rise by Rs 2 in Delhi, fourth hike in 15 days" [level=2] [ref=e70]:
+        - link "LIVE! CNG prices rise by Rs 2 in Delhi, fourth hike in 15 days" [ref=e71] [cursor=pointer]:
+          - /url: https://m.rediff.com/news/commentary/2026/may/26/liveupdates.htm
+        - paragraph [ref=e72]
+      - heading "Trump pushes mega Middle East reset through Iran deal 4 min read" [level=2] [ref=e73]:
+        - link "Trump pushes mega Middle East reset through Iran deal" [ref=e74] [cursor=pointer]:
+          - /url: https://www.rediff.com/news/report/trump-pushes-mega-middle-east-reset-through-iran-deal/20260526.htm
+        - paragraph [ref=e75]: 4 min read
+      - heading "CM buzz intensifies as Sidda, DKS to meet Cong top brass 3 min read" [level=2] [ref=e76]:
+        - link "CM buzz intensifies as Sidda, DKS to meet Cong top brass" [ref=e77] [cursor=pointer]:
+          - /url: https://www.rediff.com/news/report/karnataka-cm-buzz-intensifies-as-siddaramaiah-shivakumar-to-meet-cong-top-brass/20260526.htm
+        - paragraph [ref=e78]: 3 min read
+      - heading "Israel urges India to designate IRGC a terror outfit 3 min read" [level=2] [ref=e79]:
+        - link "Israel urges India to designate IRGC a terror outfit" [ref=e80] [cursor=pointer]:
+          - /url: https://www.rediff.com/news/report/israel-urges-india-to-designate-irans-irgc-a-terror-outfit/20260525.htm
+        - paragraph [ref=e81]: 3 min read
+      - heading "300 tourists rescued after Gulmarg Gondola stalls midair 4 min read" [level=2] [ref=e82]:
+        - link "300 tourists rescued after Gulmarg Gondola stalls midair" [ref=e83] [cursor=pointer]:
+          - /url: https://www.rediff.com/news/report/hundreds-of-tourists-stuck-aboard-gulmarg-gondola-after-technical-snag/20260525.htm
+        - paragraph [ref=e84]: 4 min read
+      - heading "Modi's Austerity Push Faces Reality Test 8 min read" [level=2] [ref=e85]:
+        - link "Modi's Austerity Push Faces Reality Test" [ref=e86] [cursor=pointer]:
+          - /url: https://www.rediff.com/news/column/a-k-bhattacharya-modis-austerity-push-faces-reality-test/20260525.htm
+        - paragraph [ref=e87]: 8 min read
+      - heading "'2026 Could Be Warmest Year Ever Recorded' 12 min read" [level=2] [ref=e88]:
+        - link "'2026 Could Be Warmest Year Ever Recorded'" [ref=e89] [cursor=pointer]:
+          - /url: https://www.rediff.com/news/interview/2026-could-be-warmest-year-ever-recorded/20260525.htm
+        - paragraph [ref=e90]: 12 min read
+      - heading "Indian Techies Face Green Card Uncertainty 5 min read" [level=2] [ref=e91]:
+        - link "Indian Techies Face Green Card Uncertainty" [ref=e92] [cursor=pointer]:
+          - /url: https://www.rediff.com/news/report/indian-techies-face-green-card-uncertainty/20260525.htm
+        - paragraph [ref=e93]: 5 min read
+      - heading "Gavaskar Defends Pant For F Word Slip-Up 4 min read" [level=2] [ref=e94]:
+        - link "Gavaskar Defends Pant For F Word Slip-Up" [ref=e95] [cursor=pointer]:
+          - /url: https://www.rediff.com/cricket/report/ipl-2026-gavaskar-defends-pant-for-f-word-slip-up/20260525.htm
+        - paragraph [ref=e96]: 4 min read
+      - paragraph [ref=e97]:
+        - link "See More >" [ref=e98] [cursor=pointer]:
+          - /url: https://www.rediff.com/news
+    - generic [ref=e99]:
+      - generic [ref=e100]:
+        - generic [ref=e101]: Advertisement
+        - iframe [ref=e106]:
+          - generic [ref=f14e2]:
+            - link "Advertisement" [ref=f14e4] [cursor=pointer]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstm4cG9p1L4gKvKPkyFROCF-PCrjUET0TFdqVdhrecDGrUUtvcl5QlQvplb92Kva9qHAN_QHV-OmKgbFZHW7Llw3khbebYVueqVknk8eXyJYgxDBMQEUAZJQ4k6OXQ2gMmG7sRpkCR5fQTJI5aGHx7YxJE1X0eynwmpKLR0LbkoP3xtn6XTLmH6GmZj25uHrWO9rNBDlIaIOSA-DO8PH2RGFU1RIqivzAcWUwAjMgV6nQMT-QYRKOoSVew63UaBexp-8y3khTjNwWrjna8PIP0qRAKC-fHClNEtzkudwE40QOGC0B253kZwoYZVyUtB3XlK40js7EUReaQGoDU-3l4IFc56J4LcQCeNPsBUG9Zrd6wYyg-A0aUKfBIXAHLpNhUofQm3t6lmMyYD9icoRe3Q89ixndQB_jSP8qvv5IyJmqXrRzf4lJRtY0mQAOQbRz4b2X5EuY4zwkLuRaC0voJc2nzFX6iKvu0iFAHKnbF613HcUK9qLEe9fs7cGS-BCSYWtfXD5jMr9Mrbl6FnCzRgtDxdZymXsVEOB1oRmEe162IhRjuFgG5TJxGk1iaFGEDUcRuF9minyF58okHcjaV_iTssKSQfbKbK6OPgUkA-FF8BvswtrtVoCioUm2OQpKh3lGevt8O32eIJZHdeYTRxVqsPHUoiPLCgUWxwYMlk-FFJucAlT5kpP0Lqpklb_EqjLnB1uSNRRGW4wTWm1KXGBkxfF3ZqczVhJsweAWWJAk9Ghp5hKKdzf49mE6wf8O41dKKmNDLkka8s8yTfOm0L_pX8976wzZxxQ-8EAajEZC8YnQBeM7r8ZchiJUBbErgA3EtXNX1gVY_Zh1BOr9dYzJO3pUWd83Lg9WT4t3-9UtQcvFmhUha41Iz65HbP5JMI9jfdsB73of7T5CvPAFj-NL6mLe_gG2wQfuZe4q4Iz8MKp6hVhlJbC7IY_38zL2X_GJaug78YbWOcMoY8PwYlG8rIjBvm9aAxQIx2nZmYWREcLfXd9YmlY9O9pmdtamxUmuVcwzsoN5H-oguv0wqVAh42ijy7eaEZHqSMUd7xUi5UKd4vIdWA50qLdV1konl4sDZfU6MaAEsR0bqQ1XI-Oy1lLTS5ZXjLuhlYU2G7ji8vlvtxk-Xhbxjh01uxqYguDdWGgHMl3GYgzcEBuasceQHMQ1ICMnsI5AQ-bAma-5yOrAs-1aQMhXG_bOSnSq_bsEI9_4k7GECUI-OPRg6cS_LI6shcRJGMPsNNQ5SHu4BrAeZH9PCjyDSkwISC7glpr5pgcCHKLezKUtHyPI-r6eCZBDRbgJVgmvIJBvjn8VTWD34IycX-9q3SdCgHZtnRXIY5MRZsxj5LrTqgYQaZ0wql6-pX7H68B6gDSI6LRORS14t0TogbZhoot9iDiXLYIaVmnwKfrFpXI8X7TvpP9NXu-m-1TUZrXd_FpLIs8E7grfq90saViduzE3Pi2VVlSO4FkYYg1hK4WOhzTsXbzKndtl0-D6BjAFWMuuGHBaivzvvESz4sOF104Y5kGdydeb-Nbu9XR1uf_WZBBOWCaDP8hSriVW-K_HMn4YReL3IoO22xuKnBb3YgkcUrwoPvqwko0z6lfAs2uvVxmGj7So2ImYz-3-VTvU71vOn7lnUL7hvtIwPLNI5DDbU_lSw6RBVvekHjL7X_HPPNk2DbkGeiupf8YMYWs-x2MZ9bKbYicX-1yETLgfrVQ3iMacvZk1GVj8snLW9qfNnI9zS_9Wk5f3RAOZRoQgblYcbh9My3qfZcoUQwlIpgaLaqq-xPpfuB9WfmEgGfbXLWMBGQFU3TNOMfK7_PQPNg6eZP3GTWlE03QrHhFREo2jhbHJv82vNO_MAn8m8rLDdJYCXaT-D4nOuImRKduuqXHo-11Gl16u-zZZupdzN_0cVI2ws&sai=AMfl-YT4H1u8ybXwmTQPJaT4UYRpzdQjqg3zmbr6FOYOiqs4opRkh82qDXr15n4zo5AtssvVS5zUhNPj4juAw6mSc3GOk7B7lWXPiB3G-Of6Y6zjXT063sin3FQLNayZDdFbnFGbgk5u8bP-Y8KGA0o9-dnC3JWIM47l7EA0rANUL-aUg2qg6qOxqayLEvJ9B1db6Kb_ugVNs3svCMvQe9jDTW0jtc2kI7prYrhO6wy2TknNE4oUT44PTJuJ12ADwEHK-bu-u1FVsO96bbnlBLMIS7IjTA45Ae5qCJ7ykyCqf7yRdoD6BjZL1QR5H7vRUrFsZHwFSYkbcHFSKxL_vSRYKGwBh8ausW-dESSDB6U8YQbO8alsxfe_eoOUZwQvUSf1bMGcdh5lgCOcDiM_jgqP54MBCCM6cF8lfP2wyq7PUcL_V1RALu561V3WD9pJB4w2FF4AmGum8SvZq2SgSJ8RHF6Tt3j--rkOjTuld64FBPhKO_QGlmt-lA0wfP2Uh2dJTPNsvlnqVyKwrEx3toCHIkAGl3bUl4704GToiUdH7xe_F0Wa-Iw4_XD_57u-Lxy3bftymb4SnACyQBuMyznVjfT4Mr3A1LIHGPr-go2mn7y9CrIymcytLMorwrQFulkNLEW_YyGCWBf4CnlNgpF9T5vrp55Y9b2wpwVBu3mCzMxOmpJjrJx9kX4J1-2Aq9QxeL2TYU_ryvnYZdWvFUi-5W2N8jK8iJMhmBx5ejVgGyNXTkX_sVnc9hFQ2JwUuGy4HWpFVS4Q9byzBleRPFxFLex3y7cSwY0kzgr5ccosLes-ReOML8t8xUANo1S7mqVWYdOFgPKGerrrDFI4dJl9m8hWlqqJ40vRVP2fWa1Gs73N2ZQhKKz1p68tEttqZfn-8OcTH4jMsOs-rn4euA67lOPUw0LNBAKXjMqgfJezu-LwRr5KfA&sig=Cg0ArKJSzBgdIVfduHn_&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.honerhomes.com/projects/richmont%3Futm_source%3Ddv360%26utm_medium%3Ddisplay%26utm_campaign%3Drichmont_prehike_may26%26utm_content%3D300x250
+              - img "Advertisement" [ref=f14e5]
+            - generic [ref=f14e6]:
+              - generic:
+                - img [ref=f14e10] [cursor=pointer]
+                - button [ref=f14e12] [cursor=pointer]:
+                  - img [ref=f14e13]
+      - generic [ref=e108]:
+        - link [ref=e109] [cursor=pointer]:
+          - /url: https://tv.rediff.com/news/omar-abdullah-condemns-heinous-crime-in-budgam/388570
+          - img [ref=e111]
+        - generic [ref=e112]:
+          - link "Rediff-TV" [ref=e113] [cursor=pointer]:
+            - /url: https://tv.rediff.com
+          - text: ":"
+          - link "Omar Abdullah Condemns Heinous Crime In Budgam" [ref=e114] [cursor=pointer]:
+            - /url: https://tv.rediff.com/news/omar-abdullah-condemns-heinous-crime-in-budgam/388570
+  - generic [ref=e116]:
+    - generic [ref=e117]:
+      - link "LIVE":
+        - /url: https://m.rediff.com/news/commentary/2026/may/26/liveupdates.htm
+        - generic [ref=e118] [cursor=pointer]: LIVE
+      - generic [ref=e119]:
+        - generic [ref=e120]:
+          - text: 08:05
+          - link "CNG prices rise by Rs 2 in Delhi, fourth hike in 15 days" [ref=e122] [cursor=pointer]:
+            - /url: https://m.rediff.com/news/commentary/2026/may/26/cng-prices-rise-by-rs-2-in-delhi-fourth-hike-in-15-days/e4693b82e1b7d95719fb34c7c4cd8bfd
+            - img [ref=e124]
+            - generic [ref=e125]: CNG prices rise by Rs 2 in Delhi, fourth hike in 15 days
+        - generic [ref=e126]:
+          - text: 08:03
+          - link "Fertiliser Subsidy May Exceed Rs 3 Trillion If Iran Crisis Persists" [ref=e128] [cursor=pointer]:
+            - /url: https://m.rediff.com/news/commentary/2026/may/26/fertiliser-subsidy-may-exceed-rs-3-trillion-if-iran-crisis-persists/cdf9445c1a4952d5075764ac81e54112
+            - img [ref=e130]
+            - generic [ref=e131]: Fertiliser Subsidy May Exceed Rs 3 Trillion If Iran Crisis Persists
+        - generic [ref=e132]:
+          - text: 08:02
+          - link "Credit Card Spending Rose Rs 1.97 Trillion In April" [ref=e134] [cursor=pointer]:
+            - /url: https://m.rediff.com/news/commentary/2026/may/26/credit-card-spending-rose-rs-1.97-trillion-in-april/58e33951caffa596dec84417f28385b0
+            - img [ref=e136]
+            - generic [ref=e137]: Credit Card Spending Rose Rs 1.97 Trillion In April
+        - generic [ref=e138]:
+          - text: 08:01
+          - link "Emotional Bonding With AI Can Lead To Social Isolation" [ref=e140] [cursor=pointer]:
+            - /url: https://m.rediff.com/news/commentary/2026/may/26/emotional-bonding-with-ai-can-lead-to-social-isolation/6225c37ca83824c6dc34c44f936ed893
+            - img [ref=e142]
+            - generic [ref=e143]: Emotional Bonding With AI Can Lead To Social Isolation
+        - generic [ref=e144]:
+          - text: 08:00
+          - link "'Power Consumers In India Can Save Rs 2.5 Trillion By...'" [ref=e146] [cursor=pointer]:
+            - /url: https://m.rediff.com/news/commentary/2026/may/26/power-consumers-in-india-can-save-rs-2.5-trillion-by.../25863f6d7b05ed2ea86dc5f608108618
+            - img [ref=e148]
+            - generic [ref=e149]: "'Power Consumers In India Can Save Rs 2.5 Trillion By...'"
+        - generic [ref=e150]:
+          - text: 07:59
+          - 'link "Iran''s enriched uranium will be turned over to US: Trump" [ref=e152] [cursor=pointer]':
+            - /url: https://m.rediff.com/news/commentary/2026/may/26/irans-enriched-uranium-will-be-turned-over-to-us-trump/fb86c4ca8b809c6263f503cc83c2dc8b
+            - img [ref=e154]
+            - generic [ref=e155]: "Iran's enriched uranium will be turned over to US: Trump"
+        - generic [ref=e156]:
+          - text: 07:45
+          - link "US strikes Iranian boats, missile sites amid peace talks" [ref=e158] [cursor=pointer]:
+            - /url: https://m.rediff.com/news/commentary/2026/may/26/us-strikes-iranian-boats-missile-sites-amid-peace-talks/3516b8486d2106b9670f7625e21fddb5
+            - img [ref=e160]
+            - generic [ref=e161]: US strikes Iranian boats, missile sites amid peace talks
+        - generic [ref=e162]:
+          - text: 00:06
+          - link "President Murmu to visit Nathu La Pass during three-day Sikkim visit" [ref=e164] [cursor=pointer]:
+            - /url: https://m.rediff.com/news/commentary/2026/may/26/president-murmu-to-visit-nathu-la-pass-during-threeday-sikkim-visit/715a9843a8ac4f30e4769ac42949d05c
+            - img [ref=e166]
+            - generic [ref=e167]: President Murmu to visit Nathu La Pass during three-day Sikkim visit
+        - generic [ref=e168]:
+          - text: 00:01
+          - link "Bihari man mocked, beaten up in Gurugram" [ref=e170] [cursor=pointer]:
+            - /url: https://m.rediff.com/news/commentary/2026/may/26/bihari-man-mocked-beaten-up-in-gurugram/cc40c9e94f885816ba5d0cb6c9213c45
+            - img [ref=e172]
+            - generic [ref=e173]: Bihari man mocked, beaten up in Gurugram
+    - generic [ref=e174]:
+      - generic [ref=e175]: Showing 1/3
+      - button ">" [ref=e176] [cursor=pointer]
+      - button "<" [disabled] [ref=e177] [cursor=pointer]
+      - link "See More >" [ref=e179] [cursor=pointer]:
+        - /url: https://m.rediff.com/news/commentary/2026/may/26/liveupdates.htm
+  - heading "MORE NEWS" [level=2] [ref=e180]:
+    - link "MORE NEWS" [ref=e181] [cursor=pointer]:
+      - /url: https://www.rediff.com/news
+      - text: MORE NEWS
+  - generic [ref=e183]:
+    - generic [ref=e184]:
+      - link "Look, Who Received The Padma Awards Today" [ref=e186] [cursor=pointer]:
+        - /url: https://www.rediff.com/news/report/look-who-received-the-padma-awards-today/20260525.htm
+        - img "Look, Who Received The Padma Awards Today" [ref=e187]
+      - heading "Look, Who Received The Padma Awards Today" [level=2] [ref=e190]:
+        - link "Look, Who Received The Padma Awards Today" [ref=e191] [cursor=pointer]:
+          - /url: https://www.rediff.com/news/report/look-who-received-the-padma-awards-today/20260525.htm
+      - generic [ref=e192]:
+        - paragraph [ref=e193]: 2 min read
+        - paragraph [ref=e194]: 10 hours ago
+    - generic [ref=e195]:
+      - generic [ref=e196]:
+        - link "What Men Should Wear And Not Wear" [ref=e198] [cursor=pointer]:
+          - /url: https://www.rediff.com/getahead/report/priya-patil-the-menswear-designer-who-debuted-at-paris-fashion-week/20260525.htm
+          - img "What Men Should Wear And Not Wear" [ref=e199]
+        - generic [ref=e202]:
+          - heading "What Men Should Wear And Not Wear" [level=3] [ref=e203]:
+            - link "What Men Should Wear And Not Wear" [ref=e204] [cursor=pointer]:
+              - /url: https://www.rediff.com/getahead/report/priya-patil-the-menswear-designer-who-debuted-at-paris-fashion-week/20260525.htm
+          - generic [ref=e205]:
+            - paragraph [ref=e206]: 8 min read
+            - paragraph [ref=e207]: 21 hours ago
+      - generic [ref=e208]:
+        - 'link "Kangana Backs Aishwarya: ''She''s Not Here To Please You''" [ref=e210] [cursor=pointer]':
+          - /url: https://www.rediff.com/movies/report/kangana-ranaut-backs-aishwarya-rai-bachchan-she-is-not-here-to-please-you/20260525.htm
+          - 'img "Kangana Backs Aishwarya: ''She''s Not Here To Please You''" [ref=e211]'
+        - generic [ref=e214]:
+          - 'heading "Kangana Backs Aishwarya: ''She''s Not Here To Please You''" [level=3] [ref=e215]':
+            - 'link "Kangana Backs Aishwarya: ''She''s Not Here To Please You''" [ref=e216] [cursor=pointer]':
+              - /url: https://www.rediff.com/movies/report/kangana-ranaut-backs-aishwarya-rai-bachchan-she-is-not-here-to-please-you/20260525.htm
+          - generic [ref=e217]:
+            - paragraph [ref=e218]: 3 min read
+            - paragraph [ref=e219]: 19 hours ago
+    - generic [ref=e220]:
+      - generic [ref=e221]:
+        - heading "'Bumrah's poor run only showed that he is human'" [level=3] [ref=e222]:
+          - link "'Bumrah's poor run only showed that he is human'" [ref=e223] [cursor=pointer]:
+            - /url: https://www.rediff.com/cricket/report/ipl-2026-jasprit-bumrah-would-bounce-back-next-season-says-dale-steyn/20260525.htm
+        - paragraph [ref=e224]: 3 min read
+      - generic [ref=e225]:
+        - heading "Drishyam 3 Fares Better Than Chand Mera Dil" [level=3] [ref=e226]:
+          - link "Drishyam 3 Fares Better Than Chand Mera Dil" [ref=e227] [cursor=pointer]:
+            - /url: https://www.rediff.com/movies/report/box-office-drishyam-3-fares-better-than-chand-mera-dil/20260525.htm
+        - paragraph [ref=e228]: 3 min read
+      - generic [ref=e229]:
+        - heading "Drishyam 3's Esther Anil Is Such A Cool Girl" [level=3] [ref=e230]:
+          - link "Drishyam 3's Esther Anil Is Such A Cool Girl" [ref=e231] [cursor=pointer]:
+            - /url: https://www.rediff.com/getahead/report/drishyam-3s-esther-anil-is-such-a-cool-girl/20260521.htm
+        - paragraph [ref=e232]: 2 min read
+      - generic [ref=e233]:
+        - 'heading "I want to score 200 in T20s: Sooryavanshi" [level=3] [ref=e234]':
+          - 'link "I want to score 200 in T20s: Sooryavanshi" [ref=e235] [cursor=pointer]':
+            - /url: https://www.rediff.com/cricket/report/vaibhav-sooryavanshis-ultimate-goal-scoring-200-in-t20s/20260525.htm
+        - paragraph [ref=e236]: 3 min read
+      - generic [ref=e237]:
+        - heading "'My Father-In-Law's Death Saved Our Marriage'" [level=3] [ref=e238]:
+          - link "'My Father-In-Law's Death Saved Our Marriage'" [ref=e239] [cursor=pointer]:
+            - /url: https://www.rediff.com/getahead/report/my-father-in-laws-death-saved-our-marriage/20260521.htm
+        - paragraph [ref=e240]: 7 min read
+      - paragraph [ref=e241]:
+        - link "See More >" [ref=e242] [cursor=pointer]:
+          - /url: https://www.rediff.com/news
+  - generic [ref=e244]:
+    - generic [ref=e245]: Advertisement
+    - insertion [ref=e247]:
+      - generic [ref=e251]:
+        - generic [ref=e253]:
+          - generic [ref=e254]: Powered By
+          - link [ref=e255] [cursor=pointer]:
+            - /url: https://vdo.ai/contact?utm_medium=video&utm_term=rediff.com&utm_source=vdoai_logo
+        - generic [ref=e258]:
+          - button [ref=e260] [cursor=pointer]:
+            - img [ref=e261]
+          - text:   
+  - generic [ref=e266]:
+    - heading "NEWS" [level=2] [ref=e267]:
+      - link "NEWS" [ref=e269] [cursor=pointer]:
+        - /url: https://www.rediff.com/news
+    - generic [ref=e270]:
+      - generic [ref=e271]:
+        - link "The Rubios Visit Taj Mahal, Amber Fort" [ref=e273] [cursor=pointer]:
+          - /url: https://www.rediff.com/news/report/the-rubios-visit-the-taj-mahal/20260525.htm
+          - img "The Rubios Visit Taj Mahal, Amber Fort" [ref=e274]
+        - heading "The Rubios Visit Taj Mahal, Amber Fort" [level=2] [ref=e275]:
+          - link "The Rubios Visit Taj Mahal, Amber Fort" [ref=e276] [cursor=pointer]:
+            - /url: https://www.rediff.com/news/report/the-rubios-visit-the-taj-mahal/20260525.htm
+        - paragraph [ref=e277]: 2 min read
+      - generic [ref=e278]:
+        - generic [ref=e279]:
+          - link "My Friend, The Chief Minister" [ref=e281] [cursor=pointer]:
+            - /url: https://www.rediff.com/news/special/my-friend-chief-minister-v-d-satheesan/20260522.htm
+            - img "My Friend, The Chief Minister" [ref=e282]
+          - generic [ref=e283]:
+            - heading "My Friend, The Chief Minister" [level=3] [ref=e284]:
+              - link "My Friend, The Chief Minister" [ref=e285] [cursor=pointer]:
+                - /url: https://www.rediff.com/news/special/my-friend-chief-minister-v-d-satheesan/20260522.htm
+            - generic [ref=e286]:
+              - paragraph [ref=e287]: 13 min read
+              - paragraph [ref=e288]: 3 days ago
+        - generic [ref=e289]:
+          - link "Satheesan, Suvendu, Vijay Will Struggle..." [ref=e291] [cursor=pointer]:
+            - /url: https://www.rediff.com/news/column/satheesan-suvendu-vijay-will-struggle-to-fund-poll-promises/20260523.htm
+            - img "Satheesan, Suvendu, Vijay Will Struggle..." [ref=e292]
+          - generic [ref=e293]:
+            - heading "Satheesan, Suvendu, Vijay Will Struggle..." [level=3] [ref=e294]:
+              - link "Satheesan, Suvendu, Vijay Will Struggle..." [ref=e295] [cursor=pointer]:
+                - /url: https://www.rediff.com/news/column/satheesan-suvendu-vijay-will-struggle-to-fund-poll-promises/20260523.htm
+            - generic [ref=e296]:
+              - paragraph [ref=e297]: 6 min read
+              - paragraph [ref=e298]: 2 days ago
+      - generic [ref=e299]:
+        - generic [ref=e300]:
+          - 'heading "''NTA has not learnt its lessons'': SC on NEET paper leak" [level=3] [ref=e301]':
+            - 'link "''NTA has not learnt its lessons'': SC on NEET paper leak" [ref=e302] [cursor=pointer]':
+              - /url: https://www.rediff.com/news/report/sad-that-they-have-not-learnt-their-lessons-sc-raps-nta-over-neet-leak/20260525.htm
+          - paragraph [ref=e303]: 6 min read
+        - generic [ref=e304]:
+          - heading "SC to hear Parsi woman's plea on religious identity" [level=3] [ref=e305]:
+            - link "SC to hear Parsi woman's plea on religious identity" [ref=e306] [cursor=pointer]:
+              - /url: https://www.rediff.com/news/report/supreme-court-to-hear-parsi-womans-plea-challenging-religious-discrimination-after-inter-faith-marriage/20260525.htm
+          - paragraph [ref=e307]: 4 min read
+        - generic [ref=e308]:
+          - 'heading "Criminal law can''t target every in-law in marital disputes: SC" [level=3] [ref=e309]':
+            - 'link "Criminal law can''t target every in-law in marital disputes: SC" [ref=e310] [cursor=pointer]':
+              - /url: https://www.rediff.com/news/report/criminal-law-cant-target-every-in-law-in-marital-disputes-sc/20260525.htm
+          - paragraph [ref=e311]: 6 min read
+        - generic [ref=e312]:
+          - 'heading "SC: Aravalli Panel Must Consult Experts, Public" [level=3] [ref=e313]':
+            - 'link "SC: Aravalli Panel Must Consult Experts, Public" [ref=e314] [cursor=pointer]':
+              - /url: https://www.rediff.com/news/report/supreme-court-mandates-expert-public-consultation-for-aravalli-hills-definition/20260525.htm
+          - paragraph [ref=e315]: 3 min read
+        - generic [ref=e316]:
+          - heading "SC declines urgent hearing on 'Cockroach Janta Party' probe" [level=3] [ref=e317]:
+            - link "SC declines urgent hearing on 'Cockroach Janta Party' probe" [ref=e318] [cursor=pointer]:
+              - /url: https://www.rediff.com/news/report/supreme-court-rejects-urgent-hearing-on-cockroach-janta-party--fake-advocates-probe/20260525.htm
+          - paragraph [ref=e319]: 3 min read
+        - paragraph [ref=e320]:
+          - link "See More >" [ref=e321] [cursor=pointer]:
+            - /url: https://www.rediff.com/news
+  - generic [ref=e323]:
+    - heading "NEWS" [level=2] [ref=e324]:
+      - link "NEWS" [ref=e326] [cursor=pointer]:
+        - /url: https://www.rediff.com/news
+    - generic [ref=e327]:
+      - generic [ref=e328]:
+        - link "Why Change India's Electoral System?" [ref=e330] [cursor=pointer]:
+          - /url: https://www.rediff.com/news/column/aakar-patel-why-change-indias-electoral-system/20260523.htm
+          - img "Why Change India's Electoral System?" [ref=e331]
+        - heading "Why Change India's Electoral System?" [level=2] [ref=e332]:
+          - link "Why Change India's Electoral System?" [ref=e333] [cursor=pointer]:
+            - /url: https://www.rediff.com/news/column/aakar-patel-why-change-indias-electoral-system/20260523.htm
+        - paragraph [ref=e334]: 6 min read
+      - generic [ref=e335]:
+        - generic [ref=e336]:
+          - link "IN-SPACe's PSLV Plan Faces Pushback" [ref=e338] [cursor=pointer]:
+            - /url: https://www.rediff.com/news/report/in-spaces-pslv-eoi-triggers-debate-in-indian-space-industry/20260525.htm
+            - img "IN-SPACe's PSLV Plan Faces Pushback" [ref=e339]
+          - generic [ref=e340]:
+            - heading "IN-SPACe's PSLV Plan Faces Pushback" [level=3] [ref=e341]:
+              - link "IN-SPACe's PSLV Plan Faces Pushback" [ref=e342] [cursor=pointer]:
+                - /url: https://www.rediff.com/news/report/in-spaces-pslv-eoi-triggers-debate-in-indian-space-industry/20260525.htm
+            - generic [ref=e343]:
+              - paragraph [ref=e344]: 4 min read
+              - paragraph [ref=e345]: 20 hours ago
+        - generic [ref=e346]:
+          - link "The Significance Of Rajnath Singh's Vietnam Visit" [ref=e348] [cursor=pointer]:
+            - /url: https://www.rediff.com/news/column/the-significance-of-rajnath-singhs-vietnam-visit/20260523.htm
+            - img "The Significance Of Rajnath Singh's Vietnam Visit" [ref=e349]
+          - generic [ref=e350]:
+            - heading "The Significance Of Rajnath Singh's Vietnam Visit" [level=3] [ref=e351]:
+              - link "The Significance Of Rajnath Singh's Vietnam Visit" [ref=e352] [cursor=pointer]:
+                - /url: https://www.rediff.com/news/column/the-significance-of-rajnath-singhs-vietnam-visit/20260523.htm
+            - generic [ref=e353]:
+              - paragraph [ref=e354]: 8 min read
+              - paragraph [ref=e355]: 2 days ago
+      - generic [ref=e356]:
+        - generic [ref=e357]:
+          - heading "LIVE! CNG prices rise by Rs 2 in Delhi, fourth hike in 15 days" [level=3] [ref=e358]:
+            - link "LIVE! CNG prices rise by Rs 2 in Delhi, fourth hike in 15 days" [ref=e359] [cursor=pointer]:
+              - /url: https://m.rediff.com/news/commentary/2026/may/26/liveupdates.htm
+          - paragraph [ref=e360]
+        - generic [ref=e361]:
+          - 'heading "Not seeking tolls on vessels through Hormuz: Iran" [level=3] [ref=e362]':
+            - 'link "Not seeking tolls on vessels through Hormuz: Iran" [ref=e363] [cursor=pointer]':
+              - /url: https://www.rediff.com/news/report/not-seeking-tolls-on-vessels-passing-through-hormuz-iran/20260525.htm
+          - paragraph [ref=e364]: 4 min read
+        - generic [ref=e365]:
+          - 'heading "Trump is not going to make a ''bad deal'': Marco Rubio" [level=3] [ref=e366]':
+            - 'link "Trump is not going to make a ''bad deal'': Marco Rubio" [ref=e367] [cursor=pointer]':
+              - /url: https://www.rediff.com/news/report/trump-is-not-going-to-make-a-bad-deal-marco-rubio/20260525.htm
+          - paragraph [ref=e368]: 5 min read
+        - generic [ref=e369]:
+          - heading "Delhi Quad meet to focus on West Asia, Indo-Pacific security" [level=3] [ref=e370]:
+            - link "Delhi Quad meet to focus on West Asia, Indo-Pacific security" [ref=e371] [cursor=pointer]:
+              - /url: https://www.rediff.com/news/report/delhi-quad-meet-to-focus-on-west-asia-fallout-indo-pacific-security/20260525.htm
+          - paragraph [ref=e372]: 5 min read
+        - generic [ref=e373]:
+          - heading "UCC bill tabled in Assam assembly, seeks to ban polygamy" [level=3] [ref=e374]:
+            - link "UCC bill tabled in Assam assembly, seeks to ban polygamy" [ref=e375] [cursor=pointer]:
+              - /url: https://www.rediff.com/news/report/ucc-bill-tabled-in-assam-assembly-seeks-to-ban-polygamy/20260525.htm
+          - paragraph [ref=e376]: 5 min read
+        - paragraph [ref=e377]:
+          - link "See More >" [ref=e378] [cursor=pointer]:
+            - /url: https://www.rediff.com/news
+  - generic [ref=e379]:
+    - generic [ref=e380]: Advertisement
+    - iframe [ref=e384]:
+      - generic [ref=f17e2]:
+        - link "Advertisement" [ref=f17e4] [cursor=pointer]:
+          - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjssu6d_zXjPqrB08dEstsYdSUV_SepMGUYT_Pe-DkoAVf9h3kn92qY4qf1wrSwYwK2DLpWZdn9tiSUpn3Vp3b679rhM1uZ6qBmkM09zMbWMMrenC-c9vg_aaaIjtIeya-7kLNc37U0Pd-kTewHS5l9Er2NLag79jjkbaGo1zgCkGha6Mi0Z72m7jzpjzyyz2hJfUquNxrHNtwPSlsluad4JX7jfsAyAxPZ1OXRyDypjTCWq_PsZOVGOlNAiK1-8YZ1zJOJ1IkEJPHqwmd7sOvkLOS_eYZFoRh50iOWylvR5utSS55cZVOKsF4CqqyU9dlwVziB8J8xrSBwhc-s4pHmU2xtzTaSTxw8Buv5y78ofK48uUociXyQFgINA1ZiHJ9oM-rWynnTsYMKR3Pkmj7BR7wq3PuotoadwMmBfbzAA3wV8fWipL-i_UitMPHMe_Lcg4SbvjrddFJ5jyoJpFi5YzSOBXBsGGv61Jclpb5E-kPHa7bkJRa6dCYpChsD_BmATWgHLaYSMnMUb3pXKu3bPkWaGu3gcj1xOyTOU4-Os-S8kxCWLtKTxycw7RnDNOhN0_62BE4MKZc6A18824hyOiFaaRbYbGrmTtsP9Xl78Da2W1d1tsLWrvwbTQzq9AwPrQAErT9T7E72wX2J442ILoJ7nrfeFG4QrJs0qFKAE0n8jEHxq-bHDeKZ_bj5RSDXu4MKx9oUVuEpdNvsZOgVM4W6dPl9ugMekLpvq1dU1bz-g4RxsMbZOxpZR57haBo5jyWSngyjaTQmZG7t80CgIVXSVaibOoDJB7PmDcoz6Y0VTmwkXtYkCPRMG1ANsVuwwpPxM7cUlz_NGgyOYs5zXSie3DA1Xd4Y2EHQ3uDBEW6-HDF0yCk1OoUEmIDdKLCY4LqrNBbqGE03tMqcNhpgMATJW8Lcm-fZvUIxxQnUTVqUilTinE4WBeNYDwH4Ps1SJZ8TzpIRnA9FUrShsFHDy9dZ2865bZy0NwwiixOsSMZd29JK7-aJ4_LRzoD8_VyRDnwtBnPt_DC2r7anRFqromqnhtG0EUiPk_Tgq58TZTr6VUoYCj3Px2NTnHHB-L0k_bomeOZbdXnvRphTdn_t9402ERaRdFjNd-rl5WidqG43F94QFs-lyH7ma7pQ4LldGmCjWMicwB3ILhSHSsYiC8FXHfRbWLqW_6PuaFoU-RkpN3PHaIUV27hHbmp0gihXksKdXocjHKRSXJwrgpkieE-UBkURGmNodf9yi7eWhb40LbBA28rF-1RQ_qUZL8ymcM2eSc7CM_baB3lCJHCSe1bQF2A6hwXzUB3Y38iSbkBGRaojnYDOl0EYXuEdh7ce_0GPENU2IdYJiLtUTOBx2QI94BHGJDh0sh7RC6xhICgzxmrtiU1jbUmAak-QnygEmxuZA8Nh-7cf1xXCQXgd8JO6MsVAAYCpVwQDSUtQDZDInaXp0Dn_RtvPTNalUVSdi-JT1EzrfHpipmab0w0DDOLsVu6ieBvYndXIIJRl4xQDTeJ8rm1YZ2DFcz6osrL2Yn0QrqCxELy_d-625zS34-TQJ7r4YR1KdSOC5uTyQ4Zyg57k2-bivNWxMSmZ8_3bKEuRyu4jdS1lSNcmcr4aQSqWWniEhOP_JSeetbn3pqYPXxVxu3X9T9UTnkB4ZtgUyP4hYCuzg7axEY8cDijZvhszrEJMFs1nTND8iEip_AWlmuKgQEyC6yEUvSydgJE1gdv3DeeiGH_8pBD4RNEeeUNKTcj4iVYyii6K2WhhciO_IbV_4s0cBJommrnlqbK_hROBGhwPQV0OZZ8AU02sz7Wt80hg3oTks9J9B6BP0tHFq-NQFW4kn7R3bPhAEonlPbpeaBUhSZkXSnpv-oOmxKzRlhJG1NhxA0KqY9X4sM1pWVMbjcfaW7z0FlZI3ZcNc&sai=AMfl-YRv8zTAUxK54lRvXJiFtbY3S3859zSUgs3wQRdWJBgUScGO8GRRw3NcEFYjwHnTMqASmHbsP6oiqQjwmP1n93G8KB78qb9Se8Z3y9o04SNX7R4jCkvVSDefO5U3slKDfCIoO7zEeb2R-do4J3y6QV4RdIWfA2n5EvMLnP9RouJdWYnD3v9LsEQ2Lm5Hc4WxkWWO-Gf4NmH-5UtPFKeSyjGuk9Hcv2WyJFo0ff3KgOK3_uMEq7uVFktvpeuWIijP0rlDoYvS4M4fObZ7D3ejcbmGgtCIX3A7e7tcfFh8yqeOTwcqONMDM-zXrIlBhPd7US_de5xScQLWCYAIhjHXStUx8DHP_nbhCXSp7cYkur6bgvnIrjFl-_OXNQGBt1cT36PJNgKbpck_3AL1S8D7fhl0wi1jaieGAICmywxwkBs2CjfVgmo565ZEz_f2KZ_Of7kvA2ZgES4FI0kFousnndQEXoymn5K1b2gGsyS93WUbjRoukS08NuuoEuqvb151oMSnZBpanABebAu_BVrWPQzhBLIlFboyexz5jme4y_55PxlOijzr_ql2Xtbx7iQq4LwuSJlL2yAH04giWMkbGWZjO_hwfyZUH9QzTrZkQDNSFLnzOJk7FEePhG6wNBV9u3es1FrzpaAYNtiYUAxrlCjxQg3pbDxzesQzOjvGnaqn0DmC3UtoSwydiS-WK-O0e72WhNRU7yWsGIvFWf0om64LQIrBlkZSb3g7PVnp-dOTIYp7YIqSq8di_f5hXyMqJXYCbrso8bOlDg9MUQE-L3-SOloMtm-SGfInUMQlIb120QJzsy83O9y0AJ-qmuXVGN5bFd4YJrKcmDyP3EVVuBU1auvdCHf2Y9SYXbeiJvgAZGE5MqBsuJN_eFwJpI7mRGlZChnpWqUpoy5AM2okZ6adDJqD2AsDP6PQye2C0aetNXDQZA&sig=Cg0ArKJSzHRd0hj_E6Af&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.honerhomes.com/projects/richmont%3Futm_source%3Ddv360%26utm_medium%3Ddisplay%26utm_campaign%3Drichmont_prehike_may26%26utm_content%3D970x250
+          - img "Advertisement" [ref=f17e5]
+        - generic [ref=f17e6]:
+          - generic:
+            - img [ref=f17e10] [cursor=pointer]
+            - button [ref=f17e12] [cursor=pointer]:
+              - img [ref=f17e13]
+  - heading "LATEST NEWS" [level=2] [ref=e386]:
+    - link "LATEST NEWS" [ref=e387] [cursor=pointer]:
+      - /url: https://www.rediff.com/latest-news
+      - text: LATEST NEWS
+  - generic [ref=e389]:
+    - generic [ref=e390]:
+      - link "IAF Evacuates NCC Cadets From Violence-Hit Manipur" [ref=e392] [cursor=pointer]:
+        - /url: https://www.rediff.com/news/report/iaf-evacuates-ncc-cadets-from-violence-hit-manipur/20260526.htm
+        - img "IAF Evacuates NCC Cadets From Violence-Hit Manipur" [ref=e393]
+      - heading "IAF Evacuates NCC Cadets From Violence-Hit Manipur" [level=2] [ref=e396]:
+        - link "IAF Evacuates NCC Cadets From Violence-Hit Manipur" [ref=e397] [cursor=pointer]:
+          - /url: https://www.rediff.com/news/report/iaf-evacuates-ncc-cadets-from-violence-hit-manipur/20260526.htm
+      - paragraph [ref=e399]: 27 minutes ago
+    - generic [ref=e400]:
+      - generic [ref=e401]:
+        - link "Cine workers body boycotts Ranveer Singh over Don 3 exit" [ref=e403] [cursor=pointer]:
+          - /url: https://www.rediff.com/news/report/cine-workers-body-boycotts-ranveer-singh-over-don-3-exit/20260525.htm
+          - img "Cine workers body boycotts Ranveer Singh over Don 3 exit" [ref=e404]
+        - generic [ref=e407]:
+          - heading "Cine workers body boycotts Ranveer Singh over Don 3 exit" [level=3] [ref=e408]:
+            - link "Cine workers body boycotts Ranveer Singh over Don 3 exit" [ref=e409] [cursor=pointer]:
+              - /url: https://www.rediff.com/news/report/cine-workers-body-boycotts-ranveer-singh-over-don-3-exit/20260525.htm
+          - paragraph [ref=e411]: 6 hours ago
+      - generic [ref=e412]:
+        - link "AIADMK alleges horse trading as 3 rebel MLAs join Vijay's party" [ref=e414] [cursor=pointer]:
+          - /url: https://www.rediff.com/news/report/three-aiadmk-rebel-mlas-tender-resignation-likely-to-join-vijay-govt/20260525.htm
+          - img "AIADMK alleges horse trading as 3 rebel MLAs join Vijay's party" [ref=e415]
+        - generic [ref=e418]:
+          - heading "AIADMK alleges horse trading as 3 rebel MLAs join Vijay's party" [level=3] [ref=e419]:
+            - link "AIADMK alleges horse trading as 3 rebel MLAs join Vijay's party" [ref=e420] [cursor=pointer]:
+              - /url: https://www.rediff.com/news/report/three-aiadmk-rebel-mlas-tender-resignation-likely-to-join-vijay-govt/20260525.htm
+          - paragraph [ref=e422]: 6 hours ago
+    - generic [ref=e423]:
+      - generic [ref=e424]:
+        - heading "Class 12 students allege answer sheet mismatch, CBSE begins probe" [level=3] [ref=e425]:
+          - link "Class 12 students allege answer sheet mismatch, CBSE begins probe" [ref=e426] [cursor=pointer]:
+            - /url: https://www.rediff.com/news/report/class-12-students-allege-answer-sheet-mismatch-cbse-begins-probe/20260525.htm
+        - paragraph [ref=e427]: 6 hours ago
+      - generic [ref=e428]:
+        - 'heading "Trump big fan of Modi: Rubio downplays anti-India row" [level=3] [ref=e429]':
+          - 'link "Trump big fan of Modi: Rubio downplays anti-India row" [ref=e430] [cursor=pointer]':
+            - /url: https://www.rediff.com/news/report/trump-a-big-fan-of-india-modi-rubio-downplays-anti-india-rhetoric-row/20260525.htm
+        - paragraph [ref=e431]: 7 hours ago
+      - generic [ref=e432]:
+        - heading "300 tourists rescued after Gulmarg Gondola stalls midair" [level=3] [ref=e433]:
+          - link "300 tourists rescued after Gulmarg Gondola stalls midair" [ref=e434] [cursor=pointer]:
+            - /url: https://www.rediff.com/news/report/hundreds-of-tourists-stuck-aboard-gulmarg-gondola-after-technical-snag/20260525.htm
+        - paragraph [ref=e435]: 7 hours ago
+      - generic [ref=e436]:
+        - heading "Trump pushes mega Middle East reset through Iran deal" [level=3] [ref=e437]:
+          - link "Trump pushes mega Middle East reset through Iran deal" [ref=e438] [cursor=pointer]:
+            - /url: https://www.rediff.com/news/report/trump-pushes-mega-middle-east-reset-through-iran-deal/20260526.htm
+        - paragraph [ref=e439]: 7 hours ago
+      - generic [ref=e440]:
+        - heading "Karnataka CM buzz intensifies as Siddaramaiah, Shivakumar to meet Cong top brass" [level=3] [ref=e441]:
+          - link "Karnataka CM buzz intensifies as Siddaramaiah, Shivakumar to meet Cong top brass" [ref=e442] [cursor=pointer]:
+            - /url: https://www.rediff.com/news/report/karnataka-cm-buzz-intensifies-as-siddaramaiah-shivakumar-to-meet-cong-top-brass/20260526.htm
+        - paragraph [ref=e443]: 7 hours ago
+      - paragraph [ref=e444]:
+        - link "See More >" [ref=e445] [cursor=pointer]:
+          - /url: https://www.rediff.com/latest-news
+  - generic [ref=e447]:
+    - heading "Rediff Podcasts" [level=2] [ref=e448]:
+      - link "Rediff Podcasts" [ref=e449] [cursor=pointer]:
+        - /url: https://www.rediff.com/rediff-podcasts
+        - img "Rediff Podcasts" [ref=e450]
+    - generic [ref=e451]:
+      - link "Supermodel Candice Pinto Spills Truth About Modelling Supermodel Candice Pinto Spills Truth About Modelling" [ref=e453] [cursor=pointer]:
+        - /url: https://www.rediff.com/getahead/report/the-rediff-podcast-candice-pinto-spills-the-truth-about-modelling/20260521.htm
+        - img "Supermodel Candice Pinto Spills Truth About Modelling" [ref=e455]
+        - heading "Supermodel Candice Pinto Spills Truth About Modelling" [level=3] [ref=e456]
+      - 'link "The Leslee Lewis Podcast: Rocking On! The Leslee Lewis Podcast: Rocking On!" [ref=e458] [cursor=pointer]':
+        - /url: https://www.rediff.com/movies/special/the-leslie-lewis-podcast-r-d-burman-colonial-cousins-and-more/20260519.htm
+        - 'img "The Leslee Lewis Podcast: Rocking On!" [ref=e460]'
+        - 'heading "The Leslee Lewis Podcast: Rocking On!" [level=3] [ref=e461]'
+      - 'link "Andrew Holland: ''I''d Bet 80% Of My Money On India'' Andrew Holland: ''I''d Bet 80% Of My Money On India''" [ref=e463] [cursor=pointer]':
+        - /url: https://www.rediff.com/business/special/the-rediff-podcast-andrew-holland-id-bet-80-of-my-money-on-india/20260513.htm
+        - 'img "Andrew Holland: ''I''d Bet 80% Of My Money On India''" [ref=e465]'
+        - 'heading "Andrew Holland: ''I''d Bet 80% Of My Money On India''" [level=3] [ref=e466]'
+      - link "The Bawra Mann From Indore To Bollywood The Bawra Mann From Indore To Bollywood" [ref=e468] [cursor=pointer]:
+        - /url: https://www.rediff.com/movies/special/the-swanand-kirkire-podcast-the-bawra-mann-from-indore-to-bollywood/20260511.htm
+        - img "The Bawra Mann From Indore To Bollywood" [ref=e470]
+        - heading "The Bawra Mann From Indore To Bollywood" [level=3] [ref=e471]
+    - paragraph [ref=e472]:
+      - link "See More >" [ref=e473] [cursor=pointer]:
+        - /url: https://www.rediff.com/rediff-podcasts
+  - heading "REDIFF GURUS" [level=2] [ref=e475]:
+    - link "REDIFF GURUS" [ref=e476] [cursor=pointer]:
+      - /url: https://gurus.rediff.com?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+      - text: REDIFF GURUS
+  - generic [ref=e478]:
+    - generic [ref=e479]:
+      - generic [ref=e480]:
+        - link "image Career" [ref=e481] [cursor=pointer]:
+          - /url: https://gurus.rediff.com/question/qdtl/career/what-career-options-girls-btech-cse-ece/5250814?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+          - img "image Career" [ref=e482]
+        - heading "What career options do girls have after btech cse or..." [level=2] [ref=e483]:
+          - link "What career options do girls have after btech cse or..." [ref=e484] [cursor=pointer]:
+            - /url: https://gurus.rediff.com/question/qdtl/career/what-career-options-girls-btech-cse-ece/5250814?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+      - generic [ref=e485]:
+        - link "image Health" [ref=e486] [cursor=pointer]:
+          - /url: https://gurus.rediff.com/question/qdtl/health/safe-remove-adenoids-9-would-recommend-adenoid-surgery-our-alternatives/5250638?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+          - img "image Health" [ref=e487]
+        - heading "Is it safe to remove adenoids in a 9-year-old? Would..." [level=2] [ref=e488]:
+          - link "Is it safe to remove adenoids in a 9-year-old? Would..." [ref=e489] [cursor=pointer]:
+            - /url: https://gurus.rediff.com/question/qdtl/health/safe-remove-adenoids-9-would-recommend-adenoid-surgery-our-alternatives/5250638?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+      - generic [ref=e490]:
+        - link "image Career" [ref=e491] [cursor=pointer]:
+          - /url: https://gurus.rediff.com/question/qdtl/career/choose-iiit-cse-nagpur-pune-gwalior-ece-nit-ece-manit/5252847?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+          - img "image Career" [ref=e492]
+        - heading "should i choose iiit cse like nagpur , pune , and..." [level=2] [ref=e493]:
+          - link "should i choose iiit cse like nagpur , pune , and..." [ref=e494] [cursor=pointer]:
+            - /url: https://gurus.rediff.com/question/qdtl/career/choose-iiit-cse-nagpur-pune-gwalior-ece-nit-ece-manit/5252847?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+      - generic [ref=e495]:
+        - link "image Relationship" [ref=e496] [cursor=pointer]:
+          - /url: https://gurus.rediff.com/question/qdtl/relationship/started-dating-girlfriend-naturally-wanted-feel-special-comfortable-039-spending/5253046?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+          - img "image Relationship" [ref=e497]
+        - heading "I recently started dating my girlfriend, and..." [level=2] [ref=e498]:
+          - link "I recently started dating my girlfriend, and..." [ref=e499] [cursor=pointer]:
+            - /url: https://gurus.rediff.com/question/qdtl/relationship/started-dating-girlfriend-naturally-wanted-feel-special-comfortable-039-spending/5253046?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+    - generic [ref=e500]:
+      - heading "In the year 2026 from April to March 2027 My pension salary..." [level=3] [ref=e501]:
+        - link "In the year 2026 from April to March 2027 My pension salary..." [ref=e502] [cursor=pointer]:
+          - /url: https://gurus.rediff.com/question/qdtl/money/2026-april-march-2027-pension-salary-7-lakh-amp-getting/5249634?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+      - heading "Which is best cse ai in vit ap with rank 70823 or amrita cse..." [level=3] [ref=e503]:
+        - link "Which is best cse ai in vit ap with rank 70823 or amrita cse..." [ref=e504] [cursor=pointer]:
+          - /url: https://gurus.rediff.com/question/qdtl/career/which-best-cse-ai-vit-ap-rank-70823-amrita-cse/5255956?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+      - heading "Total coverage on Jeevan TARANG is Rs.30 lacs PPT 6 and 12..." [level=3] [ref=e505]:
+        - link "Total coverage on Jeevan TARANG is Rs.30 lacs PPT 6 and 12..." [ref=e506] [cursor=pointer]:
+          - /url: https://gurus.rediff.com/question/qdtl/money/total-coverage-jeevan-tarang-rs-30-lacs-ppt-6-12/5250277?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+      - heading "I’m a 34-year-old with a desk job, and I’ve been dealing..." [level=3] [ref=e507]:
+        - link "I’m a 34-year-old with a desk job, and I’ve been dealing..." [ref=e508] [cursor=pointer]:
+          - /url: https://gurus.rediff.com/question/qdtl/health/rsquo-m-34-desk-job-rsquo-dealing-constant-stiffness-lower/5250207?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+      - heading "My husband suspects I am having an affair with my neighbour...." [level=3] [ref=e509]:
+        - link "My husband suspects I am having an affair with my neighbour...." [ref=e510] [cursor=pointer]:
+          - /url: https://gurus.rediff.com/question/qdtl/relationship/husband-suspects-having-affair-neighbour-when-away-sometimes-neighbour-helps/5250064?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+      - heading "My husband is having an affair with his junior. She is a..." [level=3] [ref=e511]:
+        - link "My husband is having an affair with his junior. She is a..." [ref=e512] [cursor=pointer]:
+          - /url: https://gurus.rediff.com/question/qdtl/relationship/husband-having-affair-junior-divorcee-texts-husband-every-day-late/5250310?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+      - heading "I have tooth sensitivity when I eat hot soups, cold water or..." [level=3] [ref=e513]:
+        - link "I have tooth sensitivity when I eat hot soups, cold water or..." [ref=e514] [cursor=pointer]:
+          - /url: https://gurus.rediff.com/question/qdtl/health/tooth-sensitivity-when-eat-hot-soups-cold-water-icecreams-don/5251032?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+      - heading "Sir,I am investing in mutual funds through a monthly SIP..." [level=3] [ref=e515]:
+        - link "Sir,I am investing in mutual funds through a monthly SIP..." [ref=e516] [cursor=pointer]:
+          - /url: https://gurus.rediff.com/question/qdtl/money/investing-mutual-funds-through-monthly-sip-systematic-investment-plan-would/5250357?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+      - paragraph [ref=e517]:
+        - link "See More >" [ref=e518] [cursor=pointer]:
+          - /url: https://gurus.rediff.com?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+    - generic [ref=e520]: Advertisement
+  - generic [ref=e523]:
+    - heading "VIDEOS" [level=2] [ref=e524]:
+      - link "VIDEOS" [ref=e525] [cursor=pointer]:
+        - /url: https://ishare.rediff.com
+        - text: VIDEOS
+    - generic [ref=e527]:
+      - generic [ref=e528]:
+        - img "Amit Shah hosts dinner for Padma Awardees" [ref=e530] [cursor=pointer]
+        - heading "Amit Shah hosts dinner for Padma Awardees" [level=3] [ref=e531]:
+          - link "Amit Shah hosts dinner for Padma Awardees" [ref=e532] [cursor=pointer]:
+            - /url: https://ishare.rediff.com/video/others/amit-shah-hosts-dinner-for-padma-awardees/11386875
+        - generic [ref=e533]:
+          - paragraph [ref=e534]: 5:07 min
+          - paragraph [ref=e535]: 8 hours ago
+      - generic [ref=e536]:
+        - img "Ahana Breaks Down As Hema Malini Accepts Dharmendra's Padma Vibhushan" [ref=e538] [cursor=pointer]
+        - heading "Ahana Breaks Down As Hema Malini Accepts Dharmendra's Padma Vibhushan" [level=3] [ref=e539]:
+          - link "Ahana Breaks Down As Hema Malini Accepts Dharmendra's Padma Vibhushan" [ref=e540] [cursor=pointer]:
+            - /url: https://ishare.rediff.com/video/others/ahana-breaks-down-as-hema-malini-accepts-dharmendra-s-padma-vibhushan/11386843
+        - generic [ref=e541]:
+          - paragraph [ref=e542]: 1:32 min
+          - paragraph [ref=e543]: 12 hours ago
+      - generic [ref=e544]:
+        - img "President Murmu confers Padma Awards at Rashtrapati Bhavan ceremony" [ref=e546] [cursor=pointer]
+        - heading "President Murmu confers Padma Awards at Rashtrapati Bhavan ceremony" [level=3] [ref=e547]:
+          - link "President Murmu confers Padma Awards at Rashtrapati Bhavan ceremony" [ref=e548] [cursor=pointer]:
+            - /url: https://ishare.rediff.com/video/others/president-murmu-confers-padma-awards-at-rashtrapati-bhavan-ceremony/11386850
+        - generic [ref=e549]:
+          - paragraph [ref=e550]: 37:17 min
+          - paragraph [ref=e551]: 12 hours ago
+      - generic [ref=e552]:
+        - img "Aligarh Man's 'Desi Jugaad' to Beat Heat on Bike Goes Viral" [ref=e554] [cursor=pointer]
+        - heading "Aligarh Man's 'Desi Jugaad' to Beat Heat on Bike Goes Viral" [level=3] [ref=e555]:
+          - link "Aligarh Man's 'Desi Jugaad' to Beat Heat on Bike Goes Viral" [ref=e556] [cursor=pointer]:
+            - /url: https://ishare.rediff.com/video/others/aligarh-man-s-desi-jugaad-to-beat-heat-on-bike-goes-viral/11386515
+        - generic [ref=e557]:
+          - paragraph [ref=e558]: 1:39 min
+          - paragraph [ref=e559]: 2 days ago
+    - generic [ref=e560]:
+      - generic [ref=e561]:
+        - img "Padma awardee's Dandavat Pranam to PM steals show at Rashtrapati Bhavan" [ref=e563] [cursor=pointer]
+        - heading "Padma awardee's Dandavat Pranam to PM steals show at Rashtrapati Bhavan" [level=3] [ref=e564]:
+          - link "Padma awardee's Dandavat Pranam to PM steals show at Rashtrapati Bhavan" [ref=e565] [cursor=pointer]:
+            - /url: https://ishare.rediff.com/video/others/padma-awardee-s-dandavat-pranam-to-pm-steals-show-at-rashtrapati-bhavan/11386838
+        - generic [ref=e566]:
+          - paragraph [ref=e567]: 2:07 min
+          - paragraph [ref=e568]: 13 hours ago
+      - generic [ref=e569]:
+        - img "Daughter Ahana breaks down as Hema Malini accepts Dharmendra's Padma Vibhushan" [ref=e571] [cursor=pointer]
+        - heading "Daughter Ahana breaks down as Hema Malini accepts Dharmendra's Padma Vibhushan" [level=3] [ref=e572]:
+          - link "Daughter Ahana breaks down as Hema Malini accepts Dharmendra's Padma Vibhushan" [ref=e573] [cursor=pointer]:
+            - /url: https://ishare.rediff.com/video/others/daughter-ahana-breaks-down-as-hema-malini-accepts-dharmendra-s-padma-vibhushan/11386826
+        - generic [ref=e574]:
+          - paragraph [ref=e575]: 0:48 min
+          - paragraph [ref=e576]: 14 hours ago
+      - generic [ref=e577]:
+        - img "Divya Aggarwal Makes a Dazzling Style Statement at Party Event" [ref=e579] [cursor=pointer]
+        - heading "Divya Aggarwal Makes a Dazzling Style Statement at Party Event" [level=3] [ref=e580]:
+          - link "Divya Aggarwal Makes a Dazzling Style Statement at Party Event" [ref=e581] [cursor=pointer]:
+            - /url: https://ishare.rediff.com/video/others/divya-aggarwal-makes-a-dazzling-style-statement-at-party-event/11386647
+        - generic [ref=e582]:
+          - paragraph [ref=e583]: 1:11 min
+          - paragraph [ref=e584]: 1 day ago
+      - generic [ref=e585]:
+        - img "Marco Rubio Visits Jaipur's Amber Fort With Wife Jeanette" [ref=e587] [cursor=pointer]
+        - heading "Marco Rubio Visits Jaipur's Amber Fort With Wife Jeanette" [level=3] [ref=e588]:
+          - link "Marco Rubio Visits Jaipur's Amber Fort With Wife Jeanette" [ref=e589] [cursor=pointer]:
+            - /url: https://ishare.rediff.com/video/others/marco-rubio-visits-jaipur-s-amber-fort-with-wife-jeanette/11386813
+        - generic [ref=e590]:
+          - paragraph [ref=e591]: 4:32 min
+          - paragraph [ref=e592]: 16 hours ago
+    - paragraph [ref=e593]:
+      - link "See More >" [ref=e594] [cursor=pointer]:
+        - /url: https://ishare.rediff.com
+  - generic [ref=e595]:
+    - heading "PHOTOS" [level=2] [ref=e596]:
+      - link "PHOTOS" [ref=e598] [cursor=pointer]:
+        - /url: https://www.rediff.com/photos
+    - generic [ref=e599]:
+      - generic [ref=e600]:
+        - link "Look, Who Received The Padma Awards Today" [ref=e602] [cursor=pointer]:
+          - /url: https://www.rediff.com/news/report/look-who-received-the-padma-awards-today/20260525.htm
+          - img "Look, Who Received The Padma Awards Today" [ref=e603]
+        - heading "Look, Who Received The Padma Awards Today" [level=3] [ref=e604]:
+          - link "Look, Who Received The Padma Awards Today" [ref=e605] [cursor=pointer]:
+            - /url: https://www.rediff.com/news/report/look-who-received-the-padma-awards-today/20260525.htm
+      - generic [ref=e607]:
+        - generic [ref=e608]:
+          - link "photoimage" [ref=e609] [cursor=pointer]:
+            - /url: https://www.rediff.com/news/report/the-rubios-visit-the-taj-mahal/20260525.htm
+            - img "The Rubios Visit Taj Mahal, Amber Fort" [ref=e610]
+          - heading "The Rubios Visit Taj Mahal, Amber Fort" [level=3] [ref=e611]:
+            - link "The Rubios Visit Taj Mahal, Amber Fort" [ref=e612] [cursor=pointer]:
+              - /url: https://www.rediff.com/news/report/the-rubios-visit-the-taj-mahal/20260525.htm
+        - generic [ref=e613]:
+          - link "photoimage" [ref=e614] [cursor=pointer]:
+            - /url: https://www.rediff.com/movies/report/varun-dhawan-salman-khan-celebrate-david-dhawan-in-bittersweet-way/20260525.htm
+            - img "Varun-Salman Celebrate David Dhawan" [ref=e615]
+          - heading "Varun-Salman Celebrate David Dhawan" [level=3] [ref=e616]:
+            - link "Varun-Salman Celebrate David Dhawan" [ref=e617] [cursor=pointer]:
+              - /url: https://www.rediff.com/movies/report/varun-dhawan-salman-khan-celebrate-david-dhawan-in-bittersweet-way/20260525.htm
+        - generic [ref=e618]:
+          - link "photoimage" [ref=e619] [cursor=pointer]:
+            - /url: https://www.rediff.com/movies/report/like-aishwarya-rai-bachchan-beige-look-in-cannes-vote/20260525.htm
+            - img "Like Aishwarya's Beige Look In Cannes?" [ref=e620]
+          - heading "Like Aishwarya's Beige Look In Cannes?" [level=3] [ref=e621]:
+            - link "Like Aishwarya's Beige Look In Cannes?" [ref=e622] [cursor=pointer]:
+              - /url: https://www.rediff.com/movies/report/like-aishwarya-rai-bachchan-beige-look-in-cannes-vote/20260525.htm
+        - generic [ref=e623]:
+          - link "photoimage" [ref=e624] [cursor=pointer]:
+            - /url: https://www.rediff.com/getahead/report/wamiqa-gabbi-sara-ali-khan-have-a-fav-new-summer-colour/20260525.htm
+            - img "Wamiqa, Sara Have A Fav New Summer Colour" [ref=e625]
+          - heading "Wamiqa, Sara Have A Fav New Summer Colour" [level=3] [ref=e626]:
+            - link "Wamiqa, Sara Have A Fav New Summer Colour" [ref=e627] [cursor=pointer]:
+              - /url: https://www.rediff.com/getahead/report/wamiqa-gabbi-sara-ali-khan-have-a-fav-new-summer-colour/20260525.htm
+    - generic [ref=e628]:
+      - generic [ref=e629]:
+        - link "Varun Gets Emotional At HJTIHH Launch And Kisses..." [ref=e631] [cursor=pointer]:
+          - /url: https://www.rediff.com/movies/report/varun-dhawan-gets-emotional-at-hai-jawani-toh-ishq-hona-hai-trailer-launch-and-kisses-video/20260525.htm
+          - img "Varun Gets Emotional At HJTIHH Launch And Kisses..." [ref=e632]
+        - heading "Varun Gets Emotional At HJTIHH Launch And Kisses..." [level=3] [ref=e633]:
+          - link "Varun Gets Emotional At HJTIHH Launch And Kisses..." [ref=e634] [cursor=pointer]:
+            - /url: https://www.rediff.com/movies/report/varun-dhawan-gets-emotional-at-hai-jawani-toh-ishq-hona-hai-trailer-launch-and-kisses-video/20260525.htm
+      - generic [ref=e635]:
+        - 'link "CMF Watch 3 Pro: Nothing''s New Smartwatch" [ref=e637] [cursor=pointer]':
+          - /url: https://www.rediff.com/getahead/report/cmf-watch-3-pro-nothings-new-smartwatch-gadgets-and-gaming-listicle/20260525.htm
+          - 'img "CMF Watch 3 Pro: Nothing''s New Smartwatch" [ref=e638]'
+        - 'heading "CMF Watch 3 Pro: Nothing''s New Smartwatch" [level=3] [ref=e639]':
+          - 'link "CMF Watch 3 Pro: Nothing''s New Smartwatch" [ref=e640] [cursor=pointer]':
+            - /url: https://www.rediff.com/getahead/report/cmf-watch-3-pro-nothings-new-smartwatch-gadgets-and-gaming-listicle/20260525.htm
+      - generic [ref=e641]:
+        - link "Avika Gor's Style Is So Filmi!" [ref=e643] [cursor=pointer]:
+          - /url: https://www.rediff.com/getahead/report/avika-gors-style-is-so-filmi/20260525.htm
+          - img "Avika Gor's Style Is So Filmi!" [ref=e644]
+        - heading "Avika Gor's Style Is So Filmi!" [level=3] [ref=e645]:
+          - link "Avika Gor's Style Is So Filmi!" [ref=e646] [cursor=pointer]:
+            - /url: https://www.rediff.com/getahead/report/avika-gors-style-is-so-filmi/20260525.htm
+      - generic [ref=e647]:
+        - link "Champions Arsenal end season on high; Man City lose" [ref=e649] [cursor=pointer]:
+          - /url: https://www.rediff.com/sports/report/premier-league-champions-arsenal-end-season-on-high-manchester-city-lose-pix/20260524.htm
+          - img "Champions Arsenal end season on high; Man City lose" [ref=e650]
+        - heading "Champions Arsenal end season on high; Man City lose" [level=3] [ref=e651]:
+          - link "Champions Arsenal end season on high; Man City lose" [ref=e652] [cursor=pointer]:
+            - /url: https://www.rediff.com/sports/report/premier-league-champions-arsenal-end-season-on-high-manchester-city-lose-pix/20260524.htm
+      - generic [ref=e653]:
+        - link "Like Mouni's Eye-Catching Cannes Look?" [ref=e655] [cursor=pointer]:
+          - /url: https://www.rediff.com/movies/report/like-mouni-roys-eye-catching-cannes-look-vote/20260524.htm
+          - img "Like Mouni's Eye-Catching Cannes Look?" [ref=e656]
+        - heading "Like Mouni's Eye-Catching Cannes Look?" [level=3] [ref=e657]:
+          - link "Like Mouni's Eye-Catching Cannes Look?" [ref=e658] [cursor=pointer]:
+            - /url: https://www.rediff.com/movies/report/like-mouni-roys-eye-catching-cannes-look-vote/20260524.htm
+    - paragraph [ref=e659]:
+      - link "See More >" [ref=e660] [cursor=pointer]:
+        - /url: https://www.rediff.com/photos
+  - generic [ref=e661]:
+    - heading "📺 REDIFF-TV" [level=2] [ref=e662]:
+      - text: 📺
+      - link "REDIFF-TV" [ref=e663] [cursor=pointer]:
+        - /url: https://tv.rediff.com
+    - generic [ref=e664]:
+      - link "Why Riyas Defends Vijayan's Role As Opposition Leader Why Riyas Defends Vijayan's Role As Opposition Leader 2:43 min" [ref=e666] [cursor=pointer]:
+        - /url: https://tv.rediff.com/news/why-riyas-defends-vijayans-role-as-opposition-leader/388568
+        - img "Why Riyas Defends Vijayan's Role As Opposition Leader" [ref=e668]
+        - heading "Why Riyas Defends Vijayan's Role As Opposition Leader" [level=3] [ref=e669]
+        - paragraph [ref=e671]: 2:43 min
+      - link "Delhi Man Ends Life On Video Call With Friend Delhi Man Ends Life On Video Call With Friend 2:05 min" [ref=e673] [cursor=pointer]:
+        - /url: https://tv.rediff.com/news/delhi-man-ends-life-on-video-call-with-friend/388567
+        - img "Delhi Man Ends Life On Video Call With Friend" [ref=e675]
+        - heading "Delhi Man Ends Life On Video Call With Friend" [level=3] [ref=e676]
+        - paragraph [ref=e678]: 2:05 min
+      - link "10 pm News Flash – May 24, 2026 10 pm News Flash – May 24, 2026 0:18 min" [ref=e680] [cursor=pointer]:
+        - /url: https://tv.rediff.com/hourly/21-24-hourly_news.mp4_video/2124052026
+        - img "10 pm News Flash – May 24, 2026" [ref=e682]
+        - heading "10 pm News Flash – May 24, 2026" [level=3] [ref=e683]
+        - paragraph [ref=e685]: 0:18 min
+      - 'link "De-list converted tribals from ST category: Tribal groups in Delhi meet De-list converted tribals from ST category: Tribal groups in Delhi meet 4:16 min" [ref=e687] [cursor=pointer]':
+        - /url: https://tv.rediff.com/news/delist-converted-tribals-from-st-category-tribal-groups-in-delhi-meet/388548
+        - 'img "De-list converted tribals from ST category: Tribal groups in Delhi meet" [ref=e689]'
+        - 'heading "De-list converted tribals from ST category: Tribal groups in Delhi meet" [level=3] [ref=e690]'
+        - paragraph [ref=e692]: 4:16 min
+    - paragraph [ref=e693]:
+      - link "See More >" [ref=e694] [cursor=pointer]:
+        - /url: https://tv.rediff.com
+  - heading "CRICKET" [level=2] [ref=e695]:
+    - link "CRICKET" [ref=e697] [cursor=pointer]:
+      - /url: https://www.rediff.com/cricket
+  - generic [ref=e698]:
+    - generic [ref=e699]:
+      - link "Dharamsala holds the key to RCB vs GT showdown" [ref=e701] [cursor=pointer]:
+        - /url: https://www.rediff.com/cricket/report/ipl-2026-qualifier-1-dharamsala-holds-the-key-to-rcb-vs-gt-showdown/20260525.htm
+        - img "Dharamsala holds the key to RCB vs GT showdown" [ref=e702]
+      - heading "Dharamsala holds the key to RCB vs GT showdown" [level=2] [ref=e703]:
+        - link "Dharamsala holds the key to RCB vs GT showdown" [ref=e704] [cursor=pointer]:
+          - /url: https://www.rediff.com/cricket/report/ipl-2026-qualifier-1-dharamsala-holds-the-key-to-rcb-vs-gt-showdown/20260525.htm
+      - paragraph [ref=e705]: 4 min read
+    - generic [ref=e706]:
+      - generic [ref=e707]:
+        - link "IPL 2026 Heads Into Explosive Playoffs" [ref=e709] [cursor=pointer]:
+          - /url: https://www.rediff.com/cricket/report/ipl-2026-heads-into-explosive-playoffs/20260525.htm
+          - img "IPL 2026 Heads Into Explosive Playoffs" [ref=e710]
+        - generic [ref=e711]:
+          - heading "IPL 2026 Heads Into Explosive Playoffs" [level=3] [ref=e712]:
+            - link "IPL 2026 Heads Into Explosive Playoffs" [ref=e713] [cursor=pointer]:
+              - /url: https://www.rediff.com/cricket/report/ipl-2026-heads-into-explosive-playoffs/20260525.htm
+          - generic [ref=e714]:
+            - paragraph [ref=e715]: 6 min read
+            - paragraph [ref=e716]: 1 day ago
+      - generic [ref=e717]:
+        - link "Iyer or Salt, who'll be Kohli's opening partner in playoff?" [ref=e719] [cursor=pointer]:
+          - /url: https://www.rediff.com/cricket/report/ipl-2026-simon-doull-backs-venkatesh-over-phil-salt-for-opening-role-in-qualifier-1/20260525.htm
+          - img "Iyer or Salt, who'll be Kohli's opening partner in playoff?" [ref=e720]
+        - generic [ref=e721]:
+          - heading "Iyer or Salt, who'll be Kohli's opening partner in playoff?" [level=3] [ref=e722]:
+            - link "Iyer or Salt, who'll be Kohli's opening partner in playoff?" [ref=e723] [cursor=pointer]:
+              - /url: https://www.rediff.com/cricket/report/ipl-2026-simon-doull-backs-venkatesh-over-phil-salt-for-opening-role-in-qualifier-1/20260525.htm
+          - generic [ref=e724]:
+            - paragraph [ref=e725]: 5 min read
+            - paragraph [ref=e726]: 15 hours ago
+    - generic [ref=e727]:
+      - generic [ref=e728]:
+        - 'heading "Gill-Sudharsan: The finest IPL batting pair in history?" [level=3] [ref=e729]':
+          - 'link "Gill-Sudharsan: The finest IPL batting pair in history?" [ref=e730] [cursor=pointer]':
+            - /url: https://www.rediff.com/cricket/report/ipl-2026-gill-sudharsan-the-finest-ipl-batting-pair-in-history/20260525.htm
+        - paragraph [ref=e731]: 3 min read
+      - generic [ref=e732]:
+        - heading "Rahane breaks silence on captaincy pressure" [level=3] [ref=e733]:
+          - link "Rahane breaks silence on captaincy pressure" [ref=e734] [cursor=pointer]:
+            - /url: https://www.rediff.com/cricket/report/ipl-2026-rahane-drops-strong-message-on-captaincy-pressure/20260525.htm
+        - paragraph [ref=e735]: 5 min read
+      - generic [ref=e736]:
+        - heading "Aussie coach backs aging Cummins, Starc, Hazlewood for 2027 WC" [level=3] [ref=e737]:
+          - link "Aussie coach backs aging Cummins, Starc, Hazlewood for 2027 WC" [ref=e738] [cursor=pointer]:
+            - /url: https://www.rediff.com/cricket/report/aussie-coach-backs-aging-cummins-starc-hazlewood-for-2027-world-cup/20260525.htm
+        - paragraph [ref=e739]: 4 min read
+      - generic [ref=e740]:
+        - heading "Why IPL Teams Want Guaranteed Foreign Player Participation" [level=3] [ref=e741]:
+          - link "Why IPL Teams Want Guaranteed Foreign Player Participation" [ref=e742] [cursor=pointer]:
+            - /url: https://www.rediff.com/cricket/report/ipl-teams-call-for-better-clarity-on-foreign-player-availability/20260524.htm
+        - paragraph [ref=e743]: 3 min read
+      - generic [ref=e744]:
+        - heading "Delhi Capitals let key moments slip away, admits Badani" [level=3] [ref=e745]:
+          - link "Delhi Capitals let key moments slip away, admits Badani" [ref=e746] [cursor=pointer]:
+            - /url: https://www.rediff.com/cricket/report/ipl-2026-delhi-capitals-let-key-moments-slip-away-admits-badani/20260525.htm
+        - paragraph [ref=e747]: 3 min read
+      - paragraph [ref=e748]:
+        - link "See More >" [ref=e749] [cursor=pointer]:
+          - /url: https://www.rediff.com/cricket
+  - heading "CRICKET & SPORTS" [level=2] [ref=e750]:
+    - link "CRICKET & SPORTS" [ref=e752] [cursor=pointer]:
+      - /url: https://www.rediff.com/sports
+  - generic [ref=e753]:
+    - generic [ref=e754]:
+      - link "Historic Snub! No Real Madrid Players In Spain World Cup Squad" [ref=e756] [cursor=pointer]:
+        - /url: https://www.rediff.com/sports/report/spain-go-to-fifa-world-cup-without-real-madrid-for-first-time-since-1950/20260525.htm
+        - img "Historic Snub! No Real Madrid Players In Spain World Cup Squad" [ref=e757]
+      - heading "Historic Snub! No Real Madrid Players In Spain World Cup Squad" [level=2] [ref=e758]:
+        - link "Historic Snub! No Real Madrid Players In Spain World Cup Squad" [ref=e759] [cursor=pointer]:
+          - /url: https://www.rediff.com/sports/report/spain-go-to-fifa-world-cup-without-real-madrid-for-first-time-since-1950/20260525.htm
+      - paragraph [ref=e760]: 4 min read
+    - generic [ref=e761]:
+      - generic [ref=e762]:
+        - link "Wawrinka's French Open Journey Ends to Standing Ovation" [ref=e764] [cursor=pointer]:
+          - /url: https://www.rediff.com/sports/report/emotional-wawrinka-bows-out-of-final-french-open-with-loss-to-de-jong/20260525.htm
+          - img "Wawrinka's French Open Journey Ends to Standing Ovation" [ref=e765]
+        - generic [ref=e766]:
+          - heading "Wawrinka's French Open Journey Ends to Standing Ovation" [level=3] [ref=e767]:
+            - link "Wawrinka's French Open Journey Ends to Standing Ovation" [ref=e768] [cursor=pointer]:
+              - /url: https://www.rediff.com/sports/report/emotional-wawrinka-bows-out-of-final-french-open-with-loss-to-de-jong/20260525.htm
+          - generic [ref=e769]:
+            - paragraph [ref=e770]: 4 min read
+            - paragraph [ref=e771]: 10 hours ago
+      - generic [ref=e772]:
+        - link "Why Messi's early exit has Argentina fans terrified" [ref=e774] [cursor=pointer]:
+          - /url: https://www.rediff.com/sports/report/messi-injury-scare-rocks-argentina-before-fifa-world-cup-2026/20260525.htm
+          - img "Why Messi's early exit has Argentina fans terrified" [ref=e775]
+        - generic [ref=e776]:
+          - heading "Why Messi's early exit has Argentina fans terrified" [level=3] [ref=e777]:
+            - link "Why Messi's early exit has Argentina fans terrified" [ref=e778] [cursor=pointer]:
+              - /url: https://www.rediff.com/sports/report/messi-injury-scare-rocks-argentina-before-fifa-world-cup-2026/20260525.htm
+          - generic [ref=e779]:
+            - paragraph [ref=e780]: 4 min read
+            - paragraph [ref=e781]: 18 hours ago
+    - generic [ref=e782]:
+      - generic [ref=e783]:
+        - 'heading "French Open: Nishesh Basavareddy knocks out 7th seed Taylor Fritz" [level=3] [ref=e784]':
+          - 'link "French Open: Nishesh Basavareddy knocks out 7th seed Taylor Fritz" [ref=e785] [cursor=pointer]':
+            - /url: https://www.rediff.com/sports/report/french-open-2026-nishesh-basavareddy-knocks-out-7th-seed-fritz-zverev-cruises/20260525.htm
+        - paragraph [ref=e786]: 4 min read
+      - generic [ref=e787]:
+        - 'heading "Gukesh admits critics are right: ''I''ve been way below''" [level=3] [ref=e788]':
+          - 'link "Gukesh admits critics are right: ''I''ve been way below''" [ref=e789] [cursor=pointer]':
+            - /url: https://www.rediff.com/sports/report/gukesh-admits-critics-are-right-ive-been-way-below/20260525.htm
+        - paragraph [ref=e790]: 5 min read
+      - generic [ref=e791]:
+        - heading "Manchester City say adios to Pep Guardiola after decade of glory" [level=3] [ref=e792]:
+          - link "Manchester City say adios to Pep Guardiola after decade of glory" [ref=e793] [cursor=pointer]:
+            - /url: https://www.rediff.com/sports/report/epl-it-has-been-fun-manchester-city-say-adios-to-pep-guardiola-after-decade-of-glory/20260525.htm
+        - paragraph [ref=e794]: 5 min read
+      - generic [ref=e795]:
+        - heading "Why Verstappen says modern F1 feels 'not nice'" [level=3] [ref=e796]:
+          - link "Why Verstappen says modern F1 feels 'not nice'" [ref=e797] [cursor=pointer]:
+            - /url: https://www.rediff.com/sports/report/why-verstappen-says-modern-f1-feels-not-nice/20260525.htm
+        - paragraph [ref=e798]: 3 min read
+      - generic [ref=e799]:
+        - heading "McDonald backs Green to fill Maxwell void in Aus ODI setup" [level=3] [ref=e800]:
+          - link "McDonald backs Green to fill Maxwell void in Aus ODI setup" [ref=e801] [cursor=pointer]:
+            - /url: https://www.rediff.com/cricket/report/mcdonald-backs-green-to-fill-maxwell-void-in-australias-odi-setup/20260525.htm
+        - paragraph [ref=e802]: 5 min read
+      - paragraph [ref=e803]:
+        - link "See More >" [ref=e804] [cursor=pointer]:
+          - /url: https://www.rediff.com/sports
+  - heading "MOVIES" [level=2] [ref=e805]:
+    - link "MOVIES" [ref=e807] [cursor=pointer]:
+      - /url: https://www.rediff.com/movies
+  - generic [ref=e808]:
+    - generic [ref=e809]:
+      - link "Like Diana Penty's ELegant Look At Cannes? VOTE!" [ref=e811] [cursor=pointer]:
+        - /url: https://www.rediff.com/movies/report/like-diana-penty-elegant-look-at-cannes-vote/20260522.htm
+        - img "Like Diana Penty's ELegant Look At Cannes? VOTE!" [ref=e812]
+      - heading "Like Diana Penty's ELegant Look At Cannes? VOTE!" [level=2] [ref=e813]:
+        - link "Like Diana Penty's ELegant Look At Cannes? VOTE!" [ref=e814] [cursor=pointer]:
+          - /url: https://www.rediff.com/movies/report/like-diana-penty-elegant-look-at-cannes-vote/20260522.htm
+      - paragraph [ref=e815]: 2 min read
+    - generic [ref=e816]:
+      - generic [ref=e817]:
+        - 'link "Aishwarya To Urvashi: Cannes'' Golden Girls" [ref=e819] [cursor=pointer]':
+          - /url: https://www.rediff.com/movies/special/aishwarya-rai-to-urvashi-rautela-cannes-golden-girls/20260520.htm
+          - 'img "Aishwarya To Urvashi: Cannes'' Golden Girls" [ref=e820]'
+        - generic [ref=e821]:
+          - 'heading "Aishwarya To Urvashi: Cannes'' Golden Girls" [level=3] [ref=e822]':
+            - 'link "Aishwarya To Urvashi: Cannes'' Golden Girls" [ref=e823] [cursor=pointer]':
+              - /url: https://www.rediff.com/movies/special/aishwarya-rai-to-urvashi-rautela-cannes-golden-girls/20260520.htm
+          - generic [ref=e824]:
+            - paragraph [ref=e825]: 3 min read
+            - paragraph [ref=e826]: 5 days ago
+      - generic [ref=e827]:
+        - link "Like Jacqueline's Captivating Cannes Appearance? VOTE!" [ref=e829] [cursor=pointer]:
+          - /url: https://www.rediff.com/movies/report/like-jacqueline-fernandez-captivating-cannes-appearance-vote/20260521.htm
+          - img "Like Jacqueline's Captivating Cannes Appearance? VOTE!" [ref=e830]
+        - generic [ref=e831]:
+          - heading "Like Jacqueline's Captivating Cannes Appearance? VOTE!" [level=3] [ref=e832]:
+            - link "Like Jacqueline's Captivating Cannes Appearance? VOTE!" [ref=e833] [cursor=pointer]:
+              - /url: https://www.rediff.com/movies/report/like-jacqueline-fernandez-captivating-cannes-appearance-vote/20260521.htm
+          - generic [ref=e834]:
+            - paragraph [ref=e835]: 2 min read
+            - paragraph [ref=e836]: 4 days ago
+    - generic [ref=e837]:
+      - generic [ref=e838]:
+        - heading "Now Watch Dhurandhar, Uncensored, on OTT!" [level=3] [ref=e839]:
+          - link "Now Watch Dhurandhar, Uncensored, on OTT!" [ref=e840] [cursor=pointer]:
+            - /url: https://www.rediff.com/movies/report/top-ott-releases-this-week-new-movies--series-on-netflix-prime-video-sonyliv-dhurandhar/20260522.htm
+        - paragraph [ref=e841]: 4 min read
+      - generic [ref=e842]:
+        - 'heading "Amrita Sher-Gil to Majnubhai: Bollywood''s Fine Painters" [level=3] [ref=e843]':
+          - 'link "Amrita Sher-Gil to Majnubhai: Bollywood''s Fine Painters" [ref=e844] [cursor=pointer]':
+            - /url: https://www.rediff.com/movies/special/amrita-sher-gil-to-majnubhai-bollywood-fine-painters/20260521.htm
+        - paragraph [ref=e845]: 4 min read
+      - generic [ref=e846]:
+        - 'heading "The Leslee Lewis Podcast: Rocking On!" [level=3] [ref=e847]':
+          - 'link "The Leslee Lewis Podcast: Rocking On!" [ref=e848] [cursor=pointer]':
+            - /url: https://www.rediff.com/movies/special/the-leslie-lewis-podcast-r-d-burman-colonial-cousins-and-more/20260519.htm
+        - paragraph [ref=e849]: 2 min read
+      - generic [ref=e850]:
+        - heading "Saif Ali Khan's 10 Under-Rated Roles" [level=3] [ref=e851]:
+          - link "Saif Ali Khan's 10 Under-Rated Roles" [ref=e852] [cursor=pointer]:
+            - /url: https://www.rediff.com/movies/special/saif-ali-khans-10-under-rated-roles/20260519.htm
+        - paragraph [ref=e853]: 7 min read
+      - generic [ref=e854]:
+        - heading "Take The '80s Bollywood Quiz" [level=3] [ref=e855]:
+          - link "Take The '80s Bollywood Quiz" [ref=e856] [cursor=pointer]:
+            - /url: https://www.rediff.com/movies/report/take-the-80s-bollywood-quiz/20260521.htm
+        - paragraph [ref=e857]: 1 min read
+      - paragraph [ref=e858]:
+        - link "See More >" [ref=e859] [cursor=pointer]:
+          - /url: https://www.rediff.com/movies
+  - generic [ref=e860]:
+    - generic [ref=e861]: Advertisement
+    - insertion [ref=e863]:
+      - iframe [ref=e866]:
+        - generic [ref=f37e2]:
+          - link "Advertisement" [ref=f37e4] [cursor=pointer]:
+            - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstcNkDWecPdPX_i6MJE4HMbfdKZYnGnQ5bF9zfOUmgA5-4HAXe5tYxNhm1lzB9hq3VvWWo9N54EZFiHlnhootLlm6rSgqY0-mFUEi1lFuVq-FkrKaP672gFIK1rMe8rXeCgTbK6WyaE0R9YsMRAUeBx-P7aqg50g5ufW-Ztf1pehC--pmYWYvVZmu_43jrbvECaV-WQQssm5jSo99n8c5CUzca_Zclmis0zdv0Ps0tH6Xmyxxs2FqE86J1h1h17oGWoUQk1hZlWEcFf0DcdYnHgvp4l9ST4kuKxhG8zPBRp7PEMYBZtZOcC_2Ni1XtRHS3zHLS95E4WyC6B6YeMTJR6Rgm3K0mdaUXCsWUZAgDzBBVchIbsh6yvuLpuvX8ArXD3PrsB-XnshWbmH8fL4H_wJfhW97hFD6ZI4OwRluSzRWuS22iVASApdIL7bv2oghUY-ZMadnZMl82itqeqvQ3vyva9z8YwMwm_xpnPFXg4dYd2lfTStWPqzWHHFxeadXrP423LLALi7tYpyNFnNlzoE7dbT73VmXFSZQlbhL1B-p0JcElWH4lUJV0CmY1kOim7t1ffwYRETBH97DhsW65H2_2rAP7ExA1dNhsuafAUEkOelvgA2kNtmKWgAHUAkuyuAY9eH9QiKP0jK0y74Os16oW_BqiVEmox9fbJX3MQAR6bzvmVKWu8_J4-aiSF4ZO2nYKZq2VusEBtFN54tT1W1I6tLyHLffZFKiTUei7YM6jJYEbgXAAzSDpJTCX9f49-5S14RAy0fYtSPlDQawUAlvbLGaz145H-3e8XNrb8mq4viDVKvN8SALv4EWEMHGYeL2SBQUpWfJ_3881pI87on7x1QYP5ndcZPIBaNSNqxVunicZX6y1FqBhqvpn4v3yXzAzm9DXcKBZV9QhM4qJ-QHXtdiqa0FP1f-hoiLy_0leXhphQ7LkYaJpOxsqUokZAIednBgYtMUT3MKdpJRon3Iuy2_aKpcnW7mvwQr2tSWROTJuZB3K_XIj5Us3kg7xWtsSDPU6dVv5lYtRkd32iWGJY0hZFdiYwYeePoGs2-N4iUjvtYPNzkhznbZU6MK1MQWnkZymVOKrj4wFjCXh2EIitpYqG3nSk3_EH6W_vQeC1Z2SFsqorEnhebd0Odu4y1ckMC8KZn1XAAslRf9kBsgGvMz1Kld_eIosJGwQBHxFwtszHPw7s3nLdtuub1XQgRlX6KyFFqqnn1ZFPV318uIJbCRLL62rTIMrCObsY5wV2ndjxfjDqj5HkvC4cT-tj8pHy9BavREw8Xz_iRJkA6L6EnMiKMZluzgcrXU1Ci8QcdHPH2BZXfFS1HZ8agwP7uPr0Ta3uhTrbv9iKxMgNrEdDOCw8V_69MRYPbqO0MIQDK1MOttoWMnVxGaIFcmpcyfr3_SZRndAulIQOt8osQqBLRk36Q_xJslLhWYxdhJkBT8_6_4_uPlMMFYal5S7ZbfMlPJU0EuoNUz7u9fxbX37Iaa8b4i6u7GyiYAhTe5f6znUrbSoIZztvqPy3v71p61hmJzlhpHHEt0VihJvQXJ-3wKk5tRIoCIkbxSn3KFbffHtrTawQlaVQ-5axVVTHubDXX1iJR_6v__HZwq_Q1_YDX5yzfguTt-fSS0uHTOgwxv4hZiMHdVm_C34qpL4B6b29iC8wslTNAUC0xDiYFeGj2A2V2VRKJAFht4nkwGEShfGsLPrTZw7JOFpfRVDOEEwEqxvR5Qv4xSCJOL4AKQ8-DdFj98eDJpcUij_EuNBQl3FZeatrLn5wNZvDLOg5UTxp-vT5ViFtKD3o4B__DOylkM_cj2EhAsUEv-XPU0hfe6nv_R6hdBaIoqo-6icDU-GMq7TlP1kcvK0b8e24m6p0vfxY0TU3rvptqM8j09hrQww&sai=AMfl-YQe7MaZI7dy7ayiTMGOzjbqGoF93fl1F_45rcv9XJhRSTHN9iwQ3emxZMSqgNT_3C2yN90jWIkpkjUvi-7iRSbMnDkv7IM5zCk1fG9KC0AQEpFUYLgmMth61EanDJJRLpPOyOgOEMqYD88l9rTtMN8LSW0yf1-fOMdNzDt19XdVrp_f0uHchOMOBvFEe5WD-VLeuhapxlBwX3QReNZ_Ue9fRZSiWDKAszqQBhZrJlGO2o7_9DMgjn6wYTu55czqExYR5qSAxA1JPf_7QU0ZLxcKxkr9W-_jaChEoSqDyLc5n0CJpkZJw6EbBqrtf1gUSV7oK8Tfcw2Tl5K0xqpmEXlESwLIk__Ob-ZFsYum9-LcEGb7DZDK8oOVTZB9UmF3hV_5Ad2g-mSfR49DF_JiCSXW4IFnOQ8wS99Z68j3TMVHvw7xhVHx5sF_i6Z1S22vZ1AzDro8moEbR9pEHvmVt8uYk7rwl37Rhcmte0GH7d2Hd2jtNofr86TpqseLuG_S4ll_CRE2N7RUyzWlMgTSgNrtxeOr0O4rEQCqE4d131fdQKuocCfCAnHA-sxu_7auWYRdOA1U1-HZR_YrFg6YiNliM2EF0domkuFIevXK3d73GmTQYkGKbDPoa43bS2Zkj5CgSmSLTa7OLtO64gJubZ0foeRfpRsz20dqVlJdNcMUDXlnRPTMK131SnnJUayMFAloOYSLXoYLs65kJz50DebqD0GRfwYuXgNDeDdh595-mvRnLV_qJfAWHcKUWIIO_DQZq7cyH2jv23zw0Ec0pZEFEElxcbXgHt7akIMcNmd6o5zLrCFSElXx0gcsjXHdAXLMmSWd_Z5OLu5P4xzBeEnehkCcrP-f-7puYZDu_uuMTCO6Yus-ytrl89i1kQRU2teakpuhtX35ofQxSTyXNlS4boCaFGWjEZWpMgD-0gbHRNJdhHLkLA&sig=Cg0ArKJSzF2gFM3RJR-l&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.honerhomes.com/projects/richmont%3Futm_source%3Ddv360%26utm_medium%3Ddisplay%26utm_campaign%3Drichmont_prehike_may26%26utm_content%3D970x250
+            - img "Advertisement" [ref=f37e5]
+          - generic [ref=f37e6]:
+            - generic:
+              - img [ref=f37e10] [cursor=pointer]
+              - button [ref=f37e12] [cursor=pointer]:
+                - img [ref=f37e13]
+  - heading "GET AHEAD" [level=2] [ref=e867]:
+    - link "GET AHEAD" [ref=e869] [cursor=pointer]:
+      - /url: https://www.rediff.com/getahead
+  - generic [ref=e870]:
+    - generic [ref=e871]:
+      - link "Janhvi Kapoor, Alia Bhatt Love This Bold Neckline" [ref=e873] [cursor=pointer]:
+        - /url: https://www.rediff.com/getahead/report/janhvi-kapoor-alia-bhatt-love-this-bold-neckline/20260518.htm
+        - img "Janhvi Kapoor, Alia Bhatt Love This Bold Neckline" [ref=e874]
+      - heading "Janhvi Kapoor, Alia Bhatt Love This Bold Neckline" [level=2] [ref=e875]:
+        - link "Janhvi Kapoor, Alia Bhatt Love This Bold Neckline" [ref=e876] [cursor=pointer]:
+          - /url: https://www.rediff.com/getahead/report/janhvi-kapoor-alia-bhatt-love-this-bold-neckline/20260518.htm
+      - paragraph [ref=e877]: 2 min read
+    - generic [ref=e878]:
+      - generic [ref=e879]:
+        - link "Rakul, Priyanka Can't Do Without This Summer Accessory" [ref=e881] [cursor=pointer]:
+          - /url: https://www.rediff.com/getahead/report/rakul-priyanka-cant-do-without-this-summer-accessory/20260520.htm
+          - img "Rakul, Priyanka Can't Do Without This Summer Accessory" [ref=e882]
+        - generic [ref=e883]:
+          - heading "Rakul, Priyanka Can't Do Without This Summer Accessory" [level=3] [ref=e884]:
+            - link "Rakul, Priyanka Can't Do Without This Summer Accessory" [ref=e885] [cursor=pointer]:
+              - /url: https://www.rediff.com/getahead/report/rakul-priyanka-cant-do-without-this-summer-accessory/20260520.htm
+          - generic [ref=e886]:
+            - paragraph [ref=e887]: 3 min read
+            - paragraph [ref=e888]: 5 days ago
+      - generic [ref=e889]:
+        - link "And That's The Origin Of Sex On Earth!" [ref=e891] [cursor=pointer]:
+          - /url: https://www.rediff.com/getahead/report/and-thats-the-origin-of-sex-on-earth/20260521.htm
+          - img "And That's The Origin Of Sex On Earth!" [ref=e892]
+        - generic [ref=e893]:
+          - heading "And That's The Origin Of Sex On Earth!" [level=3] [ref=e894]:
+            - link "And That's The Origin Of Sex On Earth!" [ref=e895] [cursor=pointer]:
+              - /url: https://www.rediff.com/getahead/report/and-thats-the-origin-of-sex-on-earth/20260521.htm
+          - generic [ref=e896]:
+            - paragraph [ref=e897]: 4 min read
+            - paragraph [ref=e898]: 4 days ago
+    - generic [ref=e899]:
+      - generic [ref=e900]:
+        - heading "'Husband Shares Everything With His Best Friend'" [level=3] [ref=e901]:
+          - link "'Husband Shares Everything With His Best Friend'" [ref=e902] [cursor=pointer]:
+            - /url: https://www.rediff.com/getahead/report/husband-shares-everything-with-his-best-friend-ask-rediffguru-ravi-mittal-for-relationship-advice/20260522.htm
+        - paragraph [ref=e903]: 4 min read
+      - generic [ref=e904]:
+        - heading "HOT Engineering Careers In India After JEE" [level=3] [ref=e905]:
+          - link "HOT Engineering Careers In India After JEE" [ref=e906] [cursor=pointer]:
+            - /url: https://www.rediff.com/getahead/report/hot-engineering-careers-after-iit-jee-2026/20260525.htm
+        - paragraph [ref=e907]: 4 min read
+      - generic [ref=e908]:
+        - heading "What Satya Nadella's Leadership Style Teaches Us" [level=3] [ref=e909]:
+          - link "What Satya Nadella's Leadership Style Teaches Us" [ref=e910] [cursor=pointer]:
+            - /url: https://www.rediff.com/getahead/report/what-satya-nadellas-leadership-style-teaches-us/20260520.htm
+        - paragraph [ref=e911]: 11 min read
+      - generic [ref=e912]:
+        - 'heading "Recipe: Avocado Tempura Chaat" [level=3] [ref=e913]':
+          - 'link "Recipe: Avocado Tempura Chaat" [ref=e914] [cursor=pointer]':
+            - /url: https://www.rediff.com/getahead/report/recipe-avocado-tempura-chaat/20260520.htm
+        - paragraph [ref=e915]: 2 min read
+      - generic [ref=e916]:
+        - 'heading "AI Engineering Or CSE: Which Is Better As A Career?" [level=3] [ref=e917]':
+          - 'link "AI Engineering Or CSE: Which Is Better As A Career?" [ref=e918] [cursor=pointer]':
+            - /url: https://www.rediff.com/getahead/report/ai-engineering-or-cse-which-is-better-as-a-career-ask-rediffguru-pankaj-vyavahare/20260520.htm
+        - paragraph [ref=e919]: 5 min read
+      - paragraph [ref=e920]:
+        - link "See More >" [ref=e921] [cursor=pointer]:
+          - /url: https://www.rediff.com/getahead
+  - heading "BUSINESS" [level=2] [ref=e922]:
+    - link "BUSINESS" [ref=e924] [cursor=pointer]:
+      - /url: https://www.rediff.com/business
+  - generic [ref=e925]:
+    - generic [ref=e926]:
+      - link "Two- and Three-wheeler EV Startups Petition PM For PLI Scheme Inclusion" [ref=e928] [cursor=pointer]:
+        - /url: https://www.rediff.com/business/report/auto-two--and-three-wheeler-ev-startups-petition-pm-for-pli-scheme-inclusion/20260525.htm
+        - img "Two- and Three-wheeler EV Startups Petition PM For PLI Scheme Inclusion" [ref=e929]
+      - heading "Two- and Three-wheeler EV Startups Petition PM For PLI Scheme Inclusion" [level=2] [ref=e930]:
+        - link "Two- and Three-wheeler EV Startups Petition PM For PLI Scheme Inclusion" [ref=e931] [cursor=pointer]:
+          - /url: https://www.rediff.com/business/report/auto-two--and-three-wheeler-ev-startups-petition-pm-for-pli-scheme-inclusion/20260525.htm
+      - paragraph [ref=e932]: 8 min read
+    - generic [ref=e933]:
+      - generic [ref=e934]:
+        - 'link "Panagariya: Don''t Fear Rs 100 Dollar" [ref=e936] [cursor=pointer]':
+          - /url: https://www.rediff.com/business/report/panagariya-dont-fear-rs-100-dollar/20260522.htm
+          - 'img "Panagariya: Don''t Fear Rs 100 Dollar" [ref=e937]'
+        - generic [ref=e938]:
+          - 'heading "Panagariya: Don''t Fear Rs 100 Dollar" [level=3] [ref=e939]':
+            - 'link "Panagariya: Don''t Fear Rs 100 Dollar" [ref=e940] [cursor=pointer]':
+              - /url: https://www.rediff.com/business/report/panagariya-dont-fear-rs-100-dollar/20260522.htm
+          - generic [ref=e941]:
+            - paragraph [ref=e942]: 4 min read
+            - paragraph [ref=e943]: 3 days ago
+      - generic [ref=e944]:
+        - link "Why It Is Time To Double Your SIPs" [ref=e946] [cursor=pointer]:
+          - /url: https://www.rediff.com/business/interview/why-it-is-time-to-double-your-sips/20260522.htm
+          - img "Why It Is Time To Double Your SIPs" [ref=e947]
+        - generic [ref=e948]:
+          - heading "Why It Is Time To Double Your SIPs" [level=3] [ref=e949]:
+            - link "Why It Is Time To Double Your SIPs" [ref=e950] [cursor=pointer]:
+              - /url: https://www.rediff.com/business/interview/why-it-is-time-to-double-your-sips/20260522.htm
+          - generic [ref=e951]:
+            - paragraph [ref=e952]: 10 min read
+            - paragraph [ref=e953]: 3 days ago
+    - generic [ref=e954]:
+      - generic [ref=e955]:
+        - heading "Will SpaceX IPO make Elon Musk the world's first trillionaire?" [level=3] [ref=e956]:
+          - link "Will SpaceX IPO make Elon Musk the world's first trillionaire?" [ref=e957] [cursor=pointer]:
+            - /url: https://www.rediff.com/business/report/will-spacex-ipo-make-elon-musk-the-worlds-first-trillionaire/20260521.htm
+        - paragraph [ref=e958]: 3 min read
+      - generic [ref=e959]:
+        - heading "West Asia Crisis FM Warns of Higher Fuel Costs, Economic Challenges" [level=3] [ref=e960]:
+          - link "West Asia Crisis FM Warns of Higher Fuel Costs, Economic Challenges" [ref=e961] [cursor=pointer]:
+            - /url: https://www.rediff.com/business/report/west-asia-crisis-impact-fm-warns-of-higher-fuel-costs-economic-challenges/20260525.htm
+        - paragraph [ref=e962]: 3 min read
+      - generic [ref=e963]:
+        - 'heading "FM Sitharaman: India Must Focus on Fuel, Fertiliser, Forex" [level=3] [ref=e964]':
+          - 'link "FM Sitharaman: India Must Focus on Fuel, Fertiliser, Forex" [ref=e965] [cursor=pointer]':
+            - /url: https://www.rediff.com/business/report/nirmala-sitharaman-on-west-asia-crisis-india-needs-focus-on-fuel-fertiliser-forex/20260525.htm
+        - paragraph [ref=e966]: 3 min read
+      - generic [ref=e967]:
+        - heading "Ola Electric's Q1 Registrations Outpace Q4, Signalling Strong Rebound" [level=3] [ref=e968]:
+          - link "Ola Electric's Q1 Registrations Outpace Q4, Signalling Strong Rebound" [ref=e969] [cursor=pointer]:
+            - /url: https://www.rediff.com/business/report/auto-ola-electric-q1-registrations-surge-past-q4-signalling-demand-recovery/20260525.htm
+        - paragraph [ref=e970]: 4 min read
+      - generic [ref=e971]:
+        - heading "MFs' stock market lead over LIC widens for 5th year in a row" [level=3] [ref=e972]:
+          - link "MFs' stock market lead over LIC widens for 5th year in a row" [ref=e973] [cursor=pointer]:
+            - /url: https://www.rediff.com/business/report/mutual-funds-widen-lead-over-lic-in-indian-stock-market-holdings/20260525.htm
+        - paragraph [ref=e974]: 5 min read
+      - paragraph [ref=e975]:
+        - link "See More >" [ref=e976] [cursor=pointer]:
+          - /url: https://www.rediff.com/business
+  - 'heading "EDITOR''S CHOICE: FOOD SPECIAL" [level=2] [ref=e977]': "EDITOR'S CHOICE: FOOD SPECIAL"
+  - generic [ref=e979]:
+    - generic [ref=e980]:
+      - link "9 Fun Ways to Save Fuel!" [ref=e982] [cursor=pointer]:
+        - /url: https://www.rediff.com/movies/report/nine-fun-ways-to-save-fuel/20260313.htm
+        - img "9 Fun Ways to Save Fuel!" [ref=e983]
+      - heading "9 Fun Ways to Save Fuel!" [level=2] [ref=e984]:
+        - link "9 Fun Ways to Save Fuel!" [ref=e985] [cursor=pointer]:
+          - /url: https://www.rediff.com/movies/report/nine-fun-ways-to-save-fuel/20260313.htm
+      - paragraph [ref=e986]: 3 min read
+    - generic [ref=e987]:
+      - generic [ref=e988]:
+        - link "Kiara, Bhumi's Most Bizarre Accessories!" [ref=e990] [cursor=pointer]:
+          - /url: https://www.rediff.com/getahead/report/kiara-advani-bhumi-pednekars-most-bizarre-accessories/20260311.htm
+          - img "Kiara, Bhumi's Most Bizarre Accessories!" [ref=e991]
+        - generic [ref=e992]:
+          - heading "Kiara, Bhumi's Most Bizarre Accessories!" [level=3] [ref=e993]:
+            - link "Kiara, Bhumi's Most Bizarre Accessories!" [ref=e994] [cursor=pointer]:
+              - /url: https://www.rediff.com/getahead/report/kiara-advani-bhumi-pednekars-most-bizarre-accessories/20260311.htm
+          - generic [ref=e995]:
+            - paragraph [ref=e996]: 2 min read
+            - paragraph [ref=e997]: 2 months ago
+      - generic [ref=e998]:
+        - link "The Bow Wow Special Bollywood Quiz" [ref=e1000] [cursor=pointer]:
+          - /url: https://www.rediff.com/movies/report/the-bow-wow-special-bollywood-quiz/20260312.htm
+          - img "The Bow Wow Special Bollywood Quiz" [ref=e1001]
+        - generic [ref=e1002]:
+          - heading "The Bow Wow Special Bollywood Quiz" [level=3] [ref=e1003]:
+            - link "The Bow Wow Special Bollywood Quiz" [ref=e1004] [cursor=pointer]:
+              - /url: https://www.rediff.com/movies/report/the-bow-wow-special-bollywood-quiz/20260312.htm
+          - generic [ref=e1005]:
+            - paragraph [ref=e1006]: 1 min read
+            - paragraph [ref=e1007]: 2 months ago
+    - generic [ref=e1008]:
+      - generic [ref=e1009]:
+        - heading "How Sleep, Screen Time Affect Your Sex Life" [level=3] [ref=e1010]:
+          - link "How Sleep, Screen Time Affect Your Sex Life" [ref=e1011] [cursor=pointer]:
+            - /url: https://www.rediff.com/getahead/report/how-sleep-screen-time-affect-your-sex-life/20260311.htm
+        - paragraph [ref=e1012]: 4 min read
+      - generic [ref=e1013]:
+        - heading "Was Sheena Bora Shot Dead?" [level=3] [ref=e1014]:
+          - link "Was Sheena Bora Shot Dead?" [ref=e1015] [cursor=pointer]:
+            - /url: https://www.rediff.com/news/special/was-sheena-bora-shot-dead/20260311.htm
+        - paragraph [ref=e1016]: 10 min read
+      - generic [ref=e1017]:
+        - heading "Assam Startup Turns Weed Into Paper" [level=3] [ref=e1018]:
+          - link "Assam Startup Turns Weed Into Paper" [ref=e1019] [cursor=pointer]:
+            - /url: https://www.rediff.com/getahead/report/assam-startup-turns-weed-into-paper/20260311.htm
+        - paragraph [ref=e1020]: 5 min read
+      - generic [ref=e1021]:
+        - heading "'Today, People Look At Me Differently...'" [level=3] [ref=e1022]:
+          - link "'Today, People Look At Me Differently...'" [ref=e1023] [cursor=pointer]:
+            - /url: https://www.rediff.com/movies/report/tejaswini-kolhapure-today-people-look-at-me-differently/20260312.htm
+        - paragraph [ref=e1024]: 8 min read
+      - generic [ref=e1025]:
+        - heading "The Man Behind 'That' Face In Dhurandhar" [level=3] [ref=e1026]:
+          - link "The Man Behind 'That' Face In Dhurandhar" [ref=e1027] [cursor=pointer]:
+            - /url: https://www.rediff.com/movies/report/rouhallah-gazi-the-man-behind-that-face-in-dhurandhar/20260313.htm
+        - paragraph [ref=e1028]: 10 min read
+  - generic [ref=e1030]:
+    - generic [ref=e1031]:
+      - heading "MARKET NEWS" [level=2] [ref=e1032]:
+        - link "MARKET NEWS" [ref=e1033] [cursor=pointer]:
+          - /url: https://money.rediff.com/news/share-market-news
+          - text: MARKET NEWS
+      - generic [ref=e1035]:
+        - link "Punjab Targets 5 Lakh Acres for DSR Paddy Technique" [ref=e1037] [cursor=pointer]:
+          - /url: https://money.rediff.com/news/market/punjab-targets-5-lakh-acres-for-dsr-paddy-technique/47632220260524
+          - img "Punjab Targets 5 Lakh Acres for DSR Paddy Technique" [ref=e1038]
+        - heading "Punjab Targets 5 Lakh Acres for DSR Paddy Technique" [level=3] [ref=e1039]:
+          - link "Punjab Targets 5 Lakh Acres for DSR Paddy Technique" [ref=e1040] [cursor=pointer]:
+            - /url: https://money.rediff.com/news/market/punjab-targets-5-lakh-acres-for-dsr-paddy-technique/47632220260524
+        - paragraph
+    - generic [ref=e1041]:
+      - generic [ref=e1042]:
+        - link "Odisha CM Visits Khurda Industrial Units" [ref=e1044] [cursor=pointer]:
+          - /url: https://money.rediff.com/news/market/odisha-cm-visits-khurda-industrial-units/47632020260524
+          - img "Odisha CM Visits Khurda Industrial Units" [ref=e1045]
+        - link "Odisha CM Visits Khurda Industrial Units" [ref=e1047] [cursor=pointer]:
+          - /url: https://money.rediff.com/news/market/odisha-cm-visits-khurda-industrial-units/47632020260524
+      - generic [ref=e1048]:
+        - 'link "Sugar Exports to US: Govt Allocates 8,606 Tonnes" [ref=e1050] [cursor=pointer]':
+          - /url: https://money.rediff.com/news/market/sugar-exports-to-us-govt-allocates-8-606-tonnes/47630520260524
+          - 'img "Sugar Exports to US: Govt Allocates 8,606 Tonnes" [ref=e1051]'
+        - 'link "Sugar Exports to US: Govt Allocates 8,606 Tonnes" [ref=e1053] [cursor=pointer]':
+          - /url: https://money.rediff.com/news/market/sugar-exports-to-us-govt-allocates-8-606-tonnes/47630520260524
+      - generic [ref=e1054]:
+        - 'link "BHAVYA Scheme: States Can Apply June 1" [ref=e1056] [cursor=pointer]':
+          - /url: https://money.rediff.com/news/market/bhavya-scheme-states-can-apply-june-1/47630020260524
+          - 'img "BHAVYA Scheme: States Can Apply June 1" [ref=e1057]'
+        - 'link "BHAVYA Scheme: States Can Apply June 1" [ref=e1059] [cursor=pointer]':
+          - /url: https://money.rediff.com/news/market/bhavya-scheme-states-can-apply-june-1/47630020260524
+      - paragraph [ref=e1060]:
+        - link "See More >" [ref=e1061] [cursor=pointer]:
+          - /url: https://money.rediff.com/news/share-market-news
+    - generic [ref=e1062]:
+      - generic [ref=e1063]:
+        - heading "MOST POPULAR" [level=2] [ref=e1064]
+        - list [ref=e1065]:
+          - listitem [ref=e1066]:
+            - link "Cracks in TMC? Senior MP quits party post, takes..." [ref=e1067] [cursor=pointer]:
+              - /url: https://www.rediff.com/news/report/cracks-in-tmc-senior-mp-quits-party-post-takes-swipe-at-i-pac/20260525.htm
+          - listitem [ref=e1068]:
+            - 'link "Inmates Clash In Kapurthala Jail: Police Use Tear..." [ref=e1069] [cursor=pointer]':
+              - /url: https://www.rediff.com/news/report/kapurthala-jail-clash-inmates-run-amok-items-seized/20260524.htm
+          - listitem [ref=e1070]:
+            - 'link "Star Wars: The Mandalorian And Grogu Review: The..." [ref=e1071] [cursor=pointer]':
+              - /url: https://www.rediff.com/movies/review/the-mandalorian-and-grogu-review-the-force-has-lost-its-spark/20260522.htm
+          - listitem [ref=e1072]:
+            - link "Woman Killed In Tiger Attack Near Bandhavgarh..." [ref=e1073] [cursor=pointer]:
+              - /url: https://www.rediff.com/news/report/tiger-kills-woman-injures-four-in-madhya-pradesh-1/20260524.htm
+          - listitem [ref=e1074]:
+            - link "Delhi Man Ends Life On Video Call With Friend" [ref=e1075] [cursor=pointer]:
+              - /url: https://www.rediff.com/news/report/man-dies-by-suicide-in-northwest-delhi/20260524.htm
+      - generic [ref=e1076]:
+        - link "image for you" [ref=e1078] [cursor=pointer]:
+          - /url: https://www.rediff.com/news/report/donald-trumps-iran-peace-deal-sparks-bipartisan-criticism-over-tehrans-influence/20260525.htm
+          - img "image for you" [ref=e1079]
+        - generic [ref=e1080]:
+          - heading "FOR YOU" [level=2] [ref=e1081]
+          - 'heading "''Don''t listen to losers'': Trump slams Republicans over Iran deal" [level=3] [ref=e1082]':
+            - 'link "''Don''t listen to losers'': Trump slams Republicans over Iran deal" [ref=e1083] [cursor=pointer]':
+              - /url: https://www.rediff.com/news/report/donald-trumps-iran-peace-deal-sparks-bipartisan-criticism-over-tehrans-influence/20260525.htm
+  - generic [ref=e1085]:
+    - heading "STORIES YOU MAY HAVE MISSED" [level=2] [ref=e1086]
+    - generic [ref=e1087]:
+      - generic [ref=e1088]:
+        - link "'Our 8-Month-Old Daughter Has Not Started Crawling'" [ref=e1090] [cursor=pointer]:
+          - /url: https://www.rediff.com/getahead/report/our-8-month-old-daughter-has-not-started-crawling-ask-rediffguru-dr-deepa-suvarna/20260511.htm
+          - img "'Our 8-Month-Old Daughter Has Not Started Crawling'" [ref=e1091]
+        - heading "'Our 8-Month-Old Daughter Has Not Started Crawling'" [level=3] [ref=e1092]:
+          - link "'Our 8-Month-Old Daughter Has Not Started Crawling'" [ref=e1093] [cursor=pointer]:
+            - /url: https://www.rediff.com/getahead/report/our-8-month-old-daughter-has-not-started-crawling-ask-rediffguru-dr-deepa-suvarna/20260511.htm
+        - paragraph [ref=e1094]: 3 min read
+      - generic [ref=e1095]:
+        - link "'We Need Petrol More Than Gold Right Now'" [ref=e1097] [cursor=pointer]:
+          - /url: https://www.rediff.com/news/special/we-need-petrol-more-than-gold-right-now/20260511.htm
+          - img "'We Need Petrol More Than Gold Right Now'" [ref=e1098]
+        - heading "'We Need Petrol More Than Gold Right Now'" [level=3] [ref=e1099]:
+          - link "'We Need Petrol More Than Gold Right Now'" [ref=e1100] [cursor=pointer]:
+            - /url: https://www.rediff.com/news/special/we-need-petrol-more-than-gold-right-now/20260511.htm
+        - paragraph [ref=e1101]: 6 min read
+      - generic [ref=e1102]:
+        - link "'Vijay Hasn't Displaced Dravidian Frame'" [ref=e1104] [cursor=pointer]:
+          - /url: https://www.rediff.com/news/interview/vijay-hasnt-displaced-the-dravidian-frame-he-has-tried-to-repossess-it/20260511.htm
+          - img "'Vijay Hasn't Displaced Dravidian Frame'" [ref=e1105]
+        - heading "'Vijay Hasn't Displaced Dravidian Frame'" [level=3] [ref=e1106]:
+          - link "'Vijay Hasn't Displaced Dravidian Frame'" [ref=e1107] [cursor=pointer]:
+            - /url: https://www.rediff.com/news/interview/vijay-hasnt-displaced-the-dravidian-frame-he-has-tried-to-repossess-it/20260511.htm
+        - paragraph [ref=e1108]: 9 min read
+      - generic [ref=e1109]:
+        - link "Why's BCCI Worried About IPL Honey Traps?" [ref=e1111] [cursor=pointer]:
+          - /url: https://www.rediff.com/cricket/column/ipl-2026-why-is-bcci-worried-about-honey-traps/20260511.htm
+          - img "Why's BCCI Worried About IPL Honey Traps?" [ref=e1112]
+        - heading "Why's BCCI Worried About IPL Honey Traps?" [level=3] [ref=e1113]:
+          - link "Why's BCCI Worried About IPL Honey Traps?" [ref=e1114] [cursor=pointer]:
+            - /url: https://www.rediff.com/cricket/column/ipl-2026-why-is-bcci-worried-about-honey-traps/20260511.htm
+        - paragraph [ref=e1115]: 5 min read
+      - generic [ref=e1116]:
+        - link "Why Saif Was Told Not To Play A Cop" [ref=e1118] [cursor=pointer]:
+          - /url: https://www.rediff.com/movies/report/why-saif-ali-khan-was-told-not-to-play-a-cop-video/20260508.htm
+          - img "Why Saif Was Told Not To Play A Cop" [ref=e1119]
+        - heading "Why Saif Was Told Not To Play A Cop" [level=3] [ref=e1120]:
+          - link "Why Saif Was Told Not To Play A Cop" [ref=e1121] [cursor=pointer]:
+            - /url: https://www.rediff.com/movies/report/why-saif-ali-khan-was-told-not-to-play-a-cop-video/20260508.htm
+        - paragraph [ref=e1122]: 9 min read
+      - generic [ref=e1123]:
+        - link "Avoid These Life Insurance Mistakes" [ref=e1125] [cursor=pointer]:
+          - /url: https://www.rediff.com/getahead/report/avoid-these-life-insurance-mistakes/20260508.htm
+          - img "Avoid These Life Insurance Mistakes" [ref=e1126]
+        - heading "Avoid These Life Insurance Mistakes" [level=3] [ref=e1127]:
+          - link "Avoid These Life Insurance Mistakes" [ref=e1128] [cursor=pointer]:
+            - /url: https://www.rediff.com/getahead/report/avoid-these-life-insurance-mistakes/20260508.htm
+        - paragraph [ref=e1129]: 5 min read
+      - generic [ref=e1130]:
+        - link "How Stars Are Cooling Off This Summer" [ref=e1132] [cursor=pointer]:
+          - /url: https://www.rediff.com/movies/report/how-stars-are-cooling-off-this-summer/20260511.htm
+          - img "How Stars Are Cooling Off This Summer" [ref=e1133]
+        - heading "How Stars Are Cooling Off This Summer" [level=3] [ref=e1134]:
+          - link "How Stars Are Cooling Off This Summer" [ref=e1135] [cursor=pointer]:
+            - /url: https://www.rediff.com/movies/report/how-stars-are-cooling-off-this-summer/20260511.htm
+        - paragraph [ref=e1136]: 2 min read
+      - generic [ref=e1137]:
+        - 'link "Gulf War Crisis: Why India Will Take A Huge Hit" [ref=e1139] [cursor=pointer]':
+          - /url: https://www.rediff.com/news/column/gulf-war-crisis-why-india-will-take-a-huge-hit/20260511.htm
+          - 'img "Gulf War Crisis: Why India Will Take A Huge Hit" [ref=e1140]'
+        - 'heading "Gulf War Crisis: Why India Will Take A Huge Hit" [level=3] [ref=e1141]':
+          - 'link "Gulf War Crisis: Why India Will Take A Huge Hit" [ref=e1142] [cursor=pointer]':
+            - /url: https://www.rediff.com/news/column/gulf-war-crisis-why-india-will-take-a-huge-hit/20260511.htm
+        - paragraph [ref=e1143]: 7 min read
+      - generic [ref=e1144]:
+        - link "'I Don't Want To Be Like My Mother'" [ref=e1146] [cursor=pointer]:
+          - /url: https://www.rediff.com/getahead/report/mothers-day-i-dont-want-to-be-like-my-mother/20260511.htm
+          - img "'I Don't Want To Be Like My Mother'" [ref=e1147]
+        - heading "'I Don't Want To Be Like My Mother'" [level=3] [ref=e1148]:
+          - link "'I Don't Want To Be Like My Mother'" [ref=e1149] [cursor=pointer]:
+            - /url: https://www.rediff.com/getahead/report/mothers-day-i-dont-want-to-be-like-my-mother/20260511.htm
+        - paragraph [ref=e1150]: 4 min read
+      - generic [ref=e1151]:
+        - link "How Social Media Damages Your Child's Brain" [ref=e1153] [cursor=pointer]:
+          - /url: https://www.rediff.com/getahead/report/how-social-media-damages-your-childs-brain/20260511.htm
+          - img "How Social Media Damages Your Child's Brain" [ref=e1154]
+        - heading "How Social Media Damages Your Child's Brain" [level=3] [ref=e1155]:
+          - link "How Social Media Damages Your Child's Brain" [ref=e1156] [cursor=pointer]:
+            - /url: https://www.rediff.com/getahead/report/how-social-media-damages-your-childs-brain/20260511.htm
+        - paragraph [ref=e1157]: 5 min read
+  - generic [ref=e1158]:
+    - heading "THE TIMELESS 100" [level=2] [ref=e1159]:
+      - link "THE TIMELESS 100" [ref=e1160] [cursor=pointer]:
+        - /url: https://www.rediff.com/topstories
+    - generic [ref=e1161]:
+      - generic [ref=e1162]:
+        - 'link "Dhurandhar: Storytelling In Age Of Restless Viewers" [ref=e1164] [cursor=pointer]':
+          - /url: https://www.rediff.com/movies/column/dhurandhar-storytelling-in-the-age-of-restless-viewers/20260323.htm
+          - 'img "Dhurandhar: Storytelling In Age Of Restless Viewers" [ref=e1165]'
+        - 'heading "Dhurandhar: Storytelling In Age Of Restless Viewers" [level=3] [ref=e1166]':
+          - 'link "Dhurandhar: Storytelling In Age Of Restless Viewers" [ref=e1167] [cursor=pointer]':
+            - /url: https://www.rediff.com/movies/column/dhurandhar-storytelling-in-the-age-of-restless-viewers/20260323.htm
+        - paragraph [ref=e1168]: 6 min read
+      - generic [ref=e1169]:
+        - link "'I Would Like To Do My Gareeb Films'" [ref=e1171] [cursor=pointer]:
+          - /url: https://www.rediff.com/movies/report/sarmad-sultan-khoosat-i-would-like-to-do-my-gareeb-films/20260320.htm
+          - img "'I Would Like To Do My Gareeb Films'" [ref=e1172]
+        - heading "'I Would Like To Do My Gareeb Films'" [level=3] [ref=e1173]:
+          - link "'I Would Like To Do My Gareeb Films'" [ref=e1174] [cursor=pointer]:
+            - /url: https://www.rediff.com/movies/report/sarmad-sultan-khoosat-i-would-like-to-do-my-gareeb-films/20260320.htm
+        - paragraph [ref=e1175]: 13 min read
+      - generic [ref=e1176]:
+        - link "The Dhurandhar 2 Review" [ref=e1178] [cursor=pointer]:
+          - /url: https://www.rediff.com/movies/review/ranveer-singh-madhavan-arjun-rampal-starrer-directed-by-aditya-dhar-dhurandhar-the-revenge-review/20260319.htm
+          - img "The Dhurandhar 2 Review" [ref=e1179]
+        - heading "The Dhurandhar 2 Review" [level=3] [ref=e1180]:
+          - link "The Dhurandhar 2 Review" [ref=e1181] [cursor=pointer]:
+            - /url: https://www.rediff.com/movies/review/ranveer-singh-madhavan-arjun-rampal-starrer-directed-by-aditya-dhar-dhurandhar-the-revenge-review/20260319.htm
+        - paragraph [ref=e1182]: 7 min read
+      - generic [ref=e1183]:
+        - link "Chiraiya Review" [ref=e1185] [cursor=pointer]:
+          - /url: https://www.rediff.com/movies/review/chiraiya-review-divya-dutta/20260320.htm
+          - img "Chiraiya Review" [ref=e1186]
+        - heading "Chiraiya Review" [level=3] [ref=e1187]:
+          - link "Chiraiya Review" [ref=e1188] [cursor=pointer]:
+            - /url: https://www.rediff.com/movies/review/chiraiya-review-divya-dutta/20260320.htm
+        - paragraph [ref=e1189]: 5 min read
+      - generic [ref=e1190]:
+        - link "Dhurandhar The Revenge Has Record-Breaking Opening" [ref=e1192] [cursor=pointer]:
+          - /url: https://www.rediff.com/movies/report/dhurandhar-the-revenge-has-record-breaking-opening-box-office/20260323.htm
+          - img "Dhurandhar The Revenge Has Record-Breaking Opening" [ref=e1193]
+        - heading "Dhurandhar The Revenge Has Record-Breaking Opening" [level=3] [ref=e1194]:
+          - link "Dhurandhar The Revenge Has Record-Breaking Opening" [ref=e1195] [cursor=pointer]:
+            - /url: https://www.rediff.com/movies/report/dhurandhar-the-revenge-has-record-breaking-opening-box-office/20260323.htm
+        - paragraph [ref=e1196]: 2 min read
+      - generic [ref=e1197]:
+        - 'link "''Israel won''t strike Iran'': Trump after Tehran hits Qatar LNG hub" [ref=e1199] [cursor=pointer]':
+          - /url: https://www.rediff.com/news/report/israel-wont-strike-iran-trump-after-tehran-hits-qatar-lng-plant/20260319.htm
+          - 'img "''Israel won''t strike Iran'': Trump after Tehran hits Qatar LNG hub" [ref=e1200]'
+        - 'heading "''Israel won''t strike Iran'': Trump after Tehran hits Qatar LNG hub" [level=3] [ref=e1201]':
+          - 'link "''Israel won''t strike Iran'': Trump after Tehran hits Qatar LNG hub" [ref=e1202] [cursor=pointer]':
+            - /url: https://www.rediff.com/news/report/israel-wont-strike-iran-trump-after-tehran-hits-qatar-lng-plant/20260319.htm
+        - paragraph [ref=e1203]: 4 min read
+      - generic [ref=e1204]:
+        - link "Tighee Review" [ref=e1206] [cursor=pointer]:
+          - /url: https://www.rediff.com/movies/review/tighee-review/20260321.htm
+          - img "Tighee Review" [ref=e1207]
+        - heading "Tighee Review" [level=3] [ref=e1208]:
+          - link "Tighee Review" [ref=e1209] [cursor=pointer]:
+            - /url: https://www.rediff.com/movies/review/tighee-review/20260321.htm
+        - paragraph [ref=e1210]: 5 min read
+      - generic [ref=e1211]:
+        - 'link "New Team, New Life: Arjun Tendulkar 2.0 Begins" [ref=e1213] [cursor=pointer]':
+          - /url: https://www.rediff.com/cricket/report/ipl-2026-new-team-new-life-arjun-tendulkar-20-begins/20260318.htm
+          - 'img "New Team, New Life: Arjun Tendulkar 2.0 Begins" [ref=e1214]'
+        - 'heading "New Team, New Life: Arjun Tendulkar 2.0 Begins" [level=3] [ref=e1215]':
+          - 'link "New Team, New Life: Arjun Tendulkar 2.0 Begins" [ref=e1216] [cursor=pointer]':
+            - /url: https://www.rediff.com/cricket/report/ipl-2026-new-team-new-life-arjun-tendulkar-20-begins/20260318.htm
+        - paragraph [ref=e1217]: 2 min read
+      - generic [ref=e1218]:
+        - 'link "Pak may develop missiles capable of hitting US: Gabbard" [ref=e1220] [cursor=pointer]':
+          - /url: https://www.rediff.com/news/report/pak-may-develop-missiles-capable-of-hitting-us-gabbard/20260318.htm
+          - 'img "Pak may develop missiles capable of hitting US: Gabbard" [ref=e1221]'
+        - 'heading "Pak may develop missiles capable of hitting US: Gabbard" [level=3] [ref=e1222]':
+          - 'link "Pak may develop missiles capable of hitting US: Gabbard" [ref=e1223] [cursor=pointer]':
+            - /url: https://www.rediff.com/news/report/pak-may-develop-missiles-capable-of-hitting-us-gabbard/20260318.htm
+        - paragraph [ref=e1224]: 3 min read
+      - generic [ref=e1225]:
+        - link "Why Did Israel Kill Ali Larijani?" [ref=e1227] [cursor=pointer]:
+          - /url: https://www.rediff.com/news/special/why-did-israel-kill-ali-larijani/20260318.htm
+          - img "Why Did Israel Kill Ali Larijani?" [ref=e1228]
+        - heading "Why Did Israel Kill Ali Larijani?" [level=3] [ref=e1229]:
+          - link "Why Did Israel Kill Ali Larijani?" [ref=e1230] [cursor=pointer]:
+            - /url: https://www.rediff.com/news/special/why-did-israel-kill-ali-larijani/20260318.htm
+        - paragraph [ref=e1231]: 15 min read
+    - link "See More >" [ref=e1232] [cursor=pointer]:
+      - /url: https://www.rediff.com/topstories
+  - generic [ref=e1234]:
+    - generic [ref=e1235]: Advertisement
+    - insertion [ref=e1237]:
+      - iframe [ref=e1238]:
+        - generic [ref=f5e2]:
+          - insertion [ref=f5e3]:
+            - link [ref=f5e4] [cursor=pointer]:
+              - /url: ""
+          - iframe
+          - iframe
+  - generic [ref=e1239]:
+    - link "Rediffmail for Work" [ref=e1240] [cursor=pointer]:
+      - /url: https://track.rediff.com/click?url=___https://workmail.rediff.com?sc_cid=footer-biz-email___&cmp=host&lnk=footer-biz-email&nsrv1=host
+    - link "Book a domain" [ref=e1241] [cursor=pointer]:
+      - /url: https://track.rediff.com/click?url=___https://businessemail.rediff.com/domain?sc_cid=footer-domain___&cmp=host&lnk=footer-domain&nsrv1=host
+    - link "Rediffmail" [ref=e1242] [cursor=pointer]:
+      - /url: https://mail.rediff.com/cgi-bin/login.cgi
+    - link "Money" [ref=e1243] [cursor=pointer]:
+      - /url: https://money.rediff.com
+    - link "Videos" [ref=e1244] [cursor=pointer]:
+      - /url: https://ishare.rediff.com
+    - link "The Timeless 100" [ref=e1245] [cursor=pointer]:
+      - /url: https://www.rediff.com/topstories
+  - generic [ref=e1246]:
+    - img "rediff on the net" [ref=e1247]
+    - text: © 2026
+    - link "Rediff.com" [ref=e1248] [cursor=pointer]:
+      - /url: https://www.rediff.com/
+    - text: "-"
+    - link "Advertise with us" [ref=e1249] [cursor=pointer]:
+      - /url: https://clients.rediff.com/rediff_advertisewithus/contact.htm
+    - text: "-"
+    - link "Disclaimer" [ref=e1250] [cursor=pointer]:
+      - /url: https://www.rediff.com/disclaim.htm
+    - text: "-"
+    - link "Privacy Policy" [ref=e1251] [cursor=pointer]:
+      - /url: https://www.rediff.com/w3c/policy.html
+    - text: "-"
+    - link "Sitemap" [ref=e1252] [cursor=pointer]:
+      - /url: https://www.rediff.com/sitemap.xml
+    - text: "-"
+    - link "Feedback" [ref=e1253] [cursor=pointer]:
+      - /url: https://mypage.rediff.com/feedback
+    - text: "-"
+    - link "About us" [ref=e1254] [cursor=pointer]:
+      - /url: https://www.rediff.com/aboutus.html
+    - text: "-"
+    - link "Terms of use" [ref=e1255] [cursor=pointer]:
+      - /url: https://www.rediff.com/terms.html
+    - text: "-"
+    - link "Grievances" [ref=e1256] [cursor=pointer]:
+      - /url: https://www.rediff.com/grievances.html
+```
+
+# Test source
+
+```ts
+  1  | //navigate to url
+  2  | //get all links which are stored in <a> html tag using locator method
+  3  | //print no  of links
+  4  | 
+  5  | import test from "@playwright/test";
+  6  | 
+  7  | //print eah link text using textcontent or innertext
+  8  | test('Counting links',async({page})=>{
+> 9  |     await page.goto('https://rediff.com')
+     |                ^ Error: page.goto: Test timeout of 40000ms exceeded.
+  10 |     await page.waitForTimeout(3000)
+  11 |     //get  all links with locator method
+  12 |     const alllinks = page.locator('a')
+  13 |     //count all links
+  14 |     const countlinks = await alllinks.count()
+  15 |     console.log(`No of links are ${countlinks}`)
+  16 |     //iterate all links
+  17 |     for(let i=0;i<countlinks;i++)
+  18 |     {
+  19 |         //capture each link text
+  20 |         const linktext =await alllinks.nth(i).textContent()
+  21 |         console.log("Link name::"+linktext?.trim())
+  22 |         //capture each link url
+  23 |         const linkurl = await alllinks.nth(i).getAttribute('href')
+  24 |         console.log('link url::'+linkurl?.trim())
+  25 |     }
+  26 | })
+  27 | 
+  28 | test("No of links counting",async({page})=>{
+  29 |     await page.goto('https://naukri.com')
+  30 |     await page.waitForTimeout(3000)
+  31 |     //get all links with locator method
+  32 |     const all_links =  page.locator('a')
+  33 |     const count_links =  await all_links.all()
+  34 |     console.log('no of links::'+(await count_links).length)
+  35 |     for (const element of count_links) {
+  36 |         console.log(await element.innerText())
+  37 |         console.log(await element.getAttribute('href'))
+  38 | 
+  39 |     }
+  40 | 
+  41 | })
+  42 | 
+  43 | test('Capture all labels',async({page})=>{
+  44 |     await page.goto('https://qa-practice.netlify.app/register')
+  45 |     await page.waitForTimeout(3000)
+  46 |     //capture all label name form web page
+  47 |     const labelNames = await page.locator('#registerForm div label').allTextContents()
+  48 |     console.log(labelNames)
+  49 | 
+  50 | })
+```

@@ -1,0 +1,2 @@
+Alert Type is::alert
+You double clicked me.. Thank You..

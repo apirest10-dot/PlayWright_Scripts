@@ -1,0 +1,16 @@
+No of options are::36
+All Categories
+Antiques
+Art
+Baby
+Books
+Business & Industrial
+Cameras & Photo
+Cell Phones & Accessories
+Clothing, Shoes & Accessories
+Coins & Paper Money
+Collectibles
+Computers/Tablets & Networking
+Consumer Electronics
+Crafts
+Item Found in listbox  crafts   Test Pass

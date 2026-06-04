@@ -1,0 +1,84 @@
+No of items are::83
+Afrikaans      each item position   0
+azərbaycan      each item position   1
+bosanski      each item position   2
+català      each item position   3
+Čeština      each item position   4
+Cymraeg      each item position   5
+Dansk      each item position   6
+Deutsch      each item position   7
+eesti      each item position   8
+English (United Kingdom)      each item position   9
+English (United States)      each item position   10
+Español (España)      each item position   11
+Español (Latinoamérica)      each item position   12
+euskara      each item position   13
+Filipino      each item position   14
+Français (Canada)      each item position   15
+Français (France)      each item position   16
+Gaeilge      each item position   17
+galego      each item position   18
+Hrvatski      each item position   19
+Indonesia      each item position   20
+isiZulu      each item position   21
+íslenska      each item position   22
+Italiano      each item position   23
+Kiswahili      each item position   24
+latviešu      each item position   25
+lietuvių      each item position   26
+magyar      each item position   27
+Melayu      each item position   28
+Nederlands      each item position   29
+norsk      each item position   30
+o‘zbek      each item position   31
+polski      each item position   32
+Português (Brasil)      each item position   33
+Português (Portugal)      each item position   34
+română      each item position   35
+shqip      each item position   36
+Slovenčina      each item position   37
+slovenščina      each item position   38
+srpski (latinica)      each item position   39
+Suomi      each item position   40
+Svenska      each item position   41
+Tiếng Việt      each item position   42
+Türkçe      each item position   43
+Ελληνικά      each item position   44
+беларуская      each item position   45
+български      each item position   46
+кыргызча      each item position   47
+қазақ тілі      each item position   48
+македонски      each item position   49
+монгол      each item position   50
+Русский      each item position   51
+српски (ћирилица)      each item position   52
+Українська      each item position   53
+ქართული      each item position   54
+հայերեն      each item position   55
+עברית      each item position   56
+اردو      each item position   57
+العربية      each item position   58
+فارسی      each item position   59
+አማርኛ      each item position   60
+नेपाली      each item position   61
+मराठी      each item position   62
+हिन्दी      each item position   63
+অসমীয়া      each item position   64
+বাংলা      each item position   65
+ਪੰਜਾਬੀ      each item position   66
+ગુજરાતી      each item position   67
+ଓଡ଼ିଆ      each item position   68
+தமிழ்      each item position   69
+తెలుగు      each item position   70
+ಕನ್ನಡ      each item position   71
+മലയാളം      each item position   72
+සිංහල      each item position   73
+ไทย      each item position   74
+ລາວ      each item position   75
+မြန်မာ      each item position   76
+ខ្មែរ      each item position   77
+한국어      each item position   78
+中文（香港）      each item position   79
+日本語      each item position   80
+简体中文      each item position   81
+繁體中文      each item position   82

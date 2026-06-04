@@ -1,0 +1,736 @@
+No of links are 365
+Link name::
+link url::https://www.rediff.com
+Link name::Rediffmail
+link url::https://mail.rediff.com/cgi-bin/login.cgi
+Link name::Money
+link url::https://money.rediff.com/index.html
+Link name::Bill Payments
+link url::https://pay.rediff.com/webapp?utm_source=rediff_home_icon&utm_medium=pc&utm_campaign=rediffpay&utm_content=rediffpay_rediff_home_icon_pc
+Link name::Business Email
+link url::https://businessemail.rediff.com/?sc_cid=inhome
+Link name::rediffGURUS
+link url::https://gurus.rediff.com/
+Link name::rediff-TV
+link url::https://tv.rediff.com?utm_source=rediff_home_icon&utm_medium=pc&utm_campaign=redifftv&utm_content=redifftv_rediff_home_icon_pc
+Link name::Sign in
+link url::https://mail.rediff.com/cgi-bin/login.cgi
+Link name::Create Account
+link url::https://register.rediff.com/register/register.php?FormName=user_details
+Link name::MOBILE RECHARGE
+link url::https://pay.rediff.com/webapp/recharge/25a140b3-52a9-42c4-a914-3e4bc088d547?utm_source=rediff_home_nav&utm_medium=pc&utm_campaign=rediffpay&utm_content=rediffpay_rediff_home_nav_pc
+Link name::NEWS
+link url::https://www.rediff.com/news
+Link name::BUSINESS
+link url::https://www.rediff.com/business
+Link name::MOVIES
+link url::https://www.rediff.com/movies
+Link name::IPL 2026
+link url::https://www.rediff.com/cricket/ipl-2026
+Link name::AI-WEBSITE BUILDER
+link url::https://apps.rediff.com
+Link name::SPORTS
+link url::https://www.rediff.com/sports
+Link name::GET AHEAD
+link url::https://www.rediff.com/getahead
+Link name::Follow top stories
+link url::https://im.rediff.com/ajaxprism/freemailAd/index.html?utm_source=rediffInhouse&utm_medium=home_icon&utm_campaign=DownloadApp_1_home_icon_followtopstories&utm_content=rediffpay_appdownload_Apr2026&utm_term=adGrp_DownloadApp_lp
+Link name::Download App
+link url::https://im.rediff.com/ajaxprism/freemailAd/index.html?utm_source=rediffInhouse&utm_medium=home_icon&utm_campaign=DownloadApp_1_home_icon_followtopstories&utm_content=rediffpay_appdownload_Apr2026&utm_term=adGrp_DownloadApp_lp
+Link name::
+link url::https://www.rediff.com/getahead/report/tamannaah-bhatia-tara-sutarias-must-have-summer-lip-shades/20260528.htm
+Link name::
+link url::https://www.rediff.com/getahead
+Link name::Tamannaah, Tara's Must-Have Summer Lip Shades
+link url::https://www.rediff.com/getahead/report/tamannaah-bhatia-tara-sutarias-must-have-summer-lip-shades/20260528.htm
+Link name::Siddaramaiah steps down, Shivakumar to be Karnataka CM
+link url::https://www.rediff.com/news/report/siddaramaiah-steps-down-shivakumar-to-be-karnataka-cm/20260528.htm
+Link name::Siddaramaiah declines RS seat, to complete MLA term
+link url::https://www.rediff.com/news/report/siddaramaiah-declines-rajya-sabha-seat-to-complete-term-as-mla/20260528.htm
+Link name::NEET leak: Parl panel summons NTA, CBI over exam conduct
+link url::https://www.rediff.com/news/report/neet-paper-leak-parl-panel-summons-nta-cbi-over-exam-conduct/20260528.htm
+Link name::Govt may rope in IAF to transport NEET-UG retest papers
+link url::https://www.rediff.com/news/report/govt-may-rope-in-iaf-to-transport-neet-ug-restest-papers-on-june-21/20260528.htm
+Link name::No double standards in fight against terror: Ajit Doval
+link url::https://www.rediff.com/news/report/no-double-standards-in-fight-against-terror-ajit-doval/20260529.htm
+Link name::Fresh plea in SC against HC order over Bhojshala verdict
+link url::https://www.rediff.com/news/report/fresh-plea-in-sc-against-hc-order-over-bhojshala-verdict/20260528.htm
+Link name::'INDIA Alliance Is Dead'
+link url::https://www.rediff.com/news/interview/india-alliance-is-dead/20260528.htm
+Link name::Sooryavanshi, The Six Machine
+link url::https://www.rediff.com/cricket/report/ipl-2026-sooryavanshi-the-six-machine/20260528.htm
+Link name::IPL Qualifier 2: Can Rabada, Siraj Stop Sooryavanshi's Rampage?
+link url::https://www.rediff.com/cricket/report/ipl-2026-rr-vs-gt-qualifier-2-preview-can-rabada-siraj-stop-sooryavanshis-rampage/20260528.htm
+Link name::See More >
+link url::https://www.rediff.com/news
+Link name::
+link url::https://tv.rediff.com/news/security-forces-launch-fresh-assault-on-terror-hideouts-in-rajouri/389217
+Link name::Rediff-TV
+link url::https://tv.rediff.com
+Link name::Security forces launch fresh assault on terror hideouts in Rajouri
+link url::https://tv.rediff.com/news/security-forces-launch-fresh-assault-on-terror-hideouts-in-rajouri/389217
+Link name::MORE NEWS
+link url::https://www.rediff.com/news
+Link name::
+link url::https://www.rediff.com/movies/review/tuner-review-leo-woodall-elevates-this-stylish-heist-drama-with-brilliant-sound-design/20260528.htm
+Link name::
+link url::https://www.rediff.com/movies
+Link name::Tuner Review
+link url::https://www.rediff.com/movies/review/tuner-review-leo-woodall-elevates-this-stylish-heist-drama-with-brilliant-sound-design/20260528.htm
+Link name::
+link url::https://www.rediff.com/cricket/report/ipl-2026-rr-vs-srh-we-are-proud-of-you-elder-brother-ujjwal-celebrates-vaibhav-sooryavanshis-record-breaking-knock/20260528.htm
+Link name::'We are proud of you': Elder brother Ujjwal hails Vaibhav Sooryavanshi
+link url::https://www.rediff.com/cricket/report/ipl-2026-rr-vs-srh-we-are-proud-of-you-elder-brother-ujjwal-celebrates-vaibhav-sooryavanshis-record-breaking-knock/20260528.htm
+Link name::
+link url::https://www.rediff.com/getahead/report/aditi-sai-pallavi-love-this-tiny-accessory/20260527.htm
+Link name::Aditi, Sai Pallavi Love This Tiny Accessory
+link url::https://www.rediff.com/getahead/report/aditi-sai-pallavi-love-this-tiny-accessory/20260527.htm
+Link name::The Devil Wears Prada 2: A Sequel That Still Fits
+link url::https://www.rediff.com/movies/report/the-devil-wears-prada-2-a-sequel-that-still-fits/20260528.htm
+Link name::Upset Alert: Injured Sinner Crashes Out of French Open
+link url::https://www.rediff.com/sports/report/french-open-ailing-jannik-sinner-knocked-out-in-second-round-by-cerundolo/20260528.htm
+Link name::10 Everyday Habits That Harm Your Gut
+link url::https://www.rediff.com/getahead/report/ten-everyday-habits-that-harm-your-gut/20260528.htm
+Link name::Gayle Salutes 'New Six Machine' Sooryavanshi
+link url::https://www.rediff.com/cricket/report/ipl-2026-chris-gayle-calls-sooryavanshi-a-new-six-machine/20260528.htm
+Link name::Alpha: Alia Bhatt Stuns Bobby Deol!
+link url::https://www.rediff.com/movies/report/alpha-alia-bhatt-stuns-bobby-deol/20260528.htm
+Link name::See More >
+link url::https://www.rediff.com/news
+Link name::
+link url::https://vdo.ai/contact?utm_medium=video&utm_term=rediff.com&utm_source=vdoai_logo
+Link name::NEWS
+link url::https://www.rediff.com/news
+Link name::
+link url::https://www.rediff.com/news/column/how-modis-austerity-appeal-can-work/20260528.htm
+Link name::
+link url::https://www.rediff.com/news
+Link name::How Modi's Austerity Appeal Can Work
+link url::https://www.rediff.com/news/column/how-modis-austerity-appeal-can-work/20260528.htm
+Link name::
+link url::https://www.rediff.com/news/report/whats-vijay-doing-in-new-delhi/20260528.htm
+Link name::What's Vijay Doing In New Delhi?
+link url::https://www.rediff.com/news/report/whats-vijay-doing-in-new-delhi/20260528.htm
+Link name::
+link url::https://www.rediff.com/news/interview/rahul-needs-to-project-something-positive/20260526.htm
+Link name::'Rahul Needs To Project Something Positive'
+link url::https://www.rediff.com/news/interview/rahul-needs-to-project-something-positive/20260526.htm
+Link name::Vijay concludes Delhi visit, skips meeting Gandhis
+link url::https://www.rediff.com/news/report/vijay-concludes-maiden-delhi-visit-skips-meeting-gandhis/20260528.htm
+Link name::Bengal mulls holding centres near Bangladesh border
+link url::https://www.rediff.com/news/report/bengal-mulls-holding-centres-near-bangladesh-border/20260528.htm
+Link name::None can deny there is corruption in judiciary: Madras HC
+link url::https://www.rediff.com/news/report/none-can-deny-there-is-corruption-in-judiciary-madras-hc/20260528.htm
+Link name::'I'm an honorary cockroach': Wangchuk hits back at Ladakh LG
+link url::https://www.rediff.com/news/report/im-an-honorary-cockroach-wangchuk-hits-back-at-ladakh-lg/20260528.htm
+Link name::Sidda's journey: From Janata Parivar to longest-serving CM
+link url::https://www.rediff.com/news/report/siddas-journey-from-janata-parivar-to-karnatakas-longest-serving-cm/20260528.htm
+Link name::See More >
+link url::https://www.rediff.com/news
+Link name::NEWS
+link url::https://www.rediff.com/news
+Link name::
+link url::https://www.rediff.com/news/column/vijay-must-demonstrate-his-government-doesnt-engage-in-theft/20260527.htm
+Link name::
+link url::https://www.rediff.com/news
+Link name::Vijay Must Demonstrate His Govt Doesn't Engage In Theft
+link url::https://www.rediff.com/news/column/vijay-must-demonstrate-his-government-doesnt-engage-in-theft/20260527.htm
+Link name::
+link url::https://www.rediff.com/news/report/assam-nagaland-border-tension-flares-again/20260527.htm
+Link name::Assam-Nagaland Border Tension Flares Again
+link url::https://www.rediff.com/news/report/assam-nagaland-border-tension-flares-again/20260527.htm
+Link name::
+link url::https://www.rediff.com/news/report/bihar-implements-up-style-encounters/20260526.htm
+Link name::Bihar Implements UP-Style Encounters
+link url::https://www.rediff.com/news/report/bihar-implements-up-style-encounters/20260526.htm
+Link name::Pradhan, Rahul engage in public spat over CBSE exam row
+link url::https://www.rediff.com/news/report/pradhan-rahul-gandhi-engage-in-public-spat-over-cbse-exam-row/20260528.htm
+Link name::Raj ex-sarpanch among 4 set ablaze in car after murder
+link url::https://www.rediff.com/news/report/ex-sarpanch-family-killed-set-on-fire-near-ajmer/20260528.htm
+Link name::UK Man Convicted In Kirpan Self-Defence Murder Case
+link url::https://www.rediff.com/news/report/british-sikh-man-guilty-of-murder-in-uk/20260528.htm
+Link name::Kerala Minister Alleges Conspiracy In ED Office Attack Case
+link url::https://www.rediff.com/news/report/attack-on-ed-officials-cpim-conspiracy-says-chennithala/20260528.htm
+Link name::LIVE! US threatens Oman over Hormuz toll move with Iran
+link url::https://m.rediff.com/news/commentary/2026/may/29/liveupdates.htm
+Link name::See More >
+link url::https://www.rediff.com/news
+Link name::LATEST NEWS
+link url::https://www.rediff.com/latest-news
+Link name::
+link url::https://www.rediff.com/cricket/column/the-importance-of-vaibhav-sooryavanshi/20260529.htm
+Link name::
+link url::https://www.rediff.com/
+Link name::The Importance Of Vaibhav Sooryavanshi!
+link url::https://www.rediff.com/cricket/column/the-importance-of-vaibhav-sooryavanshi/20260529.htm
+Link name::
+link url::https://www.rediff.com/news/report/jk-security-forces-assault-terrorist-hideouts/20260528.htm
+Link name::Security forces launch fresh assault on terror hideouts in Rajouri
+link url::https://www.rediff.com/news/report/jk-security-forces-assault-terrorist-hideouts/20260528.htm
+Link name::
+link url::https://www.rediff.com/news/report/no-double-standards-in-fight-against-terror-ajit-doval/20260529.htm
+Link name::No double standards in fight against terror: Ajit Doval
+link url::https://www.rediff.com/news/report/no-double-standards-in-fight-against-terror-ajit-doval/20260529.htm
+Link name::US, Iran reach tentative 60-day deal to ease tensions; awaiting Trump's nod
+link url::https://www.rediff.com/news/report/us-iran-reach-tentative-60-day-deal-to-ease-tensions-awaiting-trumps-nod/20260529.htm
+Link name::French Open: Gauff, Osaka, Sabalenka sweat it out to move into third round
+link url::https://www.rediff.com/sports/report/french-open-pix-osaka-digs-deep-against-vekic-to-advance/20260528.htm
+Link name::Jeweller Shot At, Robbed Of Silver In Chandauli
+link url::https://www.rediff.com/news/report/jeweller-shot-silver-looted-in-ups-chandauli/20260529.htm
+Link name::Rajasthan Minister Booked For Abusing, Threatening Police
+link url::https://www.rediff.com/news/report/rajasthan-minister-booked-for-abusing-police/20260529.htm
+Link name::Govt may rope in IAF to transport NEET-UG retest papers on June 21
+link url::https://www.rediff.com/news/report/govt-may-rope-in-iaf-to-transport-neet-ug-restest-papers-on-june-21/20260528.htm
+Link name::See More >
+link url::https://www.rediff.com/latest-news
+Link name::
+link url::https://www.rediff.com/rediff-podcasts
+Link name::Leslee Lewis Podcast: 'Stopped Doing Remixes After KBC'
+link url::https://www.rediff.com/movies/special/the-leslee-lewis-podcast-stopped-doing-remixes-after-kbc/20260526.htm
+Link name::Supermodel Candice Pinto Spills Truth About Modelling
+link url::https://www.rediff.com/getahead/report/the-rediff-podcast-candice-pinto-spills-the-truth-about-modelling/20260521.htm
+Link name::The Leslee Lewis Podcast: Rocking On!
+link url::https://www.rediff.com/movies/special/the-leslie-lewis-podcast-r-d-burman-colonial-cousins-and-more/20260519.htm
+Link name::Andrew Holland: 'I'd Bet 80% Of My Money On India'
+link url::https://www.rediff.com/business/special/the-rediff-podcast-andrew-holland-id-bet-80-of-my-money-on-india/20260513.htm
+Link name::See More >
+link url::https://www.rediff.com/rediff-podcasts
+Link name::REDIFF GURUS
+link url::https://gurus.rediff.com?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+Link name::
+link url::https://gurus.rediff.com/question/qdtl/career/got-compartment-2-maths-confident-clear-ncet-2026-integrated-b/5254341?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+Link name::I got compartment in +2 maths but i am confident to...
+link url::https://gurus.rediff.com/question/qdtl/career/got-compartment-2-maths-confident-clear-ncet-2026-integrated-b/5254341?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+Link name::
+link url::https://gurus.rediff.com/question/qdtl/relationship/husband-having-affair-junior-divorcee-texts-husband-every-day-late/5250310?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+Link name::My husband is having an affair with his junior. She...
+link url::https://gurus.rediff.com/question/qdtl/relationship/husband-having-affair-junior-divorcee-texts-husband-every-day-late/5250310?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+Link name::
+link url::https://gurus.rediff.com/question/qdtl/relationship/husband-suspects-having-affair-neighbour-when-away-sometimes-neighbour-helps/5250064?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+Link name::My husband suspects I am having an affair with my...
+link url::https://gurus.rediff.com/question/qdtl/relationship/husband-suspects-having-affair-neighbour-when-away-sometimes-neighbour-helps/5250064?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+Link name::
+link url::https://gurus.rediff.com/question/qdtl/health/teenage-stuck-phone-playing-games-chatting-app-class-9-struggling/5250490?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+Link name::My teenage son is stuck with his phone playing games...
+link url::https://gurus.rediff.com/question/qdtl/health/teenage-stuck-phone-playing-games-chatting-app-class-9-struggling/5250490?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+Link name::I really enjoy having bhel as my evening snack quite often,...
+link url::https://gurus.rediff.com/question/qdtl/health/really-enjoy-having-bhel-evening-snack-quite-often-especially-peanuts/5250145?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+Link name::Is Alta school of technology worth. I got nice scholarship for...
+link url::https://gurus.rediff.com/question/qdtl/career/alta-school-technology-worth-got-nice-scholarship-performance-consider-reply/5254574?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+Link name::When merger was completed and shares of JSW allotted?
+link url::https://gurus.rediff.com/question/qdtl/money/when-merger-was-completed-and-shares-of-jsw-allotted/5250644?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+Link name::My son got VITEEE 6414 we are from Bangalore . Please suggest...
+link url::https://gurus.rediff.com/question/qdtl/career/got-viteee-6414-bangalore-suggest-cse-vellore-location-category-1/5253499?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+Link name::I’m 38, constantly stressed and my belly fat just won’t...
+link url::https://gurus.rediff.com/question/qdtl/health/rsquo-m-38-constantly-stressed-belly-fat-won-rsquo-go/5250489?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+Link name::I am 44 years old, with 2 dependents, wife and 12 years old...
+link url::https://gurus.rediff.com/question/qdtl/money/44-2-dependents-wife-12-earn-around-3-5-l/5251603?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+Link name::My husband shares everything with his best friend. I...
+link url::https://gurus.rediff.com/question/qdtl/relationship/husband-shares-everything-best-friend-understand-close-comfortable-when-shares/5251527?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+Link name::Hi, I have 1 Cr ( mine + wife) in PF. 1 CR and 5 lakh in FD (...
+link url::https://gurus.rediff.com/question/qdtl/money/1-cr-mine-wife-pf-1-cr-5-lakh-fd/5254907?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+Link name::See More >
+link url::https://gurus.rediff.com?utm_source=rediff_home&utm_medium=pc&utm_campaign=rediffgurus&utm_content=rediffgurus_rediff_home_pc
+Link name::VIDEOS
+link url::https://ishare.rediff.com
+Link name::
+link url::https://ishare.rediff.com
+Link name::Bangladesh's viral 'Trump' buffalo dodges Eid sacrifice, lands in zoo
+link url::https://ishare.rediff.com/video/others/bangladesh-s-viral-trump-buffalo-dodges-eid-sacrifice-lands-in-zoo/11387342
+Link name::
+link url::https://ishare.rediff.com
+Link name::Watch: Robots steal the show at Seoul fashion show
+link url::https://ishare.rediff.com/video/others/watch-robots-steal-the-show-at-seoul-fashion-show/11387319
+Link name::
+link url::https://ishare.rediff.com
+Link name::HORROR RIDE! Giant Wheel Crashes at Kerala Amusement Park, 15 Injured
+link url::https://ishare.rediff.com/video/others/horror-ride-giant-wheel-crashes-at-kerala-amusement-park-15-injured/11387332
+Link name::
+link url::https://ishare.rediff.com
+Link name::Massive Blaze Continues to Ravage Kandaghat-Sayri Forest Belt in Himachal
+link url::https://ishare.rediff.com/video/others/massive-blaze-continues-to-ravage-kandaghat-sayri-forest-belt-in-himachal/11387349
+Link name::
+link url::https://ishare.rediff.com
+Link name::'Dhurandhar 2' actress Sara Arjun spotted with father Raj Arjun in Mumbai
+link url::https://ishare.rediff.com/video/others/-dhurandhar-2-actress-sara-arjun-spotted-with-father-raj-arjun-in-mumbai/11387237
+Link name::
+link url::https://ishare.rediff.com
+Link name::Preity Zinta and Gene Goodenough serve major couple goals during outing in Mumbai
+link url::https://ishare.rediff.com/video/others/preity-zinta-and-gene-goodenough-serve-major-couple-goals-during-outing-in-mumbai/11387227
+Link name::
+link url::https://ishare.rediff.com
+Link name::Disha Patani's HOT new look is breaking the Internet
+link url::https://ishare.rediff.com/video/others/disha-patani-s-hot-new-look-is-breaking-the-internet/11278448
+Link name::
+link url::https://ishare.rediff.com
+Link name::WATCH: Massive Search Op Continues in Rajouri Forests for Sixth Straight Day
+link url::https://ishare.rediff.com/video/others/watch-massive-search-op-continues-in-rajouri-forests-for-sixth-straight-day/11387216
+Link name::See More >
+link url::https://ishare.rediff.com
+Link name::PHOTOS
+link url::https://www.rediff.com/photos
+Link name::
+link url::https://www.rediff.com/sports/report/french-open-pix-osaka-digs-deep-against-vekic-to-advance/20260528.htm
+Link name::French Open: Gauff, Osaka, Sabalenka Dig Deep To Reach Round 3
+link url::https://www.rediff.com/sports/report/french-open-pix-osaka-digs-deep-against-vekic-to-advance/20260528.htm
+Link name::
+link url::https://www.rediff.com/movies/report/the-devil-wears-prada-2-a-sequel-that-still-fits/20260528.htm
+Link name::The Devil Wears Prada 2: A Sequel That Still Fits
+link url::https://www.rediff.com/movies/report/the-devil-wears-prada-2-a-sequel-that-still-fits/20260528.htm
+Link name::
+link url::https://www.rediff.com/getahead/report/tamannaah-bhatia-tara-sutarias-must-have-summer-lip-shades/20260528.htm
+Link name::Tamannaah, Tara's Must-Have Summer Lip Shades
+link url::https://www.rediff.com/getahead/report/tamannaah-bhatia-tara-sutarias-must-have-summer-lip-shades/20260528.htm
+Link name::
+link url::https://www.rediff.com/movies/report/hai-jawani-toh-ishq-hona-hai-team-rejects-bhagnanis-smear-campaign-claims/20260528.htm
+Link name::Hai Jawani... Team Dismisses Bhagnani's Allegations
+link url::https://www.rediff.com/movies/report/hai-jawani-toh-ishq-hona-hai-team-rejects-bhagnanis-smear-campaign-claims/20260528.htm
+Link name::
+link url::https://www.rediff.com/getahead/report/anupama-parameswaran-the-curly-haired-beauty/20260528.htm
+Link name::Anupama, The Curly-Haired Beauty
+link url::https://www.rediff.com/getahead/report/anupama-parameswaran-the-curly-haired-beauty/20260528.htm
+Link name::
+link url::https://www.rediff.com/news/report/whats-vijay-doing-in-new-delhi/20260528.htm
+Link name::What's Vijay Doing In New Delhi?
+link url::https://www.rediff.com/news/report/whats-vijay-doing-in-new-delhi/20260528.htm
+Link name::
+link url::https://www.rediff.com/movies/report/bengali-filmmaker-anik-dutta-passes-away-after-tragic-fall/20260527.htm
+Link name::Bengali Filmmaker Anik Dutta Dies After Fall
+link url::https://www.rediff.com/movies/report/bengali-filmmaker-anik-dutta-passes-away-after-tragic-fall/20260527.htm
+Link name::
+link url::https://www.rediff.com/movies/report/malaikas-relaxing-holiday-in-the-maldives/20260527.htm
+Link name::Malaika's Relaxing Holiday In The Maldives
+link url::https://www.rediff.com/movies/report/malaikas-relaxing-holiday-in-the-maldives/20260527.htm
+Link name::
+link url::https://www.rediff.com/movies/report/varun-dhawan-cant-become-salman-khan/20260527.htm
+Link name::'Varun Dhawan Can't Become Salman Khan'
+link url::https://www.rediff.com/movies/report/varun-dhawan-cant-become-salman-khan/20260527.htm
+Link name::
+link url::https://www.rediff.com/getahead/report/aditi-sai-pallavi-love-this-tiny-accessory/20260527.htm
+Link name::Aditi, Sai Pallavi Love This Tiny Accessory
+link url::https://www.rediff.com/getahead/report/aditi-sai-pallavi-love-this-tiny-accessory/20260527.htm
+Link name::See More >
+link url::https://www.rediff.com/photos
+Link name::REDIFF-TV
+link url::https://tv.rediff.com
+Link name::No double standards in fight against terror: Ajit Doval
+			4:15 min
+link url::https://tv.rediff.com/news/no-double-standards-in-fight-against-terror-ajit-doval/389291
+Link name::US, Iran reach tentative 60-day deal to ease tensions; awaiting Trump's nod
+			4:52 min
+link url::https://tv.rediff.com/news/us-iran-reach-tentative-60day-deal-to-ease-tensions-awaiting-trumps-nod/389295
+Link name::Jeweller Shot At, Robbed Of Silver In Chandauli
+			1:43 min
+link url::https://tv.rediff.com/news/jeweller-shot-at-robbed-of-silver-in-chandauli/389294
+Link name::12 am News Flash – May 28, 2026
+			0:16 min
+link url::https://tv.rediff.com/hourly/23-28-hourly_news.mp4_video/2328052026
+Link name::See More >
+link url::https://tv.rediff.com
+Link name::CRICKET
+link url::https://www.rediff.com/cricket
+Link name::
+link url::https://www.rediff.com/cricket/report/vaibhav-sooryavanshi-the-making-of-a-cricket-prodigy/20260528.htm
+Link name::
+link url::https://www.rediff.com/cricket
+Link name::Timing, Balance, Instinct: Decoding the Sooryavanshi Phenomenon
+link url::https://www.rediff.com/cricket/report/vaibhav-sooryavanshi-the-making-of-a-cricket-prodigy/20260528.htm
+Link name::
+link url::https://www.rediff.com/cricket/report/wont-change-our-style-but-weve-plans-for-sooryavanshi-says-gt-assistant-coach-parthiv-patel/20260528.htm
+Link name::'Won't change our style but we've plans for Sooryavanshi'
+link url::https://www.rediff.com/cricket/report/wont-change-our-style-but-weve-plans-for-sooryavanshi-says-gt-assistant-coach-parthiv-patel/20260528.htm
+Link name::
+link url::https://www.rediff.com/cricket/report/ipl-2026-pressure-doesnt-affect-him-cricket-greats-marvel-at-sooryavanshi/20260528.htm
+Link name::Sooryavanshi earns Russell, de Villiers admiration
+link url::https://www.rediff.com/cricket/report/ipl-2026-pressure-doesnt-affect-him-cricket-greats-marvel-at-sooryavanshi/20260528.htm
+Link name::Sooryavanshi vs SRH: 'One of the best counter-attacking knocks'
+link url::https://www.rediff.com/cricket/report/ipl-2026-it-felt-like-a-tsunami-had-hit-them-chopra-on-srh-bowlers-struggles-vs-sooryavanshi/20260528.htm
+Link name::'You've Been Abusing Me, My Family'
+link url::https://www.rediff.com/cricket/report/ipl-2026-shreyas-iyers-sister-youve-been-abusing-me-my-family/20260527.htm
+Link name::'Sooryavanshi's potentially got 25 yrs left in his career'
+link url::https://www.rediff.com/cricket/report/ipl-2026-franklin-vaibhav-could-dominate-world-cricket-for-next-25-years/20260528.htm
+Link name::'Vaibhav Sooryavanshi doesn't give a damn about any bowler'
+link url::https://www.rediff.com/cricket/report/ipl-2026-rr-vs-srh-vaibhav-sooryavanshis-batting-secrets-he-always-backs-himself/20260528.htm
+Link name::Spectacular! Tendulkar In Awe Of Sooryavanshi's Bat Swing
+link url::https://www.rediff.com/cricket/report/ipl-eliminator-cricket-world-hails-vaibhav-sooryavanshi-after-blitzkrieg-knock-vs-srh/20260527.htm
+Link name::See More >
+link url::https://www.rediff.com/cricket
+Link name::CRICKET & SPORTS
+link url::https://www.rediff.com/sports
+Link name::
+link url::https://www.rediff.com/sports/report/neymar-set-to-miss-fifa-world-cup-opener/20260528.htm
+Link name::
+link url::https://www.rediff.com/sports
+Link name::Neymar set to miss FIFA World Cup opener
+link url::https://www.rediff.com/sports/report/neymar-set-to-miss-fifa-world-cup-opener/20260528.htm
+Link name::
+link url::https://www.rediff.com/sports/report/uefa-champions-league-2026-preview-arsenal-face-defining-night-in-europe-against-formidable-psg/20260528.htm
+Link name::Arsenal face defining night in Europe against PSG
+link url::https://www.rediff.com/sports/report/uefa-champions-league-2026-preview-arsenal-face-defining-night-in-europe-against-formidable-psg/20260528.htm
+Link name::
+link url::https://www.rediff.com/sports/report/fifa-world-cup-how-viral-video-changed-new-zealand-footballer-tim-paynes-life/20260528.htm
+Link name::Internet Finds Its New World Cup Hero!
+link url::https://www.rediff.com/sports/report/fifa-world-cup-how-viral-video-changed-new-zealand-footballer-tim-paynes-life/20260528.htm
+Link name::$10 Million Prize For Breaking Usain Bolt's 100m World Record!
+link url::https://www.rediff.com/sports/report/enhanced-games-10-million-bonus-to-break-usain-bolts-100m-world-record/20260528.htm
+Link name::How 'Kvaradona' Became PSG's X-Factor
+link url::https://www.rediff.com/sports/report/the-rise-of-kvaratskhelia-from-little-known-georgian-talent-to-psgs-elite--weapon/20260528.htm
+Link name::Lionel Messi's 70-foot statue in Kolkata to be taken down
+link url::https://www.rediff.com/sports/report/lionel-messi-statue-in-kolkata-set-to-be-removed-heres-why/20260528.htm
+Link name::India Bids Farewell To Randhir Singh, Shooting Icon
+link url::https://www.rediff.com/sports/report/randhir-singh-cremated-in-haridwar-amid-farewell/20260528.htm
+Link name::Sindhu Sinks Gunji in 37 Minutes, Sails into Singapore Quarters
+link url::https://www.rediff.com/sports/report/sindhu-advances-to-singapore-open-quarterfinals/20260528.htm
+Link name::See More >
+link url::https://www.rediff.com/sports
+Link name::MOVIES
+link url::https://www.rediff.com/movies
+Link name::
+link url::https://www.rediff.com/movies/report/malaikas-relaxing-holiday-in-the-maldives/20260527.htm
+Link name::
+link url::https://www.rediff.com/movies
+Link name::Malaika's Relaxing Holiday In The Maldives
+link url::https://www.rediff.com/movies/report/malaikas-relaxing-holiday-in-the-maldives/20260527.htm
+Link name::
+link url::https://www.rediff.com/movies/special/10-hindi-comedy-films-about-dead-bodies-andhadhun-jaane-bhi-do-yaaro-bhagam-bhag-and-more/20260527.htm
+Link name::10 Hindi Comedies Where The Dead Stole the Show
+link url::https://www.rediff.com/movies/special/10-hindi-comedy-films-about-dead-bodies-andhadhun-jaane-bhi-do-yaaro-bhagam-bhag-and-more/20260527.htm
+Link name::
+link url::https://www.rediff.com/movies/report/vedang-raina-i-am-attracted-to-money-more-than-fame/20260527.htm
+Link name::'I Am Attracted To Money More Than Fame'
+link url::https://www.rediff.com/movies/report/vedang-raina-i-am-attracted-to-money-more-than-fame/20260527.htm
+Link name::'If We Hadn't Passed An Order Against Ranveer...'
+link url::https://www.rediff.com/movies/report/ranveer-singhs-don-3-exit-fwice-issues-non-cooperation-notice-cites-rs-45-crore-loss/20260527.htm
+Link name::10 Most Violent Indian Movies
+link url::https://www.rediff.com/movies/special/most-violent-indian-movies-animal-marco-kill-bandit-queen-and-more-brutal-films/20260526.htm
+Link name::10 Bollywood Actresses Who Wowed South Cinema
+link url::https://www.rediff.com/movies/special/janhvi-to-aishwarya-10-bollywood-actresses-who-wowed-south-cinema/20260526.htm
+Link name::Dragon: 10 Reasons Why We Are Excited For Jr NTR's Next
+link url::https://www.rediff.com/movies/special/ten-reasons-why-we-are-excited-for-jr-ntrs-next/20260525.htm
+Link name::Unscramble Bandar Jigsaw Puzzle
+link url::https://www.rediff.com/movies/report/unscramble-bandar-jigsaw-puzzle/20260527.htm
+Link name::See More >
+link url::https://www.rediff.com/movies
+Link name::GET AHEAD
+link url::https://www.rediff.com/getahead
+Link name::
+link url::https://www.rediff.com/getahead/report/tamannaah-bhatia-tara-sutarias-must-have-summer-lip-shades/20260528.htm
+Link name::
+link url::https://www.rediff.com/getahead
+Link name::Tamannaah, Tara's Must-Have Summer Lip Shades
+link url::https://www.rediff.com/getahead/report/tamannaah-bhatia-tara-sutarias-must-have-summer-lip-shades/20260528.htm
+Link name::
+link url::https://www.rediff.com/getahead/report/ten-everyday-habits-that-harm-your-gut/20260528.htm
+Link name::10 Everyday Habits That Harm Your Gut
+link url::https://www.rediff.com/getahead/report/ten-everyday-habits-that-harm-your-gut/20260528.htm
+Link name::
+link url::https://www.rediff.com/getahead/report/aditi-sai-pallavi-love-this-tiny-accessory/20260527.htm
+Link name::Aditi, Sai Pallavi Love This Tiny Accessory
+link url::https://www.rediff.com/getahead/report/aditi-sai-pallavi-love-this-tiny-accessory/20260527.htm
+Link name::'Husband Lies To Avoid Arguments'
+link url::https://www.rediff.com/getahead/report/husband-lies-to-avoid-arguments/20260528.htm
+Link name::4 Finance Careers That Really Pay Well
+link url::https://www.rediff.com/getahead/report/four-finance-careers-that-really-pay-well/20260528.htm
+Link name::Recipe: Avocado And Yuzu Lime Sorbet
+link url::https://www.rediff.com/getahead/report/recipe-chef-parvinders-avocado-and-yuzu-lime-sorbet/20260526.htm
+Link name::Heard About NPS' RIS Scheme For Your Parents?
+link url::https://www.rediff.com/getahead/report/heard-about-nps-ris-scheme-for-your-parents/20260527.htm
+Link name::What Men Should Wear And Not Wear
+link url::https://www.rediff.com/getahead/report/priya-patil-the-menswear-designer-who-debuted-at-paris-fashion-week/20260525.htm
+Link name::See More >
+link url::https://www.rediff.com/getahead
+Link name::BUSINESS
+link url::https://www.rediff.com/business
+Link name::
+link url::https://www.rediff.com/business/report/we-are-buying-russian-oil-even-now/20260527.htm
+Link name::
+link url::https://www.rediff.com/business
+Link name::'We Are Buying Russian Oil Even Now'
+link url::https://www.rediff.com/business/report/we-are-buying-russian-oil-even-now/20260527.htm
+Link name::
+link url::https://www.rediff.com/business/report/which-is-indias-fastest-growing-state/20260527.htm
+Link name::Which Is India's Fastest Growing State?
+link url::https://www.rediff.com/business/report/which-is-indias-fastest-growing-state/20260527.htm
+Link name::
+link url::https://www.rediff.com/business/report/ai-boom-taiwan-overtakes-india-in-global-stock-market-rankings/20260527.htm
+Link name::Taiwan, Nvidia overtake India mcap amid AI frenzy
+link url::https://www.rediff.com/business/report/ai-boom-taiwan-overtakes-india-in-global-stock-market-rankings/20260527.htm
+Link name::Better execution can push up HAL stock to higher altitude
+link url::https://www.rediff.com/business/report/better-execution-can-push-up-hal-stock-to-higher-altitude/20260527.htm
+Link name::Byju Raveendran Sentenced to Jail in S'pore for Contempt
+link url::https://www.rediff.com/business/report/byju-raveendran-jailed-in-singapore-contempt-of-court-ruling-appeal-plans--byjus-future/20260527.htm
+Link name::Indian Banks 'More Exposed' to West Asia Crisis, Says Moody's
+link url::https://www.rediff.com/business/report/indian-banks-face-higher-exposure-to-west-asia-crisis-moodys-warns-on-inflation--credit-stress/20260527.htm
+Link name::India Inc's Q4 Profit Margins Reach 5-Year Peak
+link url::https://www.rediff.com/business/report/india-inc-q4-profit-margins-highest-in-5-years-driven-by-lower-costs/20260527.htm
+Link name::'Too early to assess impact of gold curbs'
+link url::https://www.rediff.com/business/report/too-early-to-assess-impact-of-gold-curbs/20260527.htm
+Link name::See More >
+link url::https://www.rediff.com/business
+Link name::
+link url::https://www.rediff.com/getahead/report/fds-to-sips-how-to-avoid-costly-money-mistakes/20260318.htm
+Link name::
+link url::https://www.rediff.com/getahead
+Link name::FDs To SIPs: How To Avoid Costly Mistakes
+link url::https://www.rediff.com/getahead/report/fds-to-sips-how-to-avoid-costly-money-mistakes/20260318.htm
+Link name::
+link url::https://www.rediff.com/getahead/report/charithra-chandran-is-a-cute-baddie/20260318.htm
+Link name::Charithra Chandran Is A Cute Baddie!
+link url::https://www.rediff.com/getahead/report/charithra-chandran-is-a-cute-baddie/20260318.htm
+Link name::
+link url::https://www.rediff.com/movies/special/bollywoods-most-successful-sequels/20260318.htm
+Link name::Bollywood's Most Successful Sequels
+link url::https://www.rediff.com/movies/special/bollywoods-most-successful-sequels/20260318.htm
+Link name::Gulf War: How To Manage Investments, Household Budget
+link url::https://www.rediff.com/getahead/report/gulf-war-how-to-manage-investments-household-budget/20260317.htm
+Link name::'There Could Be More Violence In Pakistan'
+link url::https://www.rediff.com/news/interview/there-could-be-more-violence-in-pakistan/20260318.htm
+Link name::'In Love With A Divorcee. My Parents Are Against Him'
+link url::https://www.rediff.com/getahead/report/relationship-advice-in-love-with-a-divorcee-my-parents-are-against-him-ask-rediffguru-anu-krishna/20260317.htm
+Link name::Helly Is Flying High With...
+link url::https://www.rediff.com/getahead/report/helly-shah-is-flying-high-with-zyada-mat-udd/20260317.htm
+Link name::SCARY! India's Graduates Face Job Crunch
+link url::https://www.rediff.com/getahead/report/scary-indias-graduates-face-job-crunch/20260318.htm
+Link name::MARKET NEWS
+link url::https://money.rediff.com/news/share-market-news
+Link name::
+link url::https://money.rediff.com/news/market/sacheerome-fy26-revenue-up-44-to-rs-156-cr/47881720260528
+Link name::
+link url::https://money.rediff.com/news/share-market-news
+Link name::Sacheerome FY26 Revenue Up 44% to Rs 156 Cr
+link url::https://money.rediff.com/news/market/sacheerome-fy26-revenue-up-44-to-rs-156-cr/47881720260528
+Link name::
+link url::https://money.rediff.com/news/market/reliance-retail-demand-sensitive-near-term-positive-mid-term/47881420260528
+Link name::Reliance: Retail Demand Sensitive Near-Term, Positive Mid-Term
+link url::https://money.rediff.com/news/market/reliance-retail-demand-sensitive-near-term-positive-mid-term/47881420260528
+Link name::
+link url::https://money.rediff.com/news/market/ril-seeks-nod-for-rs-16-64-lakh-cr-transactions/47880620260528
+Link name::RIL Seeks Nod for Rs 16.64 Lakh Cr Transactions
+link url::https://money.rediff.com/news/market/ril-seeks-nod-for-rs-16-64-lakh-cr-transactions/47880620260528
+Link name::
+link url::https://money.rediff.com/news/market/reliance-bets-big-on-ai-for-entertainment-growth/47878220260528
+Link name::Reliance Bets Big on AI for Entertainment Growth
+link url::https://money.rediff.com/news/market/reliance-bets-big-on-ai-for-entertainment-growth/47878220260528
+Link name::See More >
+link url::https://money.rediff.com/news/share-market-news
+Link name::
+link url::https://www.rediff.com/business/special/the-rediff-podcast-andrew-holland-id-bet-80-of-my-money-on-india/20260513.htm
+Link name::Andrew Holland: 'I'd Bet 80% Of My Money On India'
+link url::https://www.rediff.com/business/special/the-rediff-podcast-andrew-holland-id-bet-80-of-my-money-on-india/20260513.htm
+Link name::
+link url::https://www.rediff.com/getahead/report/why-young-indians-skip-health-cover/20260514.htm
+Link name::Why Young Indians Skip Health Cover
+link url::https://www.rediff.com/getahead/report/why-young-indians-skip-health-cover/20260514.htm
+Link name::
+link url::https://www.rediff.com/news/interview/mohan-guruswamy-biggest-single-danger-is-if-remittances-come-down/20260513.htm
+Link name::'Biggest Single Danger Is If Remittances Come Down'
+link url::https://www.rediff.com/news/interview/mohan-guruswamy-biggest-single-danger-is-if-remittances-come-down/20260513.htm
+Link name::
+link url::https://www.rediff.com/getahead/report/getting-engaged-perfect-hair-style-tips-from-kriti-sanon-ananya-panday/20260513.htm
+Link name::Getting Engaged? Perfect Hair Tips From Kriti, Ananya
+link url::https://www.rediff.com/getahead/report/getting-engaged-perfect-hair-style-tips-from-kriti-sanon-ananya-panday/20260513.htm
+Link name::
+link url::https://www.rediff.com/getahead/report/pcos-is-now-pmos-why-this-change-matters/20260514.htm
+Link name::PCOS Is Now PMOS: Why This Change Matters
+link url::https://www.rediff.com/getahead/report/pcos-is-now-pmos-why-this-change-matters/20260514.htm
+Link name::
+link url::https://www.rediff.com/news/interview/vijay-not-only-had-star-power-he-had-timing/20260513.htm
+Link name::'Vijay Not Only Had Star Power. He Had Timing'
+link url::https://www.rediff.com/news/interview/vijay-not-only-had-star-power-he-had-timing/20260513.htm
+Link name::
+link url::https://www.rediff.com/getahead/report/buying-gold-bars-coins-read-this/20260514.htm
+Link name::Buying Gold Bars, Coins? Read This
+link url::https://www.rediff.com/getahead/report/buying-gold-bars-coins-read-this/20260514.htm
+Link name::
+link url::https://www.rediff.com/movies/special/ten-best-cop-characters-in-hindi-ott-web-series-from-sacred-games-to-paatal-lok/20260514.htm
+Link name::The 10 Toughest Cops On OTT
+link url::https://www.rediff.com/movies/special/ten-best-cop-characters-in-hindi-ott-web-series-from-sacred-games-to-paatal-lok/20260514.htm
+Link name::
+link url::https://www.rediff.com/news/interview/dr-ashwani-mahajan-oil-is-not-the-problem-the-bigger-problem-is-gold/20260514.htm
+Link name::'Oil Is Not The Problem. The Bigger Problem Is Gold'
+link url::https://www.rediff.com/news/interview/dr-ashwani-mahajan-oil-is-not-the-problem-the-bigger-problem-is-gold/20260514.htm
+Link name::
+link url::https://www.rediff.com/news/interview/modis-concerned-about-indias-economic-vulnerabilities/20260514.htm
+Link name::'Modi's Concerned About India's Economic...'
+link url::https://www.rediff.com/news/interview/modis-concerned-about-indias-economic-vulnerabilities/20260514.htm
+Link name::THE TIMELESS 100
+link url::https://www.rediff.com/topstories
+Link name::
+link url::https://www.rediff.com/movies/report/dhurandhar-the-revenge-has-record-breaking-opening-box-office/20260323.htm
+Link name::Dhurandhar The Revenge Has Record-Breaking Opening
+link url::https://www.rediff.com/movies/report/dhurandhar-the-revenge-has-record-breaking-opening-box-office/20260323.htm
+Link name::
+link url::https://www.rediff.com/movies/review/tighee-review/20260321.htm
+Link name::Tighee Review
+link url::https://www.rediff.com/movies/review/tighee-review/20260321.htm
+Link name::
+link url::https://www.rediff.com/cricket/report/ipl-2026-new-team-new-life-arjun-tendulkar-20-begins/20260318.htm
+Link name::New Team, New Life: Arjun Tendulkar 2.0 Begins
+link url::https://www.rediff.com/cricket/report/ipl-2026-new-team-new-life-arjun-tendulkar-20-begins/20260318.htm
+Link name::
+link url::https://www.rediff.com/news/report/pak-may-develop-missiles-capable-of-hitting-us-gabbard/20260318.htm
+Link name::Pak may develop missiles capable of hitting US: Gabbard
+link url::https://www.rediff.com/news/report/pak-may-develop-missiles-capable-of-hitting-us-gabbard/20260318.htm
+Link name::
+link url::https://www.rediff.com/movies/review/ranveer-singh-madhavan-arjun-rampal-starrer-directed-by-aditya-dhar-dhurandhar-the-revenge-review/20260319.htm
+Link name::The Dhurandhar 2 Review
+link url::https://www.rediff.com/movies/review/ranveer-singh-madhavan-arjun-rampal-starrer-directed-by-aditya-dhar-dhurandhar-the-revenge-review/20260319.htm
+Link name::
+link url::https://www.rediff.com/movies/review/chiraiya-review-divya-dutta/20260320.htm
+Link name::Chiraiya Review
+link url::https://www.rediff.com/movies/review/chiraiya-review-divya-dutta/20260320.htm
+Link name::
+link url::https://www.rediff.com/news/report/israel-wont-strike-iran-trump-after-tehran-hits-qatar-lng-plant/20260319.htm
+Link name::'Israel won't strike Iran': Trump after Tehran hits Qatar LNG hub
+link url::https://www.rediff.com/news/report/israel-wont-strike-iran-trump-after-tehran-hits-qatar-lng-plant/20260319.htm
+Link name::
+link url::https://www.rediff.com/movies/report/sarmad-sultan-khoosat-i-would-like-to-do-my-gareeb-films/20260320.htm
+Link name::'I Would Like To Do My Gareeb Films'
+link url::https://www.rediff.com/movies/report/sarmad-sultan-khoosat-i-would-like-to-do-my-gareeb-films/20260320.htm
+Link name::
+link url::https://www.rediff.com/movies/column/dhurandhar-storytelling-in-the-age-of-restless-viewers/20260323.htm
+Link name::Dhurandhar: Storytelling In Age Of Restless Viewers
+link url::https://www.rediff.com/movies/column/dhurandhar-storytelling-in-the-age-of-restless-viewers/20260323.htm
+Link name::
+link url::https://www.rediff.com/news/special/why-did-israel-kill-ali-larijani/20260318.htm
+Link name::Why Did Israel Kill Ali Larijani?
+link url::https://www.rediff.com/news/special/why-did-israel-kill-ali-larijani/20260318.htm
+Link name::See More >
+link url::https://www.rediff.com/topstories
+Link name::Rediffmail for Work
+link url::https://track.rediff.com/click?url=___https://workmail.rediff.com?sc_cid=footer-biz-email___&cmp=host&lnk=footer-biz-email&nsrv1=host
+Link name::Book a domain
+link url::https://track.rediff.com/click?url=___https://businessemail.rediff.com/domain?sc_cid=footer-domain___&cmp=host&lnk=footer-domain&nsrv1=host
+Link name::Rediffmail
+link url::https://mail.rediff.com/cgi-bin/login.cgi
+Link name::Money
+link url::https://money.rediff.com
+Link name::Videos
+link url::https://ishare.rediff.com
+Link name::The Timeless 100
+link url::https://www.rediff.com/topstories
+Link name::Rediff.com
+link url::https://www.rediff.com/
+Link name::Advertise with us
+link url::https://clients.rediff.com/rediff_advertisewithus/contact.htm
+Link name::Disclaimer
+link url::https://www.rediff.com/disclaim.htm
+Link name::Privacy Policy
+link url::https://www.rediff.com/w3c/policy.html
+Link name::Sitemap
+link url::https://www.rediff.com/sitemap.xml
+Link name::Feedback
+link url::https://mypage.rediff.com/feedback
+Link name::About us
+link url::https://www.rediff.com/aboutus.html
+Link name::Terms of use
+link url::https://www.rediff.com/terms.html
+Link name::Grievances
+link url::https://www.rediff.com/grievances.html
+Link name::
+link url::https://www.rediff.com
+Link name::Headlines
+link url::https://www.rediff.com/news/headlines
+Link name::Defence
+link url::https://www.rediff.com/news/defence
+Link name::Images
+link url::https://www.rediff.com/news/slideshows
+Link name::Columns
+link url::https://www.rediff.com/news/columns
+Link name::Interviews
+link url::https://www.rediff.com/news/interview
+Link name::Specials
+link url::https://www.rediff.com/news/specials
+Link name::Headlines
+link url::https://www.rediff.com/business/headlines
+Link name::Columns
+link url::https://www.rediff.com/business/columns
+Link name::Specials
+link url::https://www.rediff.com/business/specials
+Link name::Personal Finance
+link url::https://www.rediff.com/business/personal-finance
+Link name::Interviews
+link url::https://www.rediff.com/business/interviews
+Link name::Images
+link url::https://www.rediff.com/business/slideshows
+Link name::Technology
+link url::https://www.rediff.com/business/technology
+Link name::Auto
+link url::https://www.rediff.com/business/automobiles
+Link name::Money Tips
+link url::https://www.rediff.com/business/personal-finance/headlines
+Link name::UNION BUDGET 2026
+link url::https://www.rediff.com/business/union-budget-2026
+Link name::Headlines
+link url::https://www.rediff.com/movies/headlines
+Link name::Interviews
+link url::https://www.rediff.com/movies/interviews
+Link name::Reviews
+link url::https://www.rediff.com/movies/reviews
+Link name::Web Series
+link url::https://www.rediff.com/movies/web-series
+Link name::Television
+link url::https://www.rediff.com/movies/television
+Link name::Videos
+link url::https://www.rediff.com/movies/videos
+Link name::South Cinema
+link url::https://www.rediff.com/movies/southernspice
+Link name::Stars Spotted
+link url::https://www.rediff.com/movies/spotted
+Link name::Headlines
+link url::https://www.rediff.com/cricket/headlines
+Link name::Images
+link url::https://www.rediff.com/cricket/slideshows
+Link name::Stats
+link url::https://www.rediff.com/cricket/statistics
+Link name::Women's Cricket
+link url::https://www.rediff.com/cricket/women
+Link name::Headlines
+link url::https://www.rediff.com/sports/headlines
+Link name::Formula 1
+link url::https://www.rediff.com/sports/formula1
+Link name::Football
+link url::https://www.rediff.com/sports/football
+Link name::Tennis
+link url::https://www.rediff.com/sports/tennis
+Link name::News
+link url::https://www.rediff.com/sports/othersports
+Link name::Headlines
+link url::https://www.rediff.com/getahead/headlines
+Link name::Specials
+link url::https://www.rediff.com/getahead/ugc
+Link name::Careers
+link url::https://www.rediff.com/getahead/career
+Link name::Glamour
+link url::https://www.rediff.com/getahead/glamour
+Link name::Health
+link url::https://www.rediff.com/getahead/healthandfitness
+Link name::Achievers
+link url::https://www.rediff.com/getahead/achievers
+Link name::Finance
+link url::https://www.rediff.com/getahead/personalfinance
+Link name::Travel
+link url::https://www.rediff.com/getahead/travel
+Link name::Food
+link url::https://www.rediff.com/getahead/food
+Link name::Videos
+link url::https://www.rediff.com/getahead/videos
+Link name::Gadgets
+link url::https://www.rediff.com/getahead/gadgets-n-gaming
+Link name::Biking
+link url::https://www.rediff.com/getahead/biking-and-motoring
+Link name::Relationships
+link url::https://www.rediff.com/getahead/relationships
+Link name::REDIFF MONEY
+link url::https://money.rediff.com
+Link name::REDIFF-TV
+link url::https://tv.rediff.com
+Link name::REDIFF ASTRO
+link url::https://astrology.rediff.com
+Link name::MOBILE RECHARGE
+link url::https://pay.rediff.com/webapp/recharge/25a140b3-52a9-42c4-a914-3e4bc088d547?utm_source=rediff_home_drawer&utm_medium=pc&utm_campaign=rediffpay&utm_content=rediffpay_rediff_home_drawer_pc
+Link name::BILL PAYMENTS
+link url::https://pay.rediff.com/webapp?utm_source=rediff_home_drawer&utm_medium=pc&utm_campaign=rediffpay&utm_content=rediffpay_rediff_home_drawer_pc
+Link name::Powered by
+          iZooto
+link url::https://www.izooto.com/campaign/getting-started-with-web-push-notifications-izooto?utm_source=referral&utm_medium=PoweredBy&utm_campaign=https%3A%2F%2Fdummyizwordpresstesting.000webhostapp.com
